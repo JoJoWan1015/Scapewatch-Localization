@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Tuklasin |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Nagkahalaga rin ang pagkamatay ng huli mong ginto: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Bayad sa pagkamatay: -{0} ginto |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Kinakansela ng pagkamatay ang task na kinamatayan mo, at kasing-dami ng reroll credit ang bayad nito gaya ng paglaktaw dito, o kung ano ang natitira sa iyo, dagdag ang {0} ginto bawat kabuuang level. Ibinabalik din nito ang Uri ng Task sa Skilling, at ang bagong row na idinadagdag nito ay mga skilling task na hindi puwedeng maging lucky. Hindi nagagalaw ang iba pa sa pila. |
+| `UTC Clock` | UTC Clock | UTC na Orasan |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Ipakita ang oras ng server (UTC) sa chat panel. Nagre-reset ang mga daily tool at mga holiday find sa 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Nagre-reset ang mga daily tool at mga holiday find sa 00:00 UTC. |
+| `Used today` | Used today | Nagamit na ngayong araw |
+| `@utc_server_time` | Server time: {0} UTC | Oras ng server: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Oras mo: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Daily reset sa loob ng {0}h {1}m |

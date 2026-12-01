@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Ozan |
 | Discover | Keşfet |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Ölmek ayrıca kalan son altınına mal oldu: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Ölüm bedeli: -{0} altın |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Ölmek, öldüğün görevi iptal eder ve onu atlamakla aynı miktarda yeniden atma kredisine, ya da kalan kredine, ek olarak toplam seviye başına {0} altına mal olur. Ayrıca Görev Türü'nü yeniden Yetenek'e çevirir ve eklediği yeni satır şanslı olamayan yetenek görevlerinden oluşur. Sıranın geri kalanına dokunulmaz. |
+| `UTC Clock` | UTC Clock | UTC Saati |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Sunucu saatini (UTC) sohbet panelinde gösterir. Günlük araçlar ve bayram bulguları 00:00 UTC'de yenilenir. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Günlük araçlar ve bayram bulguları 00:00 UTC'de yenilenir. |
+| `Used today` | Used today | Bugün kullanıldı |
+| `@utc_server_time` | Server time: {0} UTC | Sunucu saati: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Senin saatin: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Günlük yenilemeye {0} sa {1} dk |

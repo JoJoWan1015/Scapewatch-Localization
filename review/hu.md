@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bárd |
 | Discover | Felfedezés |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | A halál az utolsó aranyadba is került: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | A halál ára: -{0} arany |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | A halál törli azt a feladatot, amelyben meghaltál, és ugyanannyi újradobási kreditbe kerül, mint a kihagyása, vagy amennyi maradt, plusz {0} arany összesített szintenként. A feladattípust is visszaváltja Készségekre, az általa hozzáadott új sor pedig olyan készségfeladatokból áll, amelyek nem lehetnek szerencsések. A sor többi része érintetlen marad. |
+| `UTC Clock` | UTC Clock | UTC óra |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Megjeleníti a szerver idejét (UTC) a csevegőpanelen. A napi eszközök és az ünnepi leletek 00:00 UTC-kor frissülnek. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | A napi eszközök és az ünnepi leletek 00:00 UTC-kor frissülnek. |
+| `Used today` | Used today | Ma felhasználva |
+| `@utc_server_time` | Server time: {0} UTC | Szerveridő: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Saját időd: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Napi frissítés {0} ó {1} p múlva |

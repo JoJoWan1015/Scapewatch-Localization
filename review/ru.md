@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Открытие |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Смерть также забрала ваше последнее золото: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Цена смерти: -{0} золота |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Смерть отменяет задачу, на которой вы погибли, и стоит столько же кредитов переброса, сколько её пропуск, или сколько у вас осталось, плюс {0} золота за каждый общий уровень. Также тип задачи снова переключается на Прокачку, а новая строка, которую она добавляет, состоит из задач прокачки, которые не могут быть удачными. Остальная очередь не меняется. |
+| `UTC Clock` | UTC Clock | Часы UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Показывает время сервера (UTC) на панели чата. Ежедневные инструменты и праздничные находки обновляются в 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Ежедневные инструменты и праздничные находки обновляются в 00:00 UTC. |
+| `Used today` | Used today | Использовано сегодня |
+| `@utc_server_time` | Server time: {0} UTC | Время сервера: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Ваше время: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Ежедневное обновление через {0} ч {1} мин |

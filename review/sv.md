@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Upptäck |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Att dö kostade också ditt sista guld: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Dödens pris: -{0} guld |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Att dö avbryter uppgiften du dog på och kostar lika många omkast-krediter som att hoppa över den, eller det du har kvar, plus {0} guld per total nivå. Den byter också tillbaka uppgiftstypen till Färdigheter, och den nya raden den lägger till är färdighetsuppgifter som inte kan vara lyckosamma. Resten av kön är orörd. |
+| `UTC Clock` | UTC Clock | UTC-klocka |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Visar serverns tid (UTC) på chattpanelen. Dagliga verktyg och högtidsfynd återställs kl. 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Dagliga verktyg och högtidsfynd återställs kl. 00:00 UTC. |
+| `Used today` | Used today | Använd i dag |
+| `@utc_server_time` | Server time: {0} UTC | Servertid: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Din tid: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Daglig återställning om {0} h {1} min |

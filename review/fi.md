@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Kuolema maksoi myös viimeiset kultasi: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Kuoleman hinta: -{0} kultaa |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Kuolema peruu tehtävän, johon kuolit, ja maksaa yhtä monta uudelleenheittokrediittiä kuin sen ohittaminen, tai sen mitä sinulla on jäljellä, sekä {0} kultaa kokonaistasoa kohden. Se myös vaihtaa tehtävätyypin takaisin Taitoihin, ja sen lisäämä uusi rivi on taitotehtäviä, jotka eivät voi olla onnekkaita. Muu jono jää koskemattomaksi. |
+| `UTC Clock` | UTC Clock | UTC-kello |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Näyttää palvelimen ajan (UTC) chat-paneelissa. Päivittäiset työkalut ja juhlalöydöt uusiutuvat klo 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Päivittäiset työkalut ja juhlalöydöt uusiutuvat klo 00:00 UTC. |
+| `Used today` | Used today | Käytetty tänään |
+| `@utc_server_time` | Server time: {0} UTC | Palvelimen aika: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Oma aikasi: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Päivän nollaus {0} t {1} min päästä |

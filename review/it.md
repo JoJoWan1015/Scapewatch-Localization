@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cantare |
 | Discover | Scoprire |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Morire ti è costato anche il tuo ultimo oro: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Costo della morte: -{0} oro |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Morire annulla il compito in cui sei morto e costa gli stessi crediti rilancio che saltarlo, o quelli che ti restano, più {0} oro per livello totale. Inoltre riporta il tipo di compito su Abilità, e la nuova riga che aggiunge contiene compiti di abilità che non possono essere fortunati. Il resto della coda resta intatto. |
+| `UTC Clock` | UTC Clock | Orologio UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Mostra l'ora del server (UTC) sul pannello della chat. Gli strumenti giornalieri e le scoperte delle feste si rinnovano alle 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Gli strumenti giornalieri e le scoperte delle feste si rinnovano alle 00:00 UTC. |
+| `Used today` | Used today | Usato oggi |
+| `@utc_server_time` | Server time: {0} UTC | Ora del server: {0} UTC |
+| `@utc_your_time` | Your time: {0} | La tua ora: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Rinnovo giornaliero tra {0} h {1} min |

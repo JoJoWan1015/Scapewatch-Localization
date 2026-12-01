@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟游 |
 | Discover | 探索 |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 死亡还花光了你最后的{0}金币。 |
 | `@death_gold_popup` | Death cost: -{0} gold | 死亡代价：金币 -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡会取消你死亡时所在的那项委托，并消耗与跳过它相同的重抽点数（不足时扣光剩余点数），外加总等级每级{0}金币。委托类型也会切换回生活技能，新增的那一行是不会成为幸运委托的生活技能委托。队列里的其余委托不受影响。 |
+| `UTC Clock` | UTC Clock | UTC 时钟 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | 在聊天面板上显示服务器时间（UTC）。每日道具和节日寻宝目标在 00:00 UTC 重置。 |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | 每日道具和节日寻宝目标在 00:00 UTC 重置。 |
+| `Used today` | Used today | 今日已使用 |
+| `@utc_server_time` | Server time: {0} UTC | 服务器时间：{0} UTC |
+| `@utc_your_time` | Your time: {0} | 你的时间：{0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | 距每日重置还有 {0} 小时 {1} 分钟 |

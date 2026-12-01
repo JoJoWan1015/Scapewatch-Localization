@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Temukan |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Mati juga memakan sisa emasmu: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Biaya kematian: -{0} emas |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Mati membatalkan tugas tempat kamu mati dan memakan kredit putar ulang sebanyak melewatinya, atau sisa yang kamu punya, ditambah {0} emas per total level. Mati juga mengembalikan Jenis Tugas ke Keterampilan, dan baris baru yang ditambahkannya berisi tugas keterampilan yang tidak bisa beruntung. Sisa antreanmu tidak tersentuh. |
+| `UTC Clock` | UTC Clock | Jam UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Tampilkan waktu server (UTC) di panel obrolan. Alat harian dan temuan hari raya diatur ulang pukul 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Alat harian dan temuan hari raya diatur ulang pukul 00:00 UTC. |
+| `Used today` | Used today | Sudah dipakai hari ini |
+| `@utc_server_time` | Server time: {0} UTC | Waktu server: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Waktumu: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Reset harian dalam {0} j {1} m |

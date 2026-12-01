@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Βάρδος |
 | Discover | Ανακάλυψη |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Ο θάνατος σού κόστισε επίσης τον τελευταίο σου χρυσό: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Κόστος θανάτου: -{0} χρυσός |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Ο θάνατος ακυρώνει την αποστολή στην οποία πέθανες και κοστίζει όσες πιστώσεις ξαναρίξιμου και η παράλειψή της, ή όσες σου έχουν απομείνει, συν {0} χρυσό ανά συνολικό επίπεδο. Επίσης αλλάζει τον τύπο αποστολής ξανά σε Δεξιότητες, και η νέα σειρά που προσθέτει έχει αποστολές δεξιοτήτων που δεν μπορούν να είναι τυχερές. Η υπόλοιπη ουρά σου μένει ανέπαφη. |
+| `UTC Clock` | UTC Clock | Ρολόι UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Εμφανίζει την ώρα του διακομιστή (UTC) στο πάνελ συνομιλίας. Τα ημερήσια εργαλεία και τα ευρήματα των γιορτών ανανεώνονται στις 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Τα ημερήσια εργαλεία και τα ευρήματα των γιορτών ανανεώνονται στις 00:00 UTC. |
+| `Used today` | Used today | Χρησιμοποιήθηκε σήμερα |
+| `@utc_server_time` | Server time: {0} UTC | Ώρα διακομιστή: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Η ώρα σου: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Ημερήσια ανανέωση σε {0} ώ. {1} λ. |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 死亡で残りのゴールド{0}も消費しました。 |
 | `@death_gold_popup` | Death cost: -{0} gold | 死亡のコスト：ゴールド -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡すると、死亡したタスクが取り消され、スキップと同じリロールクレジット（足りない場合は残り全部）と、合計レベルごとに{0}ゴールドを消費します。タスク種別もスキルに戻り、追加される新しい行は幸運にならないスキルタスクになります。キューの残りはそのままです。 |
+| `UTC Clock` | UTC Clock | UTC時計 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | チャットパネルにサーバー時刻（UTC）を表示します。デイリーツールとイベントの探し物は 00:00 UTC にリセットされます。 |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | デイリーツールとイベントの探し物は 00:00 UTC にリセットされます。 |
+| `Used today` | Used today | 本日使用済み |
+| `@utc_server_time` | Server time: {0} UTC | サーバー時刻：{0} UTC |
+| `@utc_your_time` | Your time: {0} | あなたの時刻：{0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | デイリーリセットまで {0}時間{1}分 |

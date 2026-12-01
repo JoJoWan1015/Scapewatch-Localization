@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 사망으로 남은 골드 {0}도 잃었습니다. |
 | `@death_gold_popup` | Death cost: -{0} gold | 사망 비용: 골드 -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 사망하면 사망한 임무가 취소되며, 건너뛰기와 같은 재설정 크레딧(부족하면 남은 크레딧 전부)과 총 레벨당 골드 {0}이 듭니다. 임무 종류도 스킬로 돌아가고, 새로 추가되는 줄은 행운이 될 수 없는 스킬 임무로 채워집니다. 대기열의 나머지는 그대로입니다. |
+| `UTC Clock` | UTC Clock | UTC 시계 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | 채팅 패널에 서버 시간(UTC)을 표시합니다. 일일 도구와 이벤트 찾기는 00:00 UTC에 초기화됩니다. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | 일일 도구와 이벤트 찾기는 00:00 UTC에 초기화됩니다. |
+| `Used today` | Used today | 오늘 사용함 |
+| `@utc_server_time` | Server time: {0} UTC | 서버 시간: {0} UTC |
+| `@utc_your_time` | Your time: {0} | 내 시간: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | 일일 초기화까지 {0}시간 {1}분 |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Chết còn lấy nốt số vàng cuối cùng của bạn: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Giá của cái chết: -{0} vàng |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Chết sẽ hủy nhiệm vụ mà bạn đã chết và tốn số điểm gieo lại bằng việc bỏ qua nó, hoặc số bạn còn lại, cộng thêm {0} vàng mỗi tổng cấp. Nó cũng chuyển Loại nhiệm vụ về lại Kỹ năng, và hàng mới nó thêm vào là các nhiệm vụ kỹ năng không thể may mắn. Phần còn lại của hàng đợi không bị ảnh hưởng. |
+| `UTC Clock` | UTC Clock | Đồng hồ UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Hiển thị giờ máy chủ (UTC) trên khung trò chuyện. Công cụ hằng ngày và món đồ tìm kiếm dịp lễ được làm mới lúc 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Công cụ hằng ngày và món đồ tìm kiếm dịp lễ được làm mới lúc 00:00 UTC. |
+| `Used today` | Used today | Đã dùng hôm nay |
+| `@utc_server_time` | Server time: {0} UTC | Giờ máy chủ: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Giờ của bạn: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Làm mới hằng ngày sau {0} giờ {1} phút |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Smrt tě stála také posledních {0} zlata. |
 | `@death_gold_popup` | Death cost: -{0} gold | Cena smrti: -{0} zlata |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Smrt zruší úkol, u kterého jsi zemřel, a stojí stejně kreditů na přehození jako jeho přeskočení, nebo kolik ti zbývá, plus {0} zlata za každou celkovou úroveň. Také přepne typ úkolu zpět na Dovednosti a nový řádek, který přidá, tvoří úkoly dovedností, které nemohou být šťastné. Zbytek fronty zůstane nedotčený. |
+| `UTC Clock` | UTC Clock | Hodiny UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Zobrazí čas serveru (UTC) na panelu chatu. Denní nástroje a sváteční nálezy se obnovují v 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Denní nástroje a sváteční nálezy se obnovují v 00:00 UTC. |
+| `Used today` | Used today | Dnes použito |
+| `@utc_server_time` | Server time: {0} UTC | Čas serveru: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Tvůj čas: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Denní obnova za {0} h {1} min |

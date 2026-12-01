@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Ontdekken |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Doodgaan kostte ook je laatste goud: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Kosten van de dood: -{0} goud |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Doodgaan annuleert de taak waarop je stierf en kost evenveel herwerptegoed als die overslaan, of wat je nog over hebt, plus {0} goud per totaalniveau. Ook zet het het taaktype terug op Vaardigheden, en de nieuwe rij die het toevoegt bevat vaardigheidstaken die niet gelukkig kunnen zijn. De rest van je wachtrij blijft onaangeroerd. |
+| `UTC Clock` | UTC Clock | UTC-klok |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Toont de servertijd (UTC) op het chatpaneel. Dagelijkse hulpmiddelen en feestvondsten worden om 00:00 UTC vernieuwd. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Dagelijkse hulpmiddelen en feestvondsten worden om 00:00 UTC vernieuwd. |
+| `Used today` | Used today | Vandaag gebruikt |
+| `@utc_server_time` | Server time: {0} UTC | Servertijd: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Jouw tijd: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Dagelijkse vernieuwing over {0} u {1} min |

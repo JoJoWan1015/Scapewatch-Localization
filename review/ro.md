@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cântă |
 | Discover | Descoperire |
 
-## Lines to review (1412)
+## Lines to review (1419)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Moartea te-a costat și ultimul tău aur: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Costul morții: -{0} aur |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Moartea anulează sarcina la care ai murit și costă tot atâtea credite de rezvârlire cât săritul peste ea, sau câte îți mai rămân, plus {0} aur pe nivel total. De asemenea, readuce tipul de sarcină la Îndemânare, iar rândul nou pe care îl adaugă are sarcini de îndemânare care nu pot fi norocoase. Restul cozii rămâne neatins. |
+| `UTC Clock` | UTC Clock | Ceas UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Afișează ora serverului (UTC) pe panoul de chat. Uneltele zilnice și descoperirile de sărbătoare se reînnoiesc la 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Uneltele zilnice și descoperirile de sărbătoare se reînnoiesc la 00:00 UTC. |
+| `Used today` | Used today | Folosit azi |
+| `@utc_server_time` | Server time: {0} UTC | Ora serverului: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Ora ta: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Reînnoire zilnică în {0} h {1} min |
