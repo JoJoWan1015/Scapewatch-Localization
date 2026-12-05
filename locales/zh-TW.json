@@ -2524,7 +2524,7 @@
   "Bring the verdict back to the prospector": "把判決帶回給探礦者",
   "Brokers": "經紀人",
   "Browse Clans": "瀏覽氏族",
-  "Browse Clans rows now refresh their Level/XP/member count when you click into the clan. Before, the row could show a clan as \"Lv 1701 / 1.21M XP\" while the expanded detail right below it showed \"Total Level 2036 / 1.74M XP\" - same clan, two different cached numbers. They now agree": "瀏覽氏族的行現在會在你點擊進入氏族時更新其等級/經驗/成員數。此前，該行可能顯示氏族為「Lv 1701 / 1.21M 經驗」，而正下方展開的詳情卻顯示「總等級 2036 / 1.74M 經驗」 — 同一氏族，兩個不同的快取數字。現在它們一致了",
+  "Browse Clans rows now refresh their Level/XP/member count when you click into the clan. Before, the row could show a clan as \"Lv 1701 / 1.21M XP\" while the expanded detail right below it showed \"Total Level 2036 / 1.74M XP\" - same clan, two different cached numbers. They now agree": "現在點進氏族時，「瀏覽氏族」列表中的等級、經驗值與成員人數會同步重新整理。先前列表列可能會顯示「Lv 1701 / 1.21M XP」，但下方展開的詳細資訊卻顯示「總等級 2036 / 1.74M XP」——同一個氏族卻出現兩組不同的快取數值，現在兩邊已完全一致。",
   "Browser": "瀏覽器",
   "Browser self-heal: when the login screen detects a client/server version mismatch it auto-reloads once to pull the new client files": "瀏覽器自我修復：登入畫面偵測到用戶端／伺服器版本不符時，會自動重新載入一次以拉取新的用戶端檔案",
   "Browser:": "瀏覽器：",
