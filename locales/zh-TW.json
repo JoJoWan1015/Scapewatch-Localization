@@ -5003,7 +5003,7 @@
   "Mob Selection": "怪物選擇",
   "Mob Selection Fight button now reads \"Queue: Mob Name\" instead of \"Queue Combat: Mob Name\"": "怪物選擇的戰鬥按鈕現在顯示「佇列：怪物名稱」而非「佇列戰鬥：怪物名稱」",
   "Mob Selection pins your active slay task and quest kill targets at the top of the mob list.": "怪物選擇會將你當前的獵殺委託和任務擊殺目標固定在怪物清單頂部。",
-  "Mob Selection refreshes immediately on slay state changes so the list never goes stale": "怪物選擇會在獵殺狀態變化時立即更新，因此清單永不過期",
+  "Mob Selection refreshes immediately on slay state changes so the list never goes stale": "「怪物選擇」清單會在獵殺狀態變更時立即重新整理，確保清單內容隨時保持最新。",
   "Mob selection rows redesigned to 3 lines: tier prefix (color-coded by slay tier) / mob name / Slay X . Lvl Y. Same tier colors used in the calc H2H header for mob sides": "怪物選擇行重新設計為3行：階前綴（按獵殺階級配色）/怪物名稱/獵殺X·等級Y。計算器H2H標題中怪物方使用相同的階級配色",
   "Mob spirit bars now drain correctly during raid fights": "怪物精神條現在會在raid戰鬥中正確消耗",
   "Mob spirit values bumped to roughly match slay level with thematic noise (casters higher, mundane mobs lower) so mob spirit modifier actually matters during longer fights": "怪物精神值已上調，大致與獵殺等級相匹配並帶有主題性波動（施法者更高，普通怪物更低），因此怪物精神修正在更長的戰鬥中真正起作用",
