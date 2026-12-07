@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1419)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1489,3 +1489,98 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@utc_server_time` | Server time: {0} UTC | 伺服器時間：{0} UTC |
 | `@utc_your_time` | Your time: {0} | 你的時間：{0} |
 | `@utc_reset_in` | Daily reset in {0}h {1}m | 距每日重置還有 {0} 小時 {1} 分鐘 |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} ×（{1} × 交易等級）交易面板經驗 |
+| `@requires_clauses` | Requires {0} | 需要{0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | 當前：-{0}%（活力有效等級 {1}） |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | 當前：{0}x（{1}/{2} 個來源） |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | 當全部 {0} 個技能都獲得已修邊披風時解鎖 |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0}修邊技能披風 |
+| `@skill_cape_of` | {0} Skill Cape | {0}技能披風 |
+| `@skill_tree_of` | {0} Skill Tree | {0}天賦樹 |
+| `@status_tag` | {0} ({1}) | {0}（{1}） |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}：若上一個自動器失敗，{1}%機率自動選擇{2}。 |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}：{1}%機率自動選擇{2}。 |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} 等 {1}{2} |
+| `@step_n` | Step {0}: | 步驟 {0}： |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0}（僅限 {1}） |
+| `@weapon_any` | {0} (Any weapon) | {0}（任意武器） |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+# 次寶箱擲骰}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {持續 # 個差事}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}（有效等級 {1}） |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% 閃避攻擊機率 |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px 步行迷霧揭示半徑 |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px 抵達節點迷霧揭示半徑 |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | 每階最多 {0} 張卷軸（探索工具：{1}/{2}） |
+| `@luck_per_level` | +{0}% lucky task chance per level | 每級 +{0}% 幸運差事機率 |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | 當前：{0} × {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | 完成 T{0} 技能差事時掉落（1/{1}，之後閃光版 1/{2}） |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | 完成 T{0} 技能差事時掉落（1/{1}） |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% 來自劫掠、吟遊、寶箱、交易、團本和怪物掉落的金幣 |
+| `@alms_level_n` | Alms Level {0} | 施捨等級 {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% 戰鬥經驗 / +{2}% 暴擊率 / +{3}% 暴擊傷害 |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% 全部經驗 / +{2}% 移動速度（+1 行動來源） |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% 全部經驗 / -{2}秒行動時長 / +{3}% 移動速度（+1 行動來源） |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% 全部經驗 / -{2}秒行動時長 |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% 全部經驗 / +{2}% 雙倍採集 |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% 全部經驗 / +{2}% 材料節省 |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% 全部經驗 / +{2}% 成功率 |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% 全部經驗 / +{2}% 移動速度 |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} 物品欄格 |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% 食物回復量 |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% 怪物腐化機率 |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}秒自動進食冷卻 |
+| `@avg_bank_dist` | Avg bank distance: {0} | 平均銀行距離：{0} |
+| `@diary_n_at` | {0} at {1} | {0} 個為 {1} |
+| `@diary_paid` | {0} paid (kept) | {0} 個已付費（保留） |
+| `@refund_cost` | refund ({0}) | 退還（{0}） |
+| `@hosted_by` | hosted by {0} | 房主：{0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | 兩項技能都達到 {0} 級的任意角色皆可加入；角色可重複 |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | 你需要一個兩項技能都達到 {0} 級的空缺角色；每個角色限一人 |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | 你需要任意一個兩項技能都達到 {0} 級的角色 |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | 你需要一個隊伍中無人擔任、且兩項技能都達到 {0} 級的空缺角色 |
+| `@personal_hiscores` | Personal Hiscores for {0} | {0} 的個人排行榜 |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | 你擊殺了腐化的{0}。+{1} 獵殺經驗、+{2} 精神經驗，戰利品擲骰翻倍。 |
+| `@name_dropped` | {0} dropped {1}! | {0} 掉落了 {1}！ |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0}已用完。已自動裝備{1}。 |
+| `@crystal_teleport` | {0} teleported to {1}! | {0}將你傳送到了{1}！ |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0}{1}級 |
+| `@f:req_total_clause` | {0} total level | 總等級{0} |
+| `Compasses` | Compasses | 羅盤 |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | 混沌地牢符文 |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | 混沌地牢石板 |
+| `Owned` | Owned | 已擁有 |
+| `Next fight` | Next fight | 下一場戰鬥 |
+| `7th` | 7th | 第 7 |
+| `allocate` | allocate | 分配 |
+| `info` | info | 資訊 |
+| `tap again` | tap again | 再次點按 |
+| `unique roles` | unique roles | 角色不重複 |
+| `any role` | any role | 任意角色 |
+| `the highest-tier task` | the highest-tier task | 階層最高的差事 |
+| `the highest-quantity task` | the highest-quantity task | 數量最高的差事 |
+| `All Skills Max Cape` | All Skills Max Cape | 全技能滿級披風 |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 全技能已修邊滿級披風 |
+| `All Skills Skill Cape` | All Skills Skill Cape | 全技能滿級披風 |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 全技能已修邊滿級披風 |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | 羅盤: +{0}% (+{1} 步/秒) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 試煉場里程碑: +{0}% (+{1} 步/秒) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% 羅盤 ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% 試煉場里程碑 |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | 活力等級{0}基礎 |
+| `@b:delve_tree_pct` | +{0}% Delve tree | 探淵天賦樹+{0}% |
+| `Traditional Chinese translation` | Traditional Chinese translation | 繁體中文翻譯 |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] 廚師香料 |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] 廚師香料 |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] 廚師香料 |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] 廚師香料 |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] 廚師香料 |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] 廚師香料 |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] 廚師香料 |
+| `Chef's Spice` | Chef's Spice | 廚師香料 |
+| `Chef` | Chef | 廚師 |
