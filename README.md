@@ -80,36 +80,36 @@ The full rules are in [TRANSLATING.md](TRANSLATING.md).
 
 | Code | Language | Lines to review |
 |---|---|---|
-| `bg` | Български | [1419](review/bg.md) |
-| `cs` | Čeština | [1419](review/cs.md) |
-| `da` | Dansk | [1419](review/da.md) |
-| `de` | Deutsch | [1419](review/de.md) |
-| `el` | Ελληνικά | [1419](review/el.md) |
-| `es` | Español (Latinoamérica) | [1419](review/es.md) |
-| `es-ES` | Español (España) | [1419](review/es-ES.md) |
-| `fi` | Suomi | [1419](review/fi.md) |
-| `fil` | Filipino | [1419](review/fil.md) |
-| `fr` | Français | [1419](review/fr.md) |
-| `hu` | Magyar | [1419](review/hu.md) |
-| `id` | Bahasa Indonesia | [1419](review/id.md) |
-| `it` | Italiano | [1419](review/it.md) |
-| `ja` | 日本語 | [1419](review/ja.md) |
-| `ko` | 한국어 | [1419](review/ko.md) |
-| `ms` | Bahasa Melayu | [1419](review/ms.md) |
-| `nl` | Nederlands | [1419](review/nl.md) |
-| `no` | Norsk | [1419](review/no.md) |
-| `pl` | Polski | [1419](review/pl.md) |
-| `pt-BR` | Português (Brasil) | [1419](review/pt-BR.md) |
-| `pt-PT` | Português (Portugal) | [1419](review/pt-PT.md) |
-| `ro` | Română | [1419](review/ro.md) |
-| `ru` | Русский | [1419](review/ru.md) |
-| `sv` | Svenska | [1419](review/sv.md) |
-| `th` | ไทย | [1419](review/th.md) |
-| `tr` | Türkçe | [1419](review/tr.md) |
-| `uk` | Українська | [1419](review/uk.md) |
-| `vi` | Tiếng Việt | [1419](review/vi.md) |
-| `zh-CN` | 简体中文 | [1419](review/zh-CN.md) |
-| `zh-TW` | 繁體中文 | [1419](review/zh-TW.md) |
+| `bg` | Български | [1514](review/bg.md) |
+| `cs` | Čeština | [1514](review/cs.md) |
+| `da` | Dansk | [1514](review/da.md) |
+| `de` | Deutsch | [1514](review/de.md) |
+| `el` | Ελληνικά | [1514](review/el.md) |
+| `es` | Español (Latinoamérica) | [1514](review/es.md) |
+| `es-ES` | Español (España) | [1514](review/es-ES.md) |
+| `fi` | Suomi | [1514](review/fi.md) |
+| `fil` | Filipino | [1514](review/fil.md) |
+| `fr` | Français | [1514](review/fr.md) |
+| `hu` | Magyar | [1514](review/hu.md) |
+| `id` | Bahasa Indonesia | [1514](review/id.md) |
+| `it` | Italiano | [1514](review/it.md) |
+| `ja` | 日本語 | [1514](review/ja.md) |
+| `ko` | 한국어 | [1514](review/ko.md) |
+| `ms` | Bahasa Melayu | [1514](review/ms.md) |
+| `nl` | Nederlands | [1514](review/nl.md) |
+| `no` | Norsk | [1514](review/no.md) |
+| `pl` | Polski | [1514](review/pl.md) |
+| `pt-BR` | Português (Brasil) | [1514](review/pt-BR.md) |
+| `pt-PT` | Português (Portugal) | [1514](review/pt-PT.md) |
+| `ro` | Română | [1514](review/ro.md) |
+| `ru` | Русский | [1514](review/ru.md) |
+| `sv` | Svenska | [1514](review/sv.md) |
+| `th` | ไทย | [1514](review/th.md) |
+| `tr` | Türkçe | [1514](review/tr.md) |
+| `uk` | Українська | [1514](review/uk.md) |
+| `vi` | Tiếng Việt | [1514](review/vi.md) |
+| `zh-CN` | 简体中文 | [1514](review/zh-CN.md) |
+| `zh-TW` | 繁體中文 | [1514](review/zh-TW.md) |
 
 ## Credit
 
