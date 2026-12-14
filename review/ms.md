@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Penyair |
 | Discover | Terokai |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Rempah cef |
 | `Chef's Spice` | Chef's Spice | Rempah cef |
 | `Chef` | Chef | Cef |
+| `Cards` | Cards | Kad |
+| `Table` | Table | Jadual |
+| `Total Rank` | Total Rank | Ranking Keseluruhan |

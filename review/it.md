@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cantare |
 | Discover | Scoprire |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Spezia dello Chef |
 | `Chef's Spice` | Chef's Spice | Spezia dello Chef |
 | `Chef` | Chef | Cuoco |
+| `Cards` | Cards | Schede |
+| `Table` | Table | Tabella |
+| `Total Rank` | Total Rank | Posizione Totale |

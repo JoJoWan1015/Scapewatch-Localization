@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Откритие |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Готварска подправка |
 | `Chef's Spice` | Chef's Spice | Готварска подправка |
 | `Chef` | Chef | Готвач |
+| `Cards` | Cards | Карти |
+| `Table` | Table | Таблица |
+| `Total Rank` | Total Rank | Общ ранг |

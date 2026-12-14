@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] 요리사의 향신료 |
 | `Chef's Spice` | Chef's Spice | 요리사의 향신료 |
 | `Chef` | Chef | 요리사 |
+| `Cards` | Cards | 카드 |
+| `Table` | Table | 표 |
+| `Total Rank` | Total Rank | 총 순위 |

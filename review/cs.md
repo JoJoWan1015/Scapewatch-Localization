@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Kuchařovo koření |
 | `Chef's Spice` | Chef's Spice | Kuchařovo koření |
 | `Chef` | Chef | Kuchař |
+| `Cards` | Cards | Karty |
+| `Table` | Table | Tabulka |
+| `Total Rank` | Total Rank | Celkové pořadí |

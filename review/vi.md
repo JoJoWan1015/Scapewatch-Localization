@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Gia vị của đầu bếp |
 | `Chef's Spice` | Chef's Spice | Gia vị của đầu bếp |
 | `Chef` | Chef | Đầu bếp |
+| `Cards` | Cards | Thẻ |
+| `Table` | Table | Bảng |
+| `Total Rank` | Total Rank | Tổng hạng |

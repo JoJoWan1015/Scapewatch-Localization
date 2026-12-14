@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | กวี |
 | Discover | ค้นพบ |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] เครื่องเทศของกุ๊ก |
 | `Chef's Spice` | Chef's Spice | เครื่องเทศของกุ๊ก |
 | `Chef` | Chef | กุ๊ก |
+| `Cards` | Cards | การ์ด |
+| `Table` | Table | ตาราง |
+| `Total Rank` | Total Rank | อันดับรวม |

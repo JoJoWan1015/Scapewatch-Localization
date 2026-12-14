@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bárd |
 | Discover | Felfedezés |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Szakácsi fűszer |
 | `Chef's Spice` | Chef's Spice | Szakácsi fűszer |
 | `Chef` | Chef | Szakács |
+| `Cards` | Cards | Kártyák |
+| `Table` | Table | Táblázat |
+| `Total Rank` | Total Rank | Összesített rang |

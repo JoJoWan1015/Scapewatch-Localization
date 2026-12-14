@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Temukan |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Bumbu koki |
 | `Chef's Spice` | Chef's Spice | Bumbu koki |
 | `Chef` | Chef | Koki |
+| `Cards` | Cards | Kartu |
+| `Table` | Table | Tabel |
+| `Total Rank` | Total Rank | Peringkat Total |

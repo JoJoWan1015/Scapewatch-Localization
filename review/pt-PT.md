@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1514)
+## Lines to review (1517)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Tempero do chef |
 | `Chef's Spice` | Chef's Spice | Tempero do chef |
 | `Chef` | Chef | Chef |
+| `Cards` | Cards | Cartões |
+| `Table` | Table | Tabela |
+| `Total Rank` | Total Rank | Posição total |
