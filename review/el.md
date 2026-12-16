@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Βάρδος |
 | Discover | Ανακάλυψη |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Κάρτες |
 | `Table` | Table | Πίνακας |
 | `Total Rank` | Total Rank | Συνολική κατάταξη |
+| `Rift Shards` | Rift Shards | Θραύσματα Ρήγματος |
+| `Rift Potion` | Rift Potion | Φίλτρο Ρήγματος |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Χαώδες ύφασμα μανδύα Ρήγματος |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Θεόσταλτο ύφασμα μανδύα Ρήγματος |
+| `Chaos Cape` | Chaos Cape | Χαώδης μανδύας |
+| `God Cape` | God Cape | Θεόσταλτος μανδύας |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Φαρέτρα Ρήγματος του βελοποιού |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Φαρέτρα Ρήγματος του εμποτιστή |
+| `Rift Combat Monument` | Rift Combat Monument | Μνημείο μάχης Ρήγματος |
+| `Rift Skill Monument` | Rift Skill Monument | Μνημείο δεξιότητας Ρήγματος |
+| `Rift Combat Monuments` | Rift Combat Monuments | Μνημεία μάχης Ρήγματος |
+| `Rift Skill Monuments` | Rift Skill Monuments | Μνημεία δεξιότητας Ρήγματος |
+| `Combat Monuments` | Combat Monuments | Μνημεία μάχης |
+| `Skill Monuments` | Skill Monuments | Μνημεία δεξιότητας |
+| `Rift Points` | Rift Points | Πόντοι Ρήγματος |
+| `Rift Wings` | Rift Wings | Πτέρυγες Ρήγματος |
+| `No Rift Points left` | No Rift Points left | Δεν απομένουν πόντοι Ρήγματος |
+| `World Boss` | World Boss | Παγκόσμιο Αφεντικό |
+| `Dropped by the World Boss` | Dropped by the World Boss | Λεία από το Παγκόσμιο Αφεντικό |
+| `Drops from the World Boss.` | Drops from the World Boss. | Πέφτει από το Παγκόσμιο Αφεντικό. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Πέφτει από το Παγκόσμιο Αφεντικό. Μια επιτυχία δίνει ένα τυχαίο θεόσταλτο εργαλείο που δεν κατέχεις. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Πέφτει από το Παγκόσμιο Αφεντικό. Ξοδεύεται σε Φίλτρα Ρήγματος (Ζυθοποίηση) και στον Χαώδη / Θεόσταλτο μανδύα |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Πέφτει από το Παγκόσμιο Αφεντικό. Φτιάχνει τον Χαώδη μανδύα |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Πέφτει από το Παγκόσμιο Αφεντικό. Φτιάχνει τον Θεόσταλτο μανδύα |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Αυξάνει τις ανταμοιβές του Παγκόσμιου Αφεντικού. Κοστίζει 1 πόντο Ρήγματος (5 Μνημεία μάχης Ρήγματος). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Αυξάνει τις ανταμοιβές του Παγκόσμιου Αφεντικού. Κοστίζει 1 πόντο Ρήγματος (5 Μνημεία δεξιότητας Ρήγματος). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Αυξάνει την πιθανότητα αυτόματης κατάθεσης & αυτόματης επεξεργασίας |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Αυτόματη κατάθεση & αυτόματη επεξεργασία |
+| `Rift Tree Unlock` | Rift Tree Unlock | Ξεκλείδωμα δέντρου Ρήγματος |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Ξεκλείδωμα κατασκευής βελών |
+| `Missile Craft Unlock` | Missile Craft Unlock | Ξεκλείδωμα κατασκευής βλημάτων |
+| `Stacks with the other tiers` | Stacks with the other tiers | Συσσωρεύεται με τις άλλες βαθμίδες |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Φίλτρο Ρήγματος |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Φίλτρο Ρήγματος |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Φίλτρο Ρήγματος |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Χαώδες ύφασμα μανδύα Ρήγματος |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Θεόσταλτο ύφασμα μανδύα Ρήγματος |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Χαώδης μανδύας |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Θεόσταλτος μανδύας |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Μαγεμένο καλάμι |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Μαγεμένη αξίνα |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Μαγεμένο δρεπάνι |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Μαγεμένος αγωγός |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Μαγεμένο μυστρί |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Μαγεμένο αντικλείδι |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Μαγεμένο όργανο |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Μαγεμένα αθλητικά |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Μαχαίρι εξόντωσης |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Τυχερό φυλαχτό |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Μαγεμένο θυμιατήρι |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Μαγεμένο τηγάνι |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Μαγεμένο σφυρί |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Μαγεμένη σμίλη |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Μαγεμένο πρίσμα |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Μαγεμένο γουδί |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Μαγεμένα λέπια |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Μαγεμένος φακός |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Μαγεμένο φανάρι |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Μαγεμένο πόμολο |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Μαγεμένη λαβή |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Μαγεμένη εγκοπή |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Μαγεμένη χορδή τόξου |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Μαγεμένη σφαίρα |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Μαγεμένος καταλύτης |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Μαγεμένο ελατήριο |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Μαγεμένη ροδέλα |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Μαγεμένη αλοιφή |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Μαγεμένο κειμήλιο |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Φαρέτρα Ρήγματος του βελοποιού |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Φαρέτρα Ρήγματος του βελοποιού |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Φαρέτρα Ρήγματος του βελοποιού |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Φαρέτρα Ρήγματος του εμποτιστή |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Φαρέτρα Ρήγματος του εμποτιστή |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Φαρέτρα Ρήγματος του εμποτιστή |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Μαγεμένο κρανίο |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Μαγεμένη οχύρωση |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% ανταμοιβές Ρήγματος |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Δωρεάν αφετηρία, χωρίς στατιστικά. Ξόδεψε πόντους Ρήγματος σε όποια πτέρυγα θέλεις: {0} {1} = 1 πόντος Ρήγματος. Έχεις {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Δεν έχεις αρκετούς πόντους Ρήγματος ({0} {1} = 1 πόντος). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} συλλεγμένα = {1, plural, one {# πόντος Ρήγματος} other {# πόντοι Ρήγματος}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Ανταμοιβές Παγκόσμιου Αφεντικού {0}/{1} (βέλη: +{2}, βλήματα: +{3} ανά κατασκευή) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Οι Φαρέτρες Ρήγματος προσθέτουν πυρομαχικά σε κάθε κατασκευή βελών (του βελοποιού) ή εμποτισμό βλημάτων (του εμποτιστή). Ανά {0} Μνημεία Ρήγματος κερδίζεις έναν πόντο για την πτέρυγα Ρήγματος του δέντρου Εμβάθυνσης (Μάχη) ή Οχύρωσης (Δεξιότητα). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Ανά {0}: ένας πόντος για την πτέρυγα Ρήγματος του δέντρου {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} βέλος ανά κατασκευή |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} βλήμα ανά εμποτισμό |
+| `@rift_items_duration` | {0} gathered items duration | διάρκεια {0} συλλεγμένων αντικειμένων |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% πιθανότητα αυτόματης επεξεργασίας (όλες οι δεξιότητες) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% πιθανότητα αυτόματης κατάθεσης (όλες οι δεξιότητες) |

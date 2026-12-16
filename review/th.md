@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | กวี |
 | Discover | ค้นพบ |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | การ์ด |
 | `Table` | Table | ตาราง |
 | `Total Rank` | Total Rank | อันดับรวม |
+| `Rift Shards` | Rift Shards | เศษชิ้นรอยแยก |
+| `Rift Potion` | Rift Potion | ยารอยแยก |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | ผ้าทำผ้าคลุมรอยแยกวิปริต |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | ผ้าทำผ้าคลุมรอยแยกเทพ |
+| `Chaos Cape` | Chaos Cape | ผ้าคลุมวิปริต |
+| `God Cape` | God Cape | ผ้าคลุมเทพ |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | ซองธนูรอยแยกของช่างทำลูกธนู |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | ซองธนูรอยแยกของผู้เสริมพลัง |
+| `Rift Combat Monument` | Rift Combat Monument | อนุสาวรีย์การต่อสู้รอยแยก |
+| `Rift Skill Monument` | Rift Skill Monument | อนุสาวรีย์ทักษะรอยแยก |
+| `Rift Combat Monuments` | Rift Combat Monuments | อนุสาวรีย์การต่อสู้รอยแยก |
+| `Rift Skill Monuments` | Rift Skill Monuments | อนุสาวรีย์ทักษะรอยแยก |
+| `Combat Monuments` | Combat Monuments | อนุสาวรีย์การต่อสู้ |
+| `Skill Monuments` | Skill Monuments | อนุสาวรีย์ทักษะ |
+| `Rift Points` | Rift Points | แต้มรอยแยก |
+| `Rift Wings` | Rift Wings | ปีกรอยแยก |
+| `No Rift Points left` | No Rift Points left | ไม่มีแต้มรอยแยกเหลือ |
+| `World Boss` | World Boss | บอสโลก |
+| `Dropped by the World Boss` | Dropped by the World Boss | ดรอปจากบอสโลก |
+| `Drops from the World Boss.` | Drops from the World Boss. | ดรอปจากบอสโลก |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | ดรอปจากบอสโลก เมื่อสำเร็จจะได้รับเครื่องมือเทพแบบสุ่มที่คุณยังไม่มี |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | ดรอปจากบอสโลก ใช้สำหรับยารอยแยก (ปรุงยา) และผ้าคลุมวิปริต / เทพ |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | ดรอปจากบอสโลก ใช้ทำผ้าคลุมวิปริต |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | ดรอปจากบอสโลก ใช้ทำผ้าคลุมเทพ |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | เพิ่มรางวัลจากบอสโลก ใช้ 1 แต้มรอยแยก (อนุสาวรีย์การต่อสู้รอยแยก 5 ชิ้น) |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | เพิ่มรางวัลจากบอสโลก ใช้ 1 แต้มรอยแยก (อนุสาวรีย์ทักษะรอยแยก 5 ชิ้น) |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | เพิ่มโอกาสฝากธนาคารอัตโนมัติและแปรรูปอัตโนมัติ |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | ฝากธนาคารอัตโนมัติและแปรรูปอัตโนมัติ |
+| `Rift Tree Unlock` | Rift Tree Unlock | ปลดล็อกต้นไม้รอยแยก |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | ปลดล็อกการประดิษฐ์ลูกธนู |
+| `Missile Craft Unlock` | Missile Craft Unlock | ปลดล็อกการประดิษฐ์กระสุน |
+| `Stacks with the other tiers` | Stacks with the other tiers | สะสมรวมกับระดับอื่น |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] ยารอยแยก |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] ยารอยแยก |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] ยารอยแยก |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] ผ้าทำผ้าคลุมรอยแยกวิปริต |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] ผ้าทำผ้าคลุมรอยแยกเทพ |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] ผ้าคลุมวิปริต |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] ผ้าคลุมเทพ |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] คันเบ็ดต้องมนตร์ |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] อีเต้อต้องมนตร์ |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] เคียวต้องมนตร์ |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] ท่อนำพลังต้องมนตร์ |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] เกรียงต้องมนตร์ |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] เครื่องสะเดาะกุญแจต้องมนตร์ |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] เครื่องดนตรีต้องมนตร์ |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] รองเท้าผ้าใบต้องมนตร์ |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] มีดสังหารหมู่ |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] เครื่องรางนำโชค |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] กระถางธูปต้องมนตร์ |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] กระทะต้องมนตร์ |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] ค้อนต้องมนตร์ |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] สิ่วต้องมนตร์ |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] ปริซึมต้องมนตร์ |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] ครกต้องมนตร์ |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] เกล็ดต้องมนตร์ |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] เลนส์ต้องมนตร์ |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] โคมไฟต้องมนตร์ |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] หัวด้ามต้องมนตร์ |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] ด้ามจับต้องมนตร์ |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] รอยบากต้องมนตร์ |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] สายธนูต้องมนตร์ |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] ลูกแก้วต้องมนตร์ |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] ตัวเร่งปฏิกิริยาต้องมนตร์ |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] สปริงต้องมนตร์ |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] แผ่นชิมต้องมนตร์ |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] ขี้ผึ้งต้องมนตร์ |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] วัตถุโบราณต้องมนตร์ |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] ซองธนูรอยแยกของช่างทำลูกธนู |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] ซองธนูรอยแยกของช่างทำลูกธนู |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] ซองธนูรอยแยกของช่างทำลูกธนู |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] ซองธนูรอยแยกของผู้เสริมพลัง |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] ซองธนูรอยแยกของผู้เสริมพลัง |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] ซองธนูรอยแยกของผู้เสริมพลัง |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] กะโหลกต้องมนตร์ |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] ป้อมต้องมนตร์ |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% รางวัลรอยแยก |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | จุดเริ่มต้นฟรี ไม่มีค่าสถานะ ใช้แต้มรอยแยกกับปีกใดก็ได้: {1} {0} ชิ้น = 1 แต้มรอยแยก คุณมี {2} ชิ้น |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | แต้มรอยแยกไม่พอ ({1} {0} ชิ้น = 1 แต้ม) |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | สะสมแล้ว {0} = {1, plural, other {# แต้มรอยแยก}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | รางวัลบอสโลก {0}/{1} (ลูกธนู +{2}, กระสุน +{3} ต่อครั้ง) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | ซองธนูรอยแยกเพิ่มลูกธนูทุกครั้งที่ประดิษฐ์ลูกธนู (ของช่างทำลูกธนู) หรือเพิ่มกระสุนทุกครั้งที่เสริมพลังกระสุน (ของผู้เสริมพลัง) อนุสาวรีย์รอยแยกทุก {0} ชิ้นนับเป็น 1 แต้มสำหรับปีกรอยแยกของต้นไม้เจาะลึก (การต่อสู้) หรือเสริมกำลัง (ทักษะ) |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | ทุก {0} ชิ้นนับเป็น 1 แต้มสำหรับปีกรอยแยกของต้นไม้{1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} ลูกธนูต่อการประดิษฐ์ |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} กระสุนต่อการเสริมพลัง |
+| `@rift_items_duration` | {0} gathered items duration | ระยะเวลา {0} ไอเทมที่เก็บเกี่ยว |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% โอกาสแปรรูปอัตโนมัติ (ทุกสกิล) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% โอกาสฝากธนาคารอัตโนมัติ (ทุกสกิล) |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Kortit |
 | `Table` | Table | Taulukko |
 | `Total Rank` | Total Rank | Kokonaissijoitus |
+| `Rift Shards` | Rift Shards | Repeämäsirpaleet |
+| `Rift Potion` | Rift Potion | Repeämäjuoma |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Kaaosviitan repeämäkangas |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Jumalten viitan repeämäkangas |
+| `Chaos Cape` | Chaos Cape | Kaaosviitta |
+| `God Cape` | God Cape | Jumalten viitta |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Nuolentekijän repeämäviini |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Kyllästäjän repeämäviini |
+| `Rift Combat Monument` | Rift Combat Monument | Repeämätaistelumonumentti |
+| `Rift Skill Monument` | Rift Skill Monument | Repeämätaitomonumentti |
+| `Rift Combat Monuments` | Rift Combat Monuments | Repeämätaistelumonumenttia |
+| `Rift Skill Monuments` | Rift Skill Monuments | Repeämätaitomonumenttia |
+| `Combat Monuments` | Combat Monuments | Taistelumonumentit |
+| `Skill Monuments` | Skill Monuments | Taitomonumentit |
+| `Rift Points` | Rift Points | Repeämäpisteet |
+| `Rift Wings` | Rift Wings | Repeämäsiivet |
+| `No Rift Points left` | No Rift Points left | Ei repeämäpisteitä jäljellä |
+| `World Boss` | World Boss | Maailmanpomo |
+| `Dropped by the World Boss` | Dropped by the World Boss | Maailmanpomon pudottama |
+| `Drops from the World Boss.` | Drops from the World Boss. | Putoaa maailmanpomolta. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Putoaa maailmanpomolta. Osuma antaa satunnaisen jumalten työkalun, jota et vielä omista. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Putoaa maailmanpomolta. Käytetään Repeämäjuomiin (Pane) ja Kaaosviittaan / Jumalten viittaan |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Putoaa maailmanpomolta. Käytetään Kaaosviittaan |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Putoaa maailmanpomolta. Käytetään Jumalten viittaan |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Kasvattaa maailmanpomon palkintoja. Maksaa 1 repeämäpisteen (5 Repeämätaistelumonumenttia). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Kasvattaa maailmanpomon palkintoja. Maksaa 1 repeämäpisteen (5 Repeämätaitomonumenttia). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Nostaa mahdollisuutta autopankitukseen ja autojalostukseen |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Autopankitus ja autojalostus |
+| `Rift Tree Unlock` | Rift Tree Unlock | Repeämäpuun avaus |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Nuolenvalmistuksen avaus |
+| `Missile Craft Unlock` | Missile Craft Unlock | Ammusvalmistuksen avaus |
+| `Stacks with the other tiers` | Stacks with the other tiers | Pinoutuu muiden tasojen kanssa |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Repeämäjuoma |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Repeämäjuoma |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Repeämäjuoma |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Kaaosviitan repeämäkangas |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Jumalten viitan repeämäkangas |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Kaaosviitta |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Jumalten viitta |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Lumottu vapa |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Lumottu hakku |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Lumottu sirppi |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Lumottu johdin |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Lumottu istutuslapio |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Lumottu tiirikka |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Lumottu soitin |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Lumotut lenkkarit |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Karsintaveitsi |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Onnenamuletti |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Lumottu suitsutusastia |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Lumottu paistinpannu |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Lumottu vasara |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Lumottu taltta |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Lumottu prisma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Lumottu huhmar |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Lumotut suomut |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lumottu linssi |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Lumottu lyhty |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Lumottu ponsi |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Lumottu kahva |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Lumottu lovi |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Lumottu jousenjänne |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Lumottu pallo |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Lumottu katalyytti |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Lumottu jousi |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Lumottu välilevy |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Lumottu voide |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Lumottu pyhäinjäännös |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Nuolentekijän repeämäviini |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Nuolentekijän repeämäviini |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Nuolentekijän repeämäviini |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Kyllästäjän repeämäviini |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Kyllästäjän repeämäviini |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kyllästäjän repeämäviini |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Lumottu pääkallo |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Lumottu varustus |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% repeämäpalkinnot |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ilmainen aloitus, ei ominaisuuksia. Käytä repeämäpisteitä kumpaan tahansa siipeen: {0} {1} = 1 repeämäpiste. Sinulla on {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Ei tarpeeksi repeämäpisteitä ({0} {1} = 1 piste). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} kerätty = {1, plural, one {# repeämäpiste} other {# repeämäpistettä}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Maailmanpomon palkinnot {0}/{1} (nuolet +{2}, ammukset +{3} per valmistus) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Repeämäviinet tuottavat lisää ammuksia jokaisessa nuolten valmistuksessa (Nuolentekijän) tai ammusten kyllästyksessä (Kyllästäjän). Jokainen {0} repeämämonumentin erä antaa pisteen Syöksypuun (Taistelu) tai Vahvistuspuun (Taito) repeämäsiipeen. |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Jokainen {0} kappaleen erä antaa pisteen {1}-puun repeämäsiipeen |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} nuoli per valmistus |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} ammus per kyllästys |
+| `@rift_items_duration` | {0} gathered items duration | {0} kerätyn esineen kesto |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% mahdollisuus autojalostukseen (kaikki taidot) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% mahdollisuus autopankitukseen (kaikki taidot) |

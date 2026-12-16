@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Ozan |
 | Discover | Keşfet |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Kartlar |
 | `Table` | Table | Tablo |
 | `Total Rank` | Total Rank | Toplam Sıralama |
+| `Rift Shards` | Rift Shards | Yarık kıymıkları |
+| `Rift Potion` | Rift Potion | Yarık iksiri |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Kaos Yarık pelerin kumaşı |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Tanrısal Yarık pelerin kumaşı |
+| `Chaos Cape` | Chaos Cape | Kaos pelerini |
+| `God Cape` | God Cape | Tanrısal pelerin |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Ok ustasının Yarık okluğu |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Aşılayıcının Yarık okluğu |
+| `Rift Combat Monument` | Rift Combat Monument | Yarık dövüş anıtı |
+| `Rift Skill Monument` | Rift Skill Monument | Yarık yetenek anıtı |
+| `Rift Combat Monuments` | Rift Combat Monuments | Yarık dövüş anıtı |
+| `Rift Skill Monuments` | Rift Skill Monuments | Yarık yetenek anıtı |
+| `Combat Monuments` | Combat Monuments | Dövüş Anıtları |
+| `Skill Monuments` | Skill Monuments | Yetenek Anıtları |
+| `Rift Points` | Rift Points | Yarık Puanı |
+| `Rift Wings` | Rift Wings | Yarık Kanatları |
+| `No Rift Points left` | No Rift Points left | Yarık puanı kalmadı |
+| `World Boss` | World Boss | Dünya Patronu |
+| `Dropped by the World Boss` | Dropped by the World Boss | Dünya Patronu'ndan düşer |
+| `Drops from the World Boss.` | Drops from the World Boss. | Dünya Patronu'ndan düşer. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Dünya Patronu'ndan düşer. İsabet, sahip olmadığınız rastgele bir Tanrısal alet verir. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Dünya Patronu'ndan düşer. Yarık iksirlerine (Demle) ve Kaos / Tanrısal pelerine harcanır |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Dünya Patronu'ndan düşer. Kaos pelerinini üretir |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Dünya Patronu'ndan düşer. Tanrısal pelerini üretir |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Dünya Patronu ödüllerini artırır. Bedeli 1 Yarık Puanı (5 Yarık dövüş anıtı). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Dünya Patronu ödüllerini artırır. Bedeli 1 Yarık Puanı (5 Yarık yetenek anıtı). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Otomatik bankaya gönderme ve otomatik işleme şansını artırır |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Otomatik bankaya gönderme ve otomatik işleme |
+| `Rift Tree Unlock` | Rift Tree Unlock | Yarık ağacı kilidini aç |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Ok üretimi kilidini aç |
+| `Missile Craft Unlock` | Missile Craft Unlock | Mermi üretimi kilidi açma |
+| `Stacks with the other tiers` | Stacks with the other tiers | Diğer kademelerle birikir |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Yarık iksiri |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Yarık iksiri |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Yarık iksiri |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Kaos Yarık pelerin kumaşı |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Tanrısal Yarık pelerin kumaşı |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Kaos pelerini |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Tanrısal pelerin |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Büyülü olta |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Büyülü kazma |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Büyülü orak |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Büyülü kanal |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Büyülü mala |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Büyülü maymuncuk |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Büyülü çalgı |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Büyülü spor ayakkabı |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Ayıklayan bıçak |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Şanslı tılsım |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Büyülü buhurdan |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Büyülü tava |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Büyülü çekiç |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Büyülü keski |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Büyülü prizma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Büyülü havan |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Büyülü pul |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Büyülü mercek |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Büyülü fener |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Büyülü topuz |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Büyülü kabza |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Büyülü çentik |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Büyülü yay kirişi |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Büyülü küre |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Büyülü katalizör |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Büyülü yay |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Büyülü kama |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Büyülü merhem |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Büyülü kalıntı |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Ok ustasının Yarık okluğu |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Ok ustasının Yarık okluğu |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Ok ustasının Yarık okluğu |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Aşılayıcının Yarık okluğu |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Aşılayıcının Yarık okluğu |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Aşılayıcının Yarık okluğu |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Büyülü kafatası |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Büyülü tahkimat |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% Yarık ödülleri |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ücretsiz başlangıç, istatistik yok. Yarık Puanlarını iki kanattan birine harca: {0} {1} = 1 Yarık Puanı. Sende {2} var. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Yeterli Yarık Puanı yok ({0} {1} = 1 puan). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} toplandı = {1, plural, one {# Yarık Puanı} other {# Yarık Puanı}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Dünya Patronu ödülleri {0}/{1} (üretim başına +{2} ok, +{3} mermi) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Yarık oklukları her ok üretimine (Ok ustasının) veya mermi aşılamasına (Aşılayıcının) cephane ekler. Her {0} Yarık anıtı, Derinlik (Dövüş) veya Tahkim (Yetenek) ağacının Yarık kanadı için bir puandır. |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Her {0}, {1} ağacının Yarık kanadı için bir puandır |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | Üretim başına +{0} ok |
+| `@rift_quiver_missile` | +{0} missile per Imbue | Aşılama başına +{0} mermi |
+| `@rift_items_duration` | {0} gathered items duration | {0} toplanan eşya süresi |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% otomatik işleme şansı (tüm beceriler) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% otomatik bankaya gönderme şansı (tüm beceriler) |

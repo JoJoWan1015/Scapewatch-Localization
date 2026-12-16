@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Oppdag |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Kort |
 | `Table` | Table | Tabell |
 | `Total Rank` | Total Rank | Total rang |
+| `Rift Shards` | Rift Shards | Rift-skår |
+| `Rift Potion` | Rift Potion | Rift-eliksir |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Kaos-riftkappestoff |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Gude-riftkappestoff |
+| `Chaos Cape` | Chaos Cape | Kaos-kappe |
+| `God Cape` | God Cape | Gude-kappe |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Pilmakerens rift-kogger |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Gjennomsyrerens rift-kogger |
+| `Rift Combat Monument` | Rift Combat Monument | Rift-kampmonument |
+| `Rift Skill Monument` | Rift Skill Monument | Rift-ferdighetsmonument |
+| `Rift Combat Monuments` | Rift Combat Monuments | Rift-kampmonumenter |
+| `Rift Skill Monuments` | Rift Skill Monuments | Rift-ferdighetsmonumenter |
+| `Combat Monuments` | Combat Monuments | Kampmonumenter |
+| `Skill Monuments` | Skill Monuments | Ferdighetsmonumenter |
+| `Rift Points` | Rift Points | Rift-poeng |
+| `Rift Wings` | Rift Wings | Rift-fløyer |
+| `No Rift Points left` | No Rift Points left | Ingen rift-poeng igjen |
+| `World Boss` | World Boss | Verdensboss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Sluppet av verdensbossen |
+| `Drops from the World Boss.` | Drops from the World Boss. | Slippes av verdensbossen. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Slippes av verdensbossen. Et treff gir et tilfeldig gude-verktøy som du ikke eier ennå. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Slippes av verdensbossen. Brukes på Rift-eliksirer (Brygg) og Kaos-/Gude-kappen |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Slippes av verdensbossen. Brukes til Kaos-kappen |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Slippes av verdensbossen. Brukes til Gude-kappen |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Øker belønningene fra verdensbossen. Koster 1 rift-poeng (5 Rift-kampmonumenter). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Øker belønningene fra verdensbossen. Koster 1 rift-poeng (5 Rift-ferdighetsmonumenter). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Øker sjansen for autobanking og autobearbeiding |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Autobanking og autobearbeiding |
+| `Rift Tree Unlock` | Rift Tree Unlock | Rift-tre-opplåsing |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Pilhåndverk-opplåsing |
+| `Missile Craft Unlock` | Missile Craft Unlock | Kastevåpenhåndverk-opplåsing |
+| `Stacks with the other tiers` | Stacks with the other tiers | Legges sammen med de andre nivåene |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Rift-eliksir |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Rift-eliksir |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Rift-eliksir |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Kaos-riftkappestoff |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Gude-riftkappestoff |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Kaos-kappe |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Gude-kappe |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Fortryllet fiskestang |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Fortryllet hakke |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Fortryllet sigd |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Fortryllet ledekanal |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Fortryllet planteskje |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Fortryllet dirk |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Fortryllet instrument |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Fortryllede joggesko |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Utrenskningskniv |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Heldig amulett |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Fortryllet røkelseskar |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Fortryllet stekepanne |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Fortryllet hammer |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Fortryllet meisel |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Fortryllet prisme |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Fortryllet morter |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Fortryllede skjell |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Fortryllet linse |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Fortryllet lykt |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Fortryllet knapp |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Fortryllet grep |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Fortryllet hakk |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Fortryllet buestreng |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Fortryllet kule |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Fortryllet katalysator |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Fortryllet fjær |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Fortryllet mellomlegg |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Fortryllet salve |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Fortryllet relikvie |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Pilmakerens rift-kogger |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Pilmakerens rift-kogger |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Pilmakerens rift-kogger |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Gjennomsyrerens rift-kogger |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Gjennomsyrerens rift-kogger |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Gjennomsyrerens rift-kogger |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Fortryllet hodeskalle |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortryllet befestning |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% rift-belønninger |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, ingen statistikk. Bruk rift-poeng på en av de to fløyene: {0} {1} = 1 rift-poeng. Du har {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Ikke nok rift-poeng ({0} {1} = 1 poeng). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} samlet = {1, plural, one {# rift-poeng} other {# rift-poeng}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Verdensboss-belønninger {0}/{1} (piler +{2}, kastevåpen +{3} per laging) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Rift-koggere gir ekstra ammunisjon ved hver laging av piler (Pilmakerens) eller gjennomsyring av kastevåpen (Gjennomsyrerens). For hver {0} Rift-monumenter får du ett poeng til rift-fløyen i Dypdykk-treet (Kamp) eller Forsterkning-treet (Ferdighet). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | For hver {0} får du ett poeng til rift-fløyen i {1}-treet |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} pil per laging |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} kastevåpen per gjennomsyring |
+| `@rift_items_duration` | {0} gathered items duration | varer {0} sankede gjenstander |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% sjanse for autobearbeiding (alle ferdigheter) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% sjanse for autobanking (alle ferdigheter) |

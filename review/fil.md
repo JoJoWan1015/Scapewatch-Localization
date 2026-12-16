@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Tuklasin |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Mga card |
 | `Table` | Table | Talahanayan |
 | `Total Rank` | Total Rank | Kabuuang Ranggo |
+| `Rift Shards` | Rift Shards | Mga tipak ng Bitak |
+| `Rift Potion` | Rift Potion | Posyon ng Bitak |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Tela ng Bitak para sa kapa ng kaguluhan |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Tela ng Bitak para sa kapa ng diyos |
+| `Chaos Cape` | Chaos Cape | Kapa ng kaguluhan |
+| `God Cape` | God Cape | Kapa ng diyos |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Kaluban ng Bitak ng tagagawa ng palaso |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Kaluban ng Bitak ng tagabigay-bisa |
+| `Rift Combat Monument` | Rift Combat Monument | Monumento ng kombat ng Bitak |
+| `Rift Skill Monument` | Rift Skill Monument | Monumento ng kasanayan ng Bitak |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monumento ng kombat ng Bitak |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumento ng kasanayan ng Bitak |
+| `Combat Monuments` | Combat Monuments | Monumento ng kombat |
+| `Skill Monuments` | Skill Monuments | Monumento ng kasanayan |
+| `Rift Points` | Rift Points | Puntos ng Bitak |
+| `Rift Wings` | Rift Wings | Mga pakpak ng Bitak |
+| `No Rift Points left` | No Rift Points left | Wala nang natitirang puntos ng Bitak |
+| `World Boss` | World Boss | Pandaigdigang Boss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Inihuhulog ng Pandaigdigang Boss |
+| `Drops from the World Boss.` | Drops from the World Boss. | Nahuhulog mula sa Pandaigdigang Boss. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Nahuhulog mula sa Pandaigdigang Boss. Ang isang tama ay nagbibigay ng random na kasangkapan ng diyos na wala ka pa. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Nahuhulog mula sa Pandaigdigang Boss. Ginagamit sa mga Posyon ng Bitak (Magbrew) at sa Kapa ng kaguluhan / diyos |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Nahuhulog mula sa Pandaigdigang Boss. Ginagamit sa paggawa ng Kapa ng kaguluhan |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Nahuhulog mula sa Pandaigdigang Boss. Ginagamit sa paggawa ng Kapa ng diyos |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Pinapataas ang mga gantimpala ng Pandaigdigang Boss. Nagkakahalaga ng 1 puntos ng Bitak (5 Monumento ng kombat ng Bitak). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Pinapataas ang mga gantimpala ng Pandaigdigang Boss. Nagkakahalaga ng 1 puntos ng Bitak (5 Monumento ng kasanayan ng Bitak). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Pinapataas ang tsansa ng awtomatikong pag-bangko at awtomatikong pagproseso |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Awtomatikong pag-bangko at awtomatikong pagproseso |
+| `Rift Tree Unlock` | Rift Tree Unlock | Pag-unlock ng Puno ng Bitak |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Pag-unlock ng Paggawa ng palaso |
+| `Missile Craft Unlock` | Missile Craft Unlock | Pag-unlock ng paggawa ng misil |
+| `Stacks with the other tiers` | Stacks with the other tiers | Nagsasalansan sa ibang mga antas |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Posyon ng Bitak |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Posyon ng Bitak |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Posyon ng Bitak |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Tela ng Bitak para sa kapa ng kaguluhan |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Tela ng Bitak para sa kapa ng diyos |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Kapa ng kaguluhan |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Kapa ng diyos |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Engkantadong baras |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Engkantadong piko |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Engkantadong karit |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Engkantadong daluyan |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Engkantadong dulos |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Engkantadong panghimok-kandado |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Engkantadong instrumento |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Engkantadong sapatos |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Kutsilyo ng pamumugot |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Maswerteng anting-anting |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Engkantadong insensaryo |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Engkantadong kawali |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Engkantadong martilyo |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Engkantadong pait |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Engkantadong prisma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Engkantadong almires |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Engkantadong kaliskis |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Engkantadong lente |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Engkantadong parol |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Engkantadong puluhan |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Engkantadong hawakan |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Engkantadong gilit |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Engkantadong kuwerdas ng pana |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Engkantadong orb |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Engkantadong katalista |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Engkantadong muelye |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Engkantadong pansingit |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Engkantadong pamahid |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Engkantadong relikya |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Kaluban ng Bitak ng tagagawa ng palaso |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Kaluban ng Bitak ng tagagawa ng palaso |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Kaluban ng Bitak ng tagagawa ng palaso |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Kaluban ng Bitak ng tagabigay-bisa |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Kaluban ng Bitak ng tagabigay-bisa |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kaluban ng Bitak ng tagabigay-bisa |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Engkantadong bungo |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Engkantadong muog |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% gantimpala ng Bitak |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Libreng simula, walang stats. Gastusin ang puntos ng Bitak sa alinmang pakpak: {0} {1} = 1 puntos ng Bitak. Mayroon kang {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Kulang ang puntos ng Bitak ({0} {1} = 1 puntos). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} nakolekta = {1, plural, one {# puntos ng Bitak} other {# puntos ng Bitak}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Mga Gantimpala ng Pandaigdigang Boss {0}/{1} (+{2} palaso, +{3} misil kada paggawa) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Nagdadagdag ang mga Kaluban ng Bitak ng bala sa bawat paggawa ng palaso (tagagawa ng palaso) o pagbibigay-bisa ng misil (tagabigay-bisa). Bawat {0} Monumento ng Bitak ay isang puntos para sa pakpak ng Bitak ng Puno ng Lusong (Kombat) o Patibay (Kasanayan). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Bawat {0} ay isang puntos para sa pakpak ng Bitak ng Puno ng {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} palaso kada paggawa |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} misil kada pagbibigay-bisa |
+| `@rift_items_duration` | {0} gathered items duration | Tagal na {0} naipong item |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% tsansa ng awtomatikong pagproseso (lahat ng skill) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% tsansa ng awtomatikong pag-bangko (lahat ng skill) |

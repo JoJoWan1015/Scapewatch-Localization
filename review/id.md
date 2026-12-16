@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Temukan |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Kartu |
 | `Table` | Table | Tabel |
 | `Total Rank` | Total Rank | Peringkat Total |
+| `Rift Shards` | Rift Shards | Serpihan Celah |
+| `Rift Potion` | Rift Potion | Ramuan Celah |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Kain Celah jubah kekacauan |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Kain Celah jubah dewa |
+| `Chaos Cape` | Chaos Cape | Jubah kekacauan |
+| `God Cape` | God Cape | Jubah dewa |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Tabung panah Celah Perajin Panah |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Tabung panah Celah Penyerap |
+| `Rift Combat Monument` | Rift Combat Monument | Monumen Tempur Celah |
+| `Rift Skill Monument` | Rift Skill Monument | Monumen Keahlian Celah |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monumen Tempur Celah |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumen Keahlian Celah |
+| `Combat Monuments` | Combat Monuments | Monumen Tempur |
+| `Skill Monuments` | Skill Monuments | Monumen Keahlian |
+| `Rift Points` | Rift Points | Poin Celah |
+| `Rift Wings` | Rift Wings | Sayap Celah |
+| `No Rift Points left` | No Rift Points left | Tidak ada Poin Celah tersisa |
+| `World Boss` | World Boss | Bos Dunia |
+| `Dropped by the World Boss` | Dropped by the World Boss | Dijatuhkan oleh Bos Dunia |
+| `Drops from the World Boss.` | Drops from the World Boss. | Jatuh dari Bos Dunia. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Jatuh dari Bos Dunia. Satu keberhasilan memberikan alat dewa acak yang belum kamu miliki. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Jatuh dari Bos Dunia. Dipakai untuk Ramuan Celah (Seduh) dan Jubah kekacauan / dewa |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Jatuh dari Bos Dunia. Untuk membuat Jubah kekacauan |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Jatuh dari Bos Dunia. Untuk membuat Jubah dewa |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Meningkatkan hadiah Bos Dunia. Biaya 1 Poin Celah (5 Monumen Tempur Celah). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Meningkatkan hadiah Bos Dunia. Biaya 1 Poin Celah (5 Monumen Keahlian Celah). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Meningkatkan peluang simpan ke bank otomatis & olah otomatis |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Simpan ke bank otomatis & olah otomatis |
+| `Rift Tree Unlock` | Rift Tree Unlock | Buka pohon Celah |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Buka pembuatan anak panah |
+| `Missile Craft Unlock` | Missile Craft Unlock | Pembuka Pembuatan Proyektil |
+| `Stacks with the other tiers` | Stacks with the other tiers | Bertumpuk dengan tingkat lainnya |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Ramuan Celah |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Ramuan Celah |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Ramuan Celah |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Kain Celah jubah kekacauan |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Kain Celah jubah dewa |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Jubah kekacauan |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Jubah dewa |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Joran tersihir |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Beliung tersihir |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Sabit tersihir |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Saluran tersihir |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Sekop tanam tersihir |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Pembuka kunci tersihir |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Instrumen tersihir |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Sepatu lari tersihir |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Pisau penyiangan |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Jimat keberuntungan |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Pedupaan tersihir |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Wajan tersihir |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Palu tersihir |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Pahat tersihir |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Prisma tersihir |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Lumpang tersihir |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Sisik tersihir |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lensa tersihir |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Lentera tersihir |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Gagang pedang tersihir |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Pegangan tersihir |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Takik tersihir |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Tali busur tersihir |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Bola tersihir |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Katalis tersihir |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Pegas tersihir |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Pengganjal tersihir |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Salep tersihir |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Relik tersihir |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Tabung panah Celah Perajin Panah |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Tabung panah Celah Perajin Panah |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Tabung panah Celah Perajin Panah |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Tabung panah Celah Penyerap |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Tabung panah Celah Penyerap |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Tabung panah Celah Penyerap |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Tengkorak tersihir |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Benteng tersihir |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% hadiah Celah |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Awal gratis, tanpa stat. Habiskan Poin Celah di salah satu sayap: {0} {1} = 1 Poin Celah. Kamu punya {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Poin Celah tidak cukup ({0} {1} = 1 poin). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} terkumpul = {1, plural, other {# Poin Celah}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Hadiah Bos Dunia {0}/{1} (+{2} anak panah, +{3} proyektil per pembuatan) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Tabung panah Celah menambah amunisi di setiap pembuatan anak panah (Perajin Panah) atau penyerapan proyektil (Penyerap). Setiap {0} Monumen Celah bernilai satu poin untuk sayap Celah di pohon Gali (Tempur) atau Perkuat (Keahlian). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Setiap {0} bernilai satu poin untuk sayap Celah di pohon {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} anak panah per pembuatan |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} proyektil per penyerapan |
+| `@rift_items_duration` | {0} gathered items duration | Durasi {0} item terkumpul |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% peluang olah otomatis (semua skill) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% peluang simpan ke bank otomatis (semua skill) |

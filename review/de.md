@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Entdecken |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Karten |
 | `Table` | Table | Tabelle |
 | `Total Rank` | Total Rank | Gesamtrang |
+| `Rift Shards` | Rift Shards | Riss-Splitter |
+| `Rift Potion` | Rift Potion | Riss-Trank |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Chaos-Riss-Umhangstoff |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Götter-Riss-Umhangstoff |
+| `Chaos Cape` | Chaos Cape | Chaos-Umhang |
+| `God Cape` | God Cape | Götter-Umhang |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Riss-Köcher des Pfeilmachers |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Riss-Köcher des Durchdringers |
+| `Rift Combat Monument` | Rift Combat Monument | Riss-Kampfmonument |
+| `Rift Skill Monument` | Rift Skill Monument | Riss-Fertigkeitsmonument |
+| `Rift Combat Monuments` | Rift Combat Monuments | Riss-Kampfmonumente |
+| `Rift Skill Monuments` | Rift Skill Monuments | Riss-Fertigkeitsmonumente |
+| `Combat Monuments` | Combat Monuments | Kampfmonumente |
+| `Skill Monuments` | Skill Monuments | Fertigkeitsmonumente |
+| `Rift Points` | Rift Points | Riss-Punkte |
+| `Rift Wings` | Rift Wings | Riss-Flügel |
+| `No Rift Points left` | No Rift Points left | Keine Riss-Punkte übrig |
+| `World Boss` | World Boss | Weltboss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Beute vom Weltboss |
+| `Drops from the World Boss.` | Drops from the World Boss. | Droppt beim Weltboss. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Droppt beim Weltboss. Ein Treffer gewährt ein zufälliges Götter-Werkzeug, das du noch nicht besitzt. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Droppt beim Weltboss. Wird für Riss-Tränke (Brauen) und den Chaos-/Götter-Umhang ausgegeben |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Droppt beim Weltboss. Ergibt den Chaos-Umhang |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Droppt beim Weltboss. Ergibt den Götter-Umhang |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Erhöht die Weltboss-Belohnungen. Kostet 1 Riss-Punkt (5 Riss-Kampfmonumente). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Erhöht die Weltboss-Belohnungen. Kostet 1 Riss-Punkt (5 Riss-Fertigkeitsmonumente). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Erhöht die Chance auf Auto-Einlagerung & Auto-Verarbeitung |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Auto-Einlagerung & Auto-Verarbeitung |
+| `Rift Tree Unlock` | Rift Tree Unlock | Riss-Baum-Freischaltung |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Pfeilherstellungs-Freischaltung |
+| `Missile Craft Unlock` | Missile Craft Unlock | Geschossherstellungs-Freischaltung |
+| `Stacks with the other tiers` | Stacks with the other tiers | Stapelt sich mit den anderen Stufen |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Riss-Trank |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Riss-Trank |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Riss-Trank |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Chaos-Riss-Umhangstoff |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Götter-Riss-Umhangstoff |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Chaos-Umhang |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Götter-Umhang |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] verzauberte Angel |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] verzauberte Spitzhacke |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] verzauberte Sichel |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] verzauberter Leitkanal |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] verzauberte Pflanzkelle |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] verzauberter Dietrich |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] verzaubertes Instrument |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] verzauberte Turnschuhe |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Ausmerzungsmesser |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Glückstalisman |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] verzaubertes Weihrauchfass |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] verzauberte Pfanne |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] verzauberter Hammer |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] verzauberter Meißel |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] verzaubertes Prisma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] verzauberter Mörser |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] verzauberte Schuppen |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] verzauberte Linse |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] verzauberte Laterne |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] verzauberter Knauf |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] verzauberter Griff |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] verzauberte Kerbe |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] verzauberte Bogensehne |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] verzauberte Kugel |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] verzauberter Katalysator |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] verzauberte Feder |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] verzauberte Unterlegscheibe |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] verzauberte Salbe |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] verzaubertes Relikt |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Riss-Köcher des Pfeilmachers |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Riss-Köcher des Pfeilmachers |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Riss-Köcher des Pfeilmachers |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Riss-Köcher des Durchdringers |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Riss-Köcher des Durchdringers |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Riss-Köcher des Durchdringers |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] verzauberter Schädel |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] verzauberte Befestigung |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% Riss-Belohnungen |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Freier Start, keine Werte. Gib Riss-Punkte in einem der beiden Flügel aus: {0} {1} = 1 Riss-Punkt. Du hast {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nicht genug Riss-Punkte ({0} {1} = 1 Punkt). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} gesammelt = {1, plural, one {# Riss-Punkt} other {# Riss-Punkte}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Weltboss-Belohnungen {0}/{1} (Pfeile +{2}, Geschosse +{3} pro Herstellung) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Riss-Köcher fügen jeder Pfeilherstellung (Pfeilmacher) oder jedem Durchdringen von Geschossen (Durchdringer) Munition hinzu. Je {0} Riss-Monumente ergeben einen Punkt für den Riss-Flügel des Ergründen-Baums (Kampf) oder des Festigen-Baums (Fertigkeit). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Je {0} ergeben einen Punkt für den Riss-Flügel des {1}-Baums |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} Pfeil pro Herstellung |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} Geschoss pro Durchdringen |
+| `@rift_items_duration` | {0} gathered items duration | Dauer: {0} gesammelte Gegenstände |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% Chance auf Auto-Verarbeitung (alle Skills) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% Chance auf Auto-Einlagerung (alle Skills) |

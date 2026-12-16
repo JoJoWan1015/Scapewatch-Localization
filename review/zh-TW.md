@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | 卡片 |
 | `Table` | Table | 表格 |
 | `Total Rank` | Total Rank | 總排名 |
+| `Rift Shards` | Rift Shards | 裂隙碎片 |
+| `Rift Potion` | Rift Potion | 裂隙藥水 |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | 混沌裂隙披風布料 |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | 神級裂隙披風布料 |
+| `Chaos Cape` | Chaos Cape | 混沌披風 |
+| `God Cape` | God Cape | 神級披風 |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | 製箭師裂隙箭袋 |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | 灌注師裂隙箭袋 |
+| `Rift Combat Monument` | Rift Combat Monument | 裂隙戰鬥紀念碑 |
+| `Rift Skill Monument` | Rift Skill Monument | 裂隙技能紀念碑 |
+| `Rift Combat Monuments` | Rift Combat Monuments | 裂隙戰鬥紀念碑 |
+| `Rift Skill Monuments` | Rift Skill Monuments | 裂隙技能紀念碑 |
+| `Combat Monuments` | Combat Monuments | 戰鬥紀念碑 |
+| `Skill Monuments` | Skill Monuments | 技能紀念碑 |
+| `Rift Points` | Rift Points | 裂隙點數 |
+| `Rift Wings` | Rift Wings | 裂隙分支 |
+| `No Rift Points left` | No Rift Points left | 沒有剩餘裂隙點數 |
+| `World Boss` | World Boss | 世界首領 |
+| `Dropped by the World Boss` | Dropped by the World Boss | 由世界首領掉落 |
+| `Drops from the World Boss.` | Drops from the World Boss. | 從世界首領掉落。 |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | 從世界首領掉落。命中時隨機獲得一件未擁有的神級工具。 |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | 從世界首領掉落。用於裂隙藥水（釀造）及混沌/神級披風 |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | 從世界首領掉落。用於製作混沌披風 |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | 從世界首領掉落。用於製作神級披風 |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | 提升世界首領獎勵。消耗 1 點裂隙點數（5 個裂隙戰鬥紀念碑）。 |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | 提升世界首領獎勵。消耗 1 點裂隙點數（5 個裂隙技能紀念碑）。 |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | 提升自動存入銀行機率和自動加工機率 |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | 自動存入銀行與自動加工 |
+| `Rift Tree Unlock` | Rift Tree Unlock | 裂隙天賦樹解鎖 |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | 製箭解鎖 |
+| `Missile Craft Unlock` | Missile Craft Unlock | 彈丸製作解鎖 |
+| `Stacks with the other tiers` | Stacks with the other tiers | 可與其他階疊加 |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] 裂隙藥水 |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] 裂隙藥水 |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] 裂隙藥水 |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] 混沌裂隙披風布料 |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] 神級裂隙披風布料 |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] 混沌披風 |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] 神級披風 |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] 附魔釣竿 |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] 附魔鎬 |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] 附魔鐮刀 |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] 附魔導管 |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] 附魔園藝鏟 |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] 附魔撬鎖器 |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] 附魔樂器 |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] 附魔運動鞋 |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] 剔除小刀 |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] 幸運護身符 |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] 附魔香爐 |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] 附魔煎鍋 |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] 附魔戰錘 |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] 附魔鑿子 |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] 附魔稜鏡 |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] 附魔研缽 |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] 附魔鱗片 |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] 附魔透鏡 |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] 附魔提燈 |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] 附魔劍柄頭 |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] 附魔握柄 |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] 附魔弦槽 |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] 附魔弓弦 |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] 附魔寶珠 |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] 附魔催化劑 |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] 附魔彈簧 |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] 附魔墊片 |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] 附魔藥膏 |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] 附魔聖物 |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] 製箭師裂隙箭袋 |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] 製箭師裂隙箭袋 |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] 製箭師裂隙箭袋 |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] 灌注師裂隙箭袋 |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] 灌注師裂隙箭袋 |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 灌注師裂隙箭袋 |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 附魔頭骨 |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 附魔壁壘 |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 裂隙獎勵 |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 免費起點，無屬性。裂隙點數可用於任一分支：{0} 個{1} = 1 點裂隙點數。你擁有 {2} 個。 |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 裂隙點數不足（{0} 個{1} = 1 點）。 |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | 已收集 {0} 個 = {1, plural, other {# 點裂隙點數}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | 世界首領獎勵 {0}/{1}（每次製作箭 +{2}、彈丸 +{3}） |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | 裂隙箭袋會在每次製箭（製箭師）或灌注彈丸（灌注師）時額外產出彈藥。每 {0} 個裂隙紀念碑可為探淵（戰鬥）或築壘（技能）天賦樹的裂隙分支提供 1 點。 |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | 每 {0} 個可為{1}天賦樹的裂隙分支提供 1 點 |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | 每次製作 +{0} 箭 |
+| `@rift_quiver_missile` | +{0} missile per Imbue | 每次灌注 +{0} 彈丸 |
+| `@rift_items_duration` | {0} gathered items duration | 持續採集 {0} 件物品 |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% 自動加工機率（所有技能） |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% 自動存入銀行機率（所有技能） |

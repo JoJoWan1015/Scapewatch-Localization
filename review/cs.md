@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Karty |
 | `Table` | Table | Tabulka |
 | `Total Rank` | Total Rank | Celkové pořadí |
+| `Rift Shards` | Rift Shards | Střepy trhliny |
+| `Rift Potion` | Rift Potion | Lektvar trhliny |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Chaotická látka trhliny na plášť |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Boží látka trhliny na plášť |
+| `Chaos Cape` | Chaos Cape | Chaotický plášť |
+| `God Cape` | God Cape | Boží plášť |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Šípařův toulec trhliny |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Prosycovačův toulec trhliny |
+| `Rift Combat Monument` | Rift Combat Monument | Bojový monument trhliny |
+| `Rift Skill Monument` | Rift Skill Monument | Dovednostní monument trhliny |
+| `Rift Combat Monuments` | Rift Combat Monuments | Bojových monumentů trhliny |
+| `Rift Skill Monuments` | Rift Skill Monuments | Dovednostních monumentů trhliny |
+| `Combat Monuments` | Combat Monuments | Bojové monumenty |
+| `Skill Monuments` | Skill Monuments | Dovednostní monumenty |
+| `Rift Points` | Rift Points | Body trhliny |
+| `Rift Wings` | Rift Wings | Větve trhliny |
+| `No Rift Points left` | No Rift Points left | Žádné zbývající body trhliny |
+| `World Boss` | World Boss | Světový boss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Vypadává ze Světového bosse |
+| `Drops from the World Boss.` | Drops from the World Boss. | Padá ze Světového bosse. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Padá ze Světového bosse. Zásah udělí náhodný Boží nástroj, který nevlastníš. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Padají ze Světového bosse. Utrácejí se za Lektvary trhliny (Vaření piva) a Chaotický / Boží plášť |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Padá ze Světového bosse. Vyrábí se z ní Chaotický plášť |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Padá ze Světového bosse. Vyrábí se z ní Boží plášť |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Zvyšuje odměny ze Světového bosse. Stojí 1 bod trhliny (5 Bojových monumentů trhliny). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Zvyšuje odměny ze Světového bosse. Stojí 1 bod trhliny (5 Dovednostních monumentů trhliny). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Zvyšuje šanci na automatické uložení do banky a automatické zpracování |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Automatické uložení do banky a automatické zpracování |
+| `Rift Tree Unlock` | Rift Tree Unlock | Odemčení stromu trhliny |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Odemčení výroby šípů |
+| `Missile Craft Unlock` | Missile Craft Unlock | Odemčení výroby projektilů |
+| `Stacks with the other tiers` | Stacks with the other tiers | Sčítá se s ostatními stupni |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Lektvar trhliny |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Lektvar trhliny |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Lektvar trhliny |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Chaotická látka trhliny na plášť |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Boží látka trhliny na plášť |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Chaotický plášť |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Boží plášť |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Začarovaný prut |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Začarovaný krumpáč |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Začarovaný srp |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Začarovaný vodič |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Začarovaná zednická lžíce |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Začarovaný paklíč |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Začarovaný nástroj |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Začarované tenisky |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Vyhlazovací nůž |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Šťastný talisman |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Začarovaná kadidelnice |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Začarovaná pánev |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Začarované kladivo |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Začarované dláto |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Začarovaný hranol |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Začarovaný hmoždíř |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Začarované šupiny |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Začarovaná čočka |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Začarovaná lucerna |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Začarovaná hlavice |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Začarovaný úchop |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Začarovaný zářez |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Začarovaná tětiva |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Začarovaná koule |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Začarovaný katalyzátor |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Začarovaná pružina |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Začarovaná podložka |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Začarovaná mast |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Začarovaná relikvie |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Šípařův toulec trhliny |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Šípařův toulec trhliny |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Šípařův toulec trhliny |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Prosycovačův toulec trhliny |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Prosycovačův toulec trhliny |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Prosycovačův toulec trhliny |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Začarovaná lebka |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Začarované opevnění |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% odměny trhliny |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Start zdarma, bez statistik. Utrácej body trhliny za kteroukoli z obou větví: {0} {1} = 1 bod trhliny. Máš {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nedostatek bodů trhliny ({0} {1} = 1 bod). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Sebráno: {0} = {1, plural, one {# bod trhliny} few {# body trhliny} many {# bodu trhliny} other {# bodů trhliny}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Odměny ze Světového bosse {0}/{1} (šípy +{2}, projektily +{3} za výrobu) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Toulce trhliny přidávají munici ke každé výrobě šípů (Šípařův) nebo prosycení projektilů (Prosycovačův). Každých {0} monumentů trhliny dá bod do větve trhliny ve stromu Průniku (Boj) nebo Opevnění (Dovednost). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Každých {0} dá jeden bod do větve trhliny ve stromu {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} k šípům za výrobu |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} k projektilům za prosycení |
+| `@rift_items_duration` | {0} gathered items duration | Trvání: {0} nasbíraných předmětů |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% šance na automatické zpracování (všechny dovednosti) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% šance na automatické uložení do banky (všechny dovednosti) |

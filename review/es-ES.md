@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descubrimiento |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Tarjetas |
 | `Table` | Table | Tabla |
 | `Total Rank` | Total Rank | Rango total |
+| `Rift Shards` | Rift Shards | Esquirlas de Grieta |
+| `Rift Potion` | Rift Potion | Poción de Grieta |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Tela de Grieta para capa del caos |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Tela de Grieta para capa de los dioses |
+| `Chaos Cape` | Chaos Cape | Capa del caos |
+| `God Cape` | God Cape | Capa de los dioses |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Carcaj de Grieta del flechero |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Carcaj de Grieta del imbuidor |
+| `Rift Combat Monument` | Rift Combat Monument | Monumento de combate de Grieta |
+| `Rift Skill Monument` | Rift Skill Monument | Monumento de habilidad de Grieta |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monumentos de combate de Grieta |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumentos de habilidad de Grieta |
+| `Combat Monuments` | Combat Monuments | Monumentos de combate |
+| `Skill Monuments` | Skill Monuments | Monumentos de habilidad |
+| `Rift Points` | Rift Points | Puntos de Grieta |
+| `Rift Wings` | Rift Wings | Alas de Grieta |
+| `No Rift Points left` | No Rift Points left | No quedan puntos de Grieta |
+| `World Boss` | World Boss | Jefe mundial |
+| `Dropped by the World Boss` | Dropped by the World Boss | Soltado por el Jefe mundial |
+| `Drops from the World Boss.` | Drops from the World Boss. | Cae del Jefe mundial. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Cae del Jefe mundial. Un acierto otorga una herramienta de los dioses aleatoria que no poseas. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Caen del Jefe mundial. Se gastan en Pociones de Grieta (Destilación) y en la Capa del caos / de los dioses |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Cae del Jefe mundial. Sirve para fabricar la Capa del caos |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Cae del Jefe mundial. Sirve para fabricar la Capa de los dioses |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Aumenta las recompensas del Jefe mundial. Cuesta 1 punto de Grieta (5 Monumentos de combate de Grieta). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Aumenta las recompensas del Jefe mundial. Cuesta 1 punto de Grieta (5 Monumentos de habilidad de Grieta). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Aumenta la probabilidad de envío automático al banco y de procesado automático |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Envío automático al banco y procesado automático |
+| `Rift Tree Unlock` | Rift Tree Unlock | Desbloqueo de árbol de Grieta |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Desbloqueo de fabricación de flechas |
+| `Missile Craft Unlock` | Missile Craft Unlock | Desbloqueo de fabricación de proyectiles |
+| `Stacks with the other tiers` | Stacks with the other tiers | Se acumula con los demás niveles |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Poción de Grieta |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Poción de Grieta |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Poción de Grieta |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Tela de Grieta para capa del caos |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Tela de Grieta para capa de los dioses |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Capa del caos |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Capa de los dioses |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Caña encantada |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Pico encantado |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Hoz encantada |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Conducto encantado |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Paleta encantada |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Ganzúa encantada |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Instrumento encantado |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Zapatillas encantadas |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Cuchillo de exterminio |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Amuleto de la suerte |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Incensario encantado |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Sartén encantada |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Martillo encantado |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Cincel encantado |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Prisma encantado |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Mortero encantado |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Escamas encantadas |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lente encantada |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Linterna encantada |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Pomo encantado |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Empuñadura encantada |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Muesca encantada |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Cuerda de arco encantada |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Orbe encantado |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Catalizador encantado |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Resorte encantado |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Calza encantada |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Ungüento encantado |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Reliquia encantada |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Carcaj de Grieta del flechero |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Carcaj de Grieta del flechero |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Carcaj de Grieta del flechero |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Carcaj de Grieta del imbuidor |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Carcaj de Grieta del imbuidor |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Carcaj de Grieta del imbuidor |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Cráneo encantado |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificación encantada |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% recompensas de Grieta |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Inicio gratuito, sin estadísticas. Gasta puntos de Grieta en cualquiera de las dos alas: {0} {1} = 1 punto de Grieta. Tienes {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | No tienes suficientes puntos de Grieta ({0} {1} = 1 punto). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total obtenido: {0} = {1, plural, one {# punto de Grieta} many {# puntos de Grieta} other {# puntos de Grieta}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Recompensas del Jefe mundial {0}/{1} (flechas +{2}, proyectiles +{3} por fabricación) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Los Carcajes de Grieta añaden munición a cada fabricación de flechas (del flechero) o imbuición de proyectiles (del imbuidor). Cada {0} Monumentos de Grieta equivalen a un punto para el ala de Grieta del árbol de Ahondar (Combate) o de Fortificar (Habilidad). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Cada {0} equivalen a un punto para el ala de Grieta del árbol de {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} flecha por fabricación |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} proyectil por imbuición |
+| `@rift_items_duration` | {0} gathered items duration | {0} objetos recolectados de duración |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% de prob. de procesado automático (todas las habilidades) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% de prob. de envío automático al banco (todas las habilidades) |

@@ -694,5 +694,17 @@
   "@crystal_teleport": "{0} teleported to {1}!",
   "@combat_status": "{0} · {1}",
   "@f:req_skill_clause": "{0} level {1}",
-  "@f:req_total_clause": "{0} total level"
+  "@f:req_total_clause": "{0} total level",
+  "@rtv_rift_rewards": "{0}% rift rewards",
+  "@rift_start_tip": "Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}.",
+  "@rift_not_enough": "Not enough Rift Points ({0} {1} = 1 point).",
+  "@rift_monuments_collected": "{0} collected = {1, plural, one {# Rift point} other {# Rift points}}",
+  "@world_boss_rewards_row": "World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft)",
+  "@rift_quiver_help": "Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing.",
+  "@rift_monument_point": "Every {0} is one point for the {1} tree's Rift wing",
+  "@rift_quiver_arrow": "+{0} arrow per Craft",
+  "@rift_quiver_missile": "+{0} missile per Imbue",
+  "@rift_items_duration": "{0} gathered items duration",
+  "@b:auto_process_all": "+{0}% auto-process chance (all skills)",
+  "@b:auto_bank_all": "+{0}% auto-bank chance (all skills)"
 }

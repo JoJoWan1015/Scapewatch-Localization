@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Открытие |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Карточки |
 | `Table` | Table | Таблица |
 | `Total Rank` | Total Rank | Общий ранг |
+| `Rift Shards` | Rift Shards | Осколки разлома |
+| `Rift Potion` | Rift Potion | Зелье разлома |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Ткань разлома для плаща хаоса |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Ткань разлома для Божьего плаща |
+| `Chaos Cape` | Chaos Cape | Плащ хаоса |
+| `God Cape` | God Cape | Божий плащ |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Колчан разлома мастера стрел |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Колчан разлома наделяющего |
+| `Rift Combat Monument` | Rift Combat Monument | Боевой монумент разлома |
+| `Rift Skill Monument` | Rift Skill Monument | Монумент навыков разлома |
+| `Rift Combat Monuments` | Rift Combat Monuments | Боевых монументов разлома |
+| `Rift Skill Monuments` | Rift Skill Monuments | Монументов навыков разлома |
+| `Combat Monuments` | Combat Monuments | Боевые монументы |
+| `Skill Monuments` | Skill Monuments | Монументы навыков |
+| `Rift Points` | Rift Points | Очки разлома |
+| `Rift Wings` | Rift Wings | Ветви разлома |
+| `No Rift Points left` | No Rift Points left | Очков разлома не осталось |
+| `World Boss` | World Boss | Мировой босс |
+| `Dropped by the World Boss` | Dropped by the World Boss | Выпадает с Мирового босса |
+| `Drops from the World Boss.` | Drops from the World Boss. | Выпадает с Мирового босса. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Выпадает с Мирового босса. Успех даёт случайный Божий инструмент, которого у вас нет. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Выпадают с Мирового босса. Тратятся на Зелья разлома (Зельеварение) и Плащ хаоса / Божий плащ |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Выпадает с Мирового босса. Из неё создаётся Плащ хаоса |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Выпадает с Мирового босса. Из неё создаётся Божий плащ |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Повышает награды Мирового босса. Стоит 1 очко разлома (5 Боевых монументов разлома). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Повышает награды Мирового босса. Стоит 1 очко разлома (5 Монументов навыков разлома). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Повышает шанс автоотправки в банк и автообработки |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Автоотправка в банк и автообработка |
+| `Rift Tree Unlock` | Rift Tree Unlock | Разблокировка древа разлома |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Разблокировка изготовления стрел |
+| `Missile Craft Unlock` | Missile Craft Unlock | Разблокировка изготовления снарядов |
+| `Stacks with the other tiers` | Stacks with the other tiers | Складывается с другими тирами |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Зелье разлома |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Зелье разлома |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Зелье разлома |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Ткань разлома для плаща хаоса |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Ткань разлома для Божьего плаща |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Плащ хаоса |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Божий плащ |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Зачарованная удочка |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Зачарованная кирка |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Зачарованный серп |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Зачарованный проводник |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Зачарованный совок |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Зачарованная отмычка |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Зачарованный инструмент |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Зачарованные кроссовки |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Нож отбраковки |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Удачный талисман |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Зачарованное кадило |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Зачарованная сковорода |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Зачарованный молот |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Зачарованная стамеска |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Зачарованная призма |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Зачарованная ступка |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Зачарованная чешуя |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Зачарованная линза |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Зачарованный фонарь |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Зачарованное навершие |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Зачарованная рукоять |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Зачарованная зарубка |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Зачарованная тетива |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Зачарованная сфера |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Зачарованный катализатор |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Зачарованная пружина |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Зачарованная прокладка |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Зачарованный бальзам |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Зачарованная реликвия |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Колчан разлома мастера стрел |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Колчан разлома мастера стрел |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Колчан разлома мастера стрел |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Колчан разлома наделяющего |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Колчан разлома наделяющего |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Колчан разлома наделяющего |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Зачарованный череп |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Зачарованное укрепление |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% награды разлома |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Бесплатный старт, без характеристик. Тратьте очки разлома на любую из двух ветвей: {0} {1} = 1 очко разлома. У вас: {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Недостаточно очков разлома ({0} {1} = 1 очко). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Собрано: {0} = {1, plural, one {# очко разлома} few {# очка разлома} many {# очков разлома} other {# очка разлома}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Награды Мирового босса {0}/{1} (стрелы +{2}, снаряды +{3} за изготовление) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Колчаны разлома добавляют боеприпасы к каждому изготовлению стрел (колчан мастера стрел) или наделению снарядов (колчан наделяющего). Каждые {0} монументов разлома дают очко ветви разлома в древе Погружения (Бой) или Укрепления (Навык). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Каждые {0} дают одно очко ветви разлома в древе «{1}» |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} к стрелам за изготовление |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} к снарядам за наделение |
+| `@rift_items_duration` | {0} gathered items duration | Длительность: {0} собранных предметов |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% к шансу автообработки (все навыки) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% к шансу автоотправки в банк (все навыки) |

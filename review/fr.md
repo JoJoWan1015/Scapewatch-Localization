@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Découverte |
 
-## Lines to review (1517)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1587,3 +1587,91 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Cards` | Cards | Cartes |
 | `Table` | Table | Tableau |
 | `Total Rank` | Total Rank | Rang total |
+| `Rift Shards` | Rift Shards | Éclats de Faille |
+| `Rift Potion` | Rift Potion | Potion de Faille |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Tissu de Faille pour cape du chaos |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Tissu de Faille pour cape des dieux |
+| `Chaos Cape` | Chaos Cape | Cape du chaos |
+| `God Cape` | God Cape | Cape des dieux |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Carquois de Faille de l'empenneur |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Carquois de Faille de l'imprégnateur |
+| `Rift Combat Monument` | Rift Combat Monument | Monument de combat de Faille |
+| `Rift Skill Monument` | Rift Skill Monument | Monument de compétence de Faille |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monuments de combat de Faille |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monuments de compétence de Faille |
+| `Combat Monuments` | Combat Monuments | Monuments de combat |
+| `Skill Monuments` | Skill Monuments | Monuments de compétence |
+| `Rift Points` | Rift Points | Points de Faille |
+| `Rift Wings` | Rift Wings | Ailes de Faille |
+| `No Rift Points left` | No Rift Points left | Plus aucun point de Faille |
+| `World Boss` | World Boss | Boss mondial |
+| `Dropped by the World Boss` | Dropped by the World Boss | Lâché par le Boss mondial |
+| `Drops from the World Boss.` | Drops from the World Boss. | Tombe du Boss mondial. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Tombe du Boss mondial. Une réussite octroie un outil des dieux aléatoire que vous ne possédez pas. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Tombent du Boss mondial. Servent à fabriquer les Potions de Faille (Distillation) et la Cape du chaos / des dieux |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Tombe du Boss mondial. Sert à fabriquer la Cape du chaos |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Tombe du Boss mondial. Sert à fabriquer la Cape des dieux |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Augmente les récompenses du Boss mondial. Coûte 1 point de Faille (5 Monuments de combat de Faille). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Augmente les récompenses du Boss mondial. Coûte 1 point de Faille (5 Monuments de compétence de Faille). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Augmente les chances de dépôt automatique en banque et de transformation automatique |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Dépôt automatique en banque et transformation automatique |
+| `Rift Tree Unlock` | Rift Tree Unlock | Déblocage d'arbre de Faille |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Déblocage de fabrication de flèches |
+| `Missile Craft Unlock` | Missile Craft Unlock | Déblocage de fabrication de projectiles |
+| `Stacks with the other tiers` | Stacks with the other tiers | Se cumule avec les autres paliers |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Potion de Faille |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Potion de Faille |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Potion de Faille |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Tissu de Faille pour cape du chaos |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Tissu de Faille pour cape des dieux |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Cape du chaos |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Cape des dieux |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Canne enchantée |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Pioche enchantée |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Faucille enchantée |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Conduit enchanté |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Truelle enchantée |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Crochet enchanté |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Instrument enchanté |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Baskets enchantées |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Couteau d'abattage |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Breloque chanceuse |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Encensoir enchanté |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Poêle enchantée |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Marteau enchanté |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Ciseau enchanté |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Prisme enchanté |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Mortier enchanté |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Écailles enchantées |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lentille enchantée |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Lanterne enchantée |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Pommeau enchanté |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Poignée enchantée |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Encoche enchantée |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Corde d'arc enchantée |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Orbe enchanté |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Catalyseur enchanté |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Ressort enchanté |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Cale enchantée |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Onguent enchanté |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Relique enchantée |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Carquois de Faille de l'empenneur |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Carquois de Faille de l'empenneur |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Carquois de Faille de l'empenneur |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Carquois de Faille de l'imprégnateur |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Carquois de Faille de l'imprégnateur |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Carquois de Faille de l'imprégnateur |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Crâne enchanté |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortification enchantée |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% récompenses de Faille |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Point de départ gratuit, sans statistiques. Dépensez des points de Faille sur l'une ou l'autre aile : {0} {1} = 1 point de Faille. Vous en possédez {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Pas assez de points de Faille ({0} {1} = 1 point). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total collecté : {0} = {1, plural, one {# point de Faille} many {# points de Faille} other {# points de Faille}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Récompenses du Boss mondial {0}/{1} (flèches +{2}, projectiles +{3} par fabrication) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Les Carquois de Faille ajoutent des munitions à chaque fabrication de flèches (de l'empenneur) ou imprégnation de projectiles (de l'imprégnateur). Chaque lot de {0} Monuments de Faille rapporte un point à l'aile de Faille de l'arbre de Fouille (Combat) ou de Renfort (Compétence). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Chaque lot de {0} rapporte un point à l'aile de Faille de l'arbre de {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} flèche par fabrication |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} projectile par imprégnation |
+| `@rift_items_duration` | {0} gathered items duration | {0} objets récoltés de durée |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% de chances de transformation automatique (toutes compétences) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% de chances de dépôt automatique en banque (toutes compétences) |
