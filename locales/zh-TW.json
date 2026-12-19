@@ -3403,7 +3403,7 @@
   "Dustclaw Pool": "塵爪水潭",
   "Dustclaw Stalls": "塵爪攤位",
   "Dustclaw Workshop": "塵爪工房",
-  "Each bank location has a diary covering every nearby activity and combat encounter. Fill it to 20/40/60/80/100% to earn free node weight (tier 1 to 5). Use the stepper on a location to push all of its nodes that far in Skill Customization at no skill-credit cost. Nodes you already paid to push further are left untouched.": "每個銀行地點都有一本日誌，涵蓋附近每項活動與戰鬥遭遇。將其填滿至20/40/60/80/100%即可獲得免費節點權重（1至5階）。在某地點使用步進器，可在技能自訂中將其所有節點推進到該程度，無需消耗技能點數。已付費推進更遠的節點不受影響。",
+  "Each bank location has a diary covering every nearby activity and combat encounter. Fill it to 20/40/60/80/100% to earn free node weight (tier 1 to 5). Use the stepper on a location to push all of its nodes that far in Skill Customization at no skill-credit cost. Nodes you already paid to push further are left untouched.": "每個銀行據點都有一本日誌，記錄附近所有的活動與戰鬥遭遇。完成度達到 20/40/60/80/100% 時，可獲得免費的節點權重（1 至 5 階）。使用據點上的增減按鈕，即可在「技能自訂」中將該據點所有節點免費調整至對應階段；已花費點數調整至更高階段的節點不受影響。",
   "Each bank location has a diary covering everything you can do nearby: every skilling activity and every combat encounter at the nodes that bank to it counts as one step.": "每個銀行地點都有一本日誌，涵蓋你在附近能做的一切：歸屬該銀行的節點上每項技能活動和每次戰鬥遭遇都算作一步。",
   "Each bar gets the Dustclaw stamp. The workshop foreman counts them twice. 'Two short last week. Not this week.'": "每根錠都打上塵爪印記。工坊工頭點了兩遍。「上週少了兩根。這週可不行。」",
   "Each bolt delays the target’s next attack by 10% (20% on a critical hit).": "每發弩箭使目標的下次攻擊延遲10%（爆擊時20%）。",
