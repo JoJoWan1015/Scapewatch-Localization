@@ -8378,7 +8378,7 @@
   "@charges": "{0} 充能",
   "@attacks": "{0} 攻擊",
   "@remaining": "{0} 剩餘",
-  "@duration_unit": "{0} 次{1}",
+  "@duration_unit": "{1}：{0} 次",
   "@stored_item": "已存放 {0} {1}",
   "@stored": "{0} 已存放",
   "@max_btn": "{0} 最大",
