@@ -11991,7 +11991,7 @@
   "@proc_header": "{0} · {1}",
   "@weapon_only": "{0}（僅限 {1}）",
   "@weapon_any": "{0}（任意武器）",
-  "@chest_rolls": "{0, plural, other {+# 次寶箱擲骰}}",
+  "@chest_rolls": "{0, plural, other {+# 次寶箱判定}}",
   "@tasks_duration": "{0, plural, other {持續 # 個委託}}",
   "@at_eff_level": "{0}（有效等級 {1}）",
   "@dodge_chance": "+{0}% 閃避攻擊機率",
