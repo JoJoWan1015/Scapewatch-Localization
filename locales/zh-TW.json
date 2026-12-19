@@ -12015,7 +12015,7 @@
   "@relic_satchel": "{0} +{1} 物品欄格",
   "@relic_spice": "{0} +{1}% 食物回復量",
   "@relic_idol": "{0} +{1}% 怪物腐化機率",
-  "@relic_hotsauce": "{0} -{1}秒自動進食冷卻",
+  "@relic_hotsauce": "{0} -{1}秒 自動進食冷卻",
   "@avg_bank_dist": "平均銀行距離：{0}",
   "@diary_n_at": "{0} 個為 {1}",
   "@diary_paid": "{0} 個已付費（保留）",
