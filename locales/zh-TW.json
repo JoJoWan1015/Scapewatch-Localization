@@ -7928,7 +7928,7 @@
   "When a killing blow from an enemy would kill you, survive it: reflect the damage back and heal 7.5% of your max HP. Cooldown 5m 30s.": "當敵人的致命一擊將殺死你時，倖存下來：將傷害反彈，並恢復7.5%的最大生命值。冷卻5分30秒。",
   "When eating, pick the food that heals closest to full without wasting more than this share of its heal. A +10 food when you only need 4 wastes 6 — that's 60%.": "進食時，選擇回復後最接近滿血且浪費不超過此比例的食物。需要回復4點時吃一個+10的食物會浪費6點，即60%。",
   "When eating, pick the food that heals closest to full without wasting more than this share of its heal. A +10 food when you only need 4 wastes 6 — that’s 60%.": "進食時，選擇回復後最接近滿血且浪費不超過此比例的食物。需要回復4點時吃一個+10的食物會浪費6點，即60%。",
-  "When quest is rolled instead of a skill, it picks one quest step location at random. All skill, activity, and quantity weights and levers are respected, and rolled. If you do not have any viable quest steps to roll, this weight is set to 0% and not rolled.": "當抽到任務而非技能時，會隨機選取一個任務步驟地點。所有技能、活動與數量的權重及調節項均被遵循並參與抽取。如果你沒有任何可行的任務步驟可供抽取，此權重將被設為0%且不參與抽取。",
+  "When quest is rolled instead of a skill, it picks one quest step location at random. All skill, activity, and quantity weights and levers are respected, and rolled. If you do not have any viable quest steps to roll, this weight is set to 0% and not rolled.": "當抽到任務而非技能時，會隨機選取一個任務步驟地點。抽取時仍會套用所有技能、活動與數量的權重及調整項目。若目前沒有可抽的任務步驟，此權重將設為 0% 且不參與抽取。",
   "When your HP is at or below this, auto-eat one food. Above it, never eat.": "當你的生命值等於或低於此值時，自動進食一份食物。高於此值則永不進食。",
   "Where your task is located, and how far away to get there. Keeping tasks close by is a great way to save time!": "你的委託所在地，以及前往那裡的距離。讓委託保持在附近是節省時間的好方法！",
   "Whetstone Blueprint": "磨刀石藍圖",
