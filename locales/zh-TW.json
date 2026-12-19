@@ -8402,7 +8402,7 @@
   "@total_lv_val": "總等級：{0}",
   "@master": "大師：{0}",
   "@attacks_val": "攻擊：{0}",
-  "@party_respawn": "{0}隊伍（{1}/{2}）  ·  生物重生時間：{3}秒",
+  "@party_respawn": "{0}隊伍（{1}/{2}）  ·  怪物重生時間：{3}秒",
   "@gauntlet_party": "堡壘隊伍（{0}/{1}）",
   "@potion_steps": "+{0}% 藥水（{1} 步/秒）",
   "@respawn_minus": "重生 -{0}秒",
