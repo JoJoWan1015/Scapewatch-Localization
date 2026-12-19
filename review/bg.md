@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Откритие |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Готварска подправка |
 | `Chef's Spice` | Chef's Spice | Готварска подправка |
 | `Chef` | Chef | Готвач |
+| `Cards` | Cards | Карти |
+| `Table` | Table | Таблица |
+| `Total Rank` | Total Rank | Общ ранг |
+| `Rift Shards` | Rift Shards | Осколъци на разлома |
+| `Rift Potion` | Rift Potion | Отвара на разлома |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Хаотичен плат на разлома за наметало |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Божи плат на разлома за наметало |
+| `Chaos Cape` | Chaos Cape | Хаотично наметало |
+| `God Cape` | God Cape | Божие наметало |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Колчан на разлома за стрелар |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Колчан на разлома за наделяващ |
+| `Rift Combat Monument` | Rift Combat Monument | Боен монумент на разлома |
+| `Rift Skill Monument` | Rift Skill Monument | Монумент за умения на разлома |
+| `Rift Combat Monuments` | Rift Combat Monuments | Бойни монумента на разлома |
+| `Rift Skill Monuments` | Rift Skill Monuments | Монумента за умения на разлома |
+| `Combat Monuments` | Combat Monuments | Бойни монументи |
+| `Skill Monuments` | Skill Monuments | Монументи за умения |
+| `Rift Points` | Rift Points | Точки на разлома |
+| `Rift Wings` | Rift Wings | Клонове на разлома |
+| `No Rift Points left` | No Rift Points left | Няма оставащи точки на разлома |
+| `World Boss` | World Boss | Световен бос |
+| `Dropped by the World Boss` | Dropped by the World Boss | Пуска се от Световния бос |
+| `Drops from the World Boss.` | Drops from the World Boss. | Пада от Световния бос. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Пада от Световния бос. Попадение дава случаен Божи инструмент, който не притежаваш. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Падат от Световния бос. Харчат се за Отвари на разлома (Пивоварство) и Хаотичното / Божието наметало |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Пада от Световния бос. От него се изработва Хаотичното наметало |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Пада от Световния бос. От него се изработва Божието наметало |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Увеличава наградите от Световния бос. Струва 1 точка на разлома (5 Бойни монумента на разлома). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Увеличава наградите от Световния бос. Струва 1 точка на разлома (5 Монумента за умения на разлома). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Увеличава шанса за автоматично прибиране в банката и за автоматична обработка |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Автоматично прибиране в банката и автоматична обработка |
+| `Rift Tree Unlock` | Rift Tree Unlock | Отключване на дървото на разлома |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Отключване на изработка на стрели |
+| `Missile Craft Unlock` | Missile Craft Unlock | Отключване на изработка на снаряди |
+| `Stacks with the other tiers` | Stacks with the other tiers | Натрупва се с другите тирове |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Отвара на разлома |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Отвара на разлома |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Отвара на разлома |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Хаотичен плат на разлома за наметало |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Божи плат на разлома за наметало |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Хаотично наметало |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Божие наметало |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Омагьосана въдица |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Омагьосана кирка |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Омагьосан сърп |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Омагьосан проводник |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Омагьосана мистрия |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Омагьосан шперц |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Омагьосан инструмент |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Омагьосани маратонки |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Избиващ нож |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Късметлийски талисман |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Омагьосано кадило |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Омагьосан тиган |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Омагьосан чук |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Омагьосано длето |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Омагьосана призма |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Омагьосан хаван |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Омагьосани люспи |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Омагьосана леща |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Омагьосан фенер |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Омагьосано навършие |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Омагьосана дръжка |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Омагьосана резка |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Омагьосана тетива |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Омагьосана сфера |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Омагьосан катализатор |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Омагьосана пружина |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Омагьосана подложка |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Омагьосан балсам |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Омагьосана реликва |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Колчан на разлома за стрелар |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Колчан на разлома за стрелар |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Колчан на разлома за стрелар |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Колчан на разлома за наделяващ |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Колчан на разлома за наделяващ |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Колчан на разлома за наделяващ |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Омагьосан череп |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Омагьосано укрепление |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% награди на разлома |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Безплатно начало, без характеристики. Харчи точки на разлома за който и да е от двата клона: {0} {1} = 1 точка на разлома. Имаш {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Нямаш достатъчно точки на разлома ({0} {1} = 1 точка). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Събрани: {0} = {1, plural, one {# точка на разлома} other {# точки на разлома}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Награди от Световния бос {0}/{1} (стрели +{2}, снаряди +{3} на изработка) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Колчаните на разлома добавят боеприпаси към всяка изработка на стрели (колчан за стрелар) или наделяване на снаряди (колчан за наделяващ). Всеки {0} монумента на разлома дават точка за клона на разлома в дървото на Проникване (Битка) или Укрепване (Умение). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Всеки {0} дават една точка за клона на разлома в дървото на {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} към стрелите на изработка |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} към снарядите на наделяване |
+| `@rift_items_duration` | {0} gathered items duration | Продължителност: {0} събрани предмета |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% шанс за автоматична обработка (всички умения) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% шанс за автоматично прибиране в банката (всички умения) |

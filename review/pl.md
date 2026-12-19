@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Pieśń |
 | Discover | Odkrywanie |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Przyprawa kucharza |
 | `Chef's Spice` | Chef's Spice | Przyprawa kucharza |
 | `Chef` | Chef | Kucharz |
+| `Cards` | Cards | Karty |
+| `Table` | Table | Tabela |
+| `Total Rank` | Total Rank | Łączna ranga |
+| `Rift Shards` | Rift Shards | Odłamki Szczeliny |
+| `Rift Potion` | Rift Potion | Mikstura Szczeliny |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Chaotyczna tkanina Szczeliny na pelerynę |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Boża tkanina Szczeliny na pelerynę |
+| `Chaos Cape` | Chaos Cape | Chaotyczna peleryna |
+| `God Cape` | God Cape | Boża peleryna |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Kołczan strzelarza ze Szczeliny |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Kołczan nasycającego ze Szczeliny |
+| `Rift Combat Monument` | Rift Combat Monument | Bojowy monument Szczeliny |
+| `Rift Skill Monument` | Rift Skill Monument | Monument umiejętności Szczeliny |
+| `Rift Combat Monuments` | Rift Combat Monuments | Bojowych monumentów Szczeliny |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumentów umiejętności Szczeliny |
+| `Combat Monuments` | Combat Monuments | Bojowe monumenty |
+| `Skill Monuments` | Skill Monuments | Monumenty umiejętności |
+| `Rift Points` | Rift Points | Punkty Szczeliny |
+| `Rift Wings` | Rift Wings | Gałęzie Szczeliny |
+| `No Rift Points left` | No Rift Points left | Brak punktów Szczeliny |
+| `World Boss` | World Boss | Światowy boss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Wypada ze Światowego bossa |
+| `Drops from the World Boss.` | Drops from the World Boss. | Wypada ze Światowego bossa. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Wypada ze Światowego bossa. Trafienie przyznaje losowe Boże narzędzie, którego nie posiadasz. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Wypadają ze Światowego bossa. Wydawane na Mikstury Szczeliny (Warzenie) oraz Chaotyczną / Bożą pelerynę |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Wypada ze Światowego bossa. Służy do wytworzenia Chaotycznej peleryny |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Wypada ze Światowego bossa. Służy do wytworzenia Bożej peleryny |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Zwiększa nagrody ze Światowego bossa. Kosztuje 1 punkt Szczeliny (5 Bojowych monumentów Szczeliny). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Zwiększa nagrody ze Światowego bossa. Kosztuje 1 punkt Szczeliny (5 Monumentów umiejętności Szczeliny). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Zwiększa szansę na automatyczne odesłanie do banku i automatyczne przetworzenie |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Automatyczne odesłanie do banku i automatyczne przetworzenie |
+| `Rift Tree Unlock` | Rift Tree Unlock | Odblokowanie drzewa Szczeliny |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Odblokowanie wytwarzania strzał |
+| `Missile Craft Unlock` | Missile Craft Unlock | Odblokowanie wytwarzania pocisków |
+| `Stacks with the other tiers` | Stacks with the other tiers | Kumuluje się z pozostałymi poziomami |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Mikstura Szczeliny |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Mikstura Szczeliny |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Mikstura Szczeliny |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Chaotyczna tkanina Szczeliny na pelerynę |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Boża tkanina Szczeliny na pelerynę |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Chaotyczna peleryna |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Boża peleryna |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Zaklęta wędka |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Zaklęty kilof |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Zaklęty sierp |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Zaklęty przewodnik |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Zaklęta kielnia |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Zaklęty wytrych |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Zaklęty instrument |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Zaklęte trampki |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Nóż Wybijania |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Szczęśliwy talizman |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Zaklęta kadzielnica |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Zaklęta patelnia |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Zaklęty młot |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Zaklęte dłuto |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Zaklęty pryzmat |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Zaklęty moździerz |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Zaklęte łuski |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Zaklęta soczewka |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Zaklęta latarnia |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Zaklęta głowica |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Zaklęty uchwyt |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Zaklęte nacięcie |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Zaklęta cięciwa |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Zaklęta kula |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Zaklęty katalizator |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Zaklęta sprężyna |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Zaklęta podkładka |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Zaklęta maść |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Zaklęty relikt |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Kołczan strzelarza ze Szczeliny |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Kołczan strzelarza ze Szczeliny |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Kołczan strzelarza ze Szczeliny |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Kołczan nasycającego ze Szczeliny |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Kołczan nasycającego ze Szczeliny |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kołczan nasycającego ze Szczeliny |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Zaklęta czaszka |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Zaklęte umocnienie |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% nagród Szczeliny |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Darmowy start, bez statystyk. Wydawaj punkty Szczeliny na dowolną z dwóch gałęzi: {0} {1} = 1 punkt Szczeliny. Masz: {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Za mało punktów Szczeliny ({0} {1} = 1 punkt). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Zebrano: {0} = {1, plural, one {# punkt Szczeliny} few {# punkty Szczeliny} many {# punktów Szczeliny} other {# punktu Szczeliny}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Nagrody ze Światowego bossa {0}/{1} (strzały +{2}, pociski +{3} na wytworzenie) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Kołczany ze Szczeliny dodają amunicję do każdego wytworzenia strzał (kołczan strzelarza) lub nasycenia pocisków (kołczan nasycającego). Każde {0} monumentów Szczeliny to punkt dla gałęzi Szczeliny w drzewie Zgłębiania (Walka) lub Umacniania (Umiejętność). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Każde {0} to jeden punkt dla gałęzi Szczeliny w drzewie {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} do strzał na wytworzenie |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} do pocisków na nasycenie |
+| `@rift_items_duration` | {0} gathered items duration | Czas trwania: {0} zebranych przedmiotów |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% szansy na automatyczne przetworzenie (wszystkie umiejętności) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% szansy na automatyczne odesłanie do banku (wszystkie umiejętności) |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bárd |
 | Discover | Felfedezés |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Szakácsi fűszer |
 | `Chef's Spice` | Chef's Spice | Szakácsi fűszer |
 | `Chef` | Chef | Szakács |
+| `Cards` | Cards | Kártyák |
+| `Table` | Table | Táblázat |
+| `Total Rank` | Total Rank | Összesített rang |
+| `Rift Shards` | Rift Shards | Hasadék szilánkok |
+| `Rift Potion` | Rift Potion | Hasadék bájital |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Káosz hasadék köpenyszövet |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Isten hasadék köpenyszövet |
+| `Chaos Cape` | Chaos Cape | Káosz köpeny |
+| `God Cape` | God Cape | Isten köpeny |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Nyílkészítő hasadék tegeze |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Átitató hasadék tegeze |
+| `Rift Combat Monument` | Rift Combat Monument | Hasadék harci emlékmű |
+| `Rift Skill Monument` | Rift Skill Monument | Hasadék képességemlékmű |
+| `Rift Combat Monuments` | Rift Combat Monuments | Hasadék harci emlékmű |
+| `Rift Skill Monuments` | Rift Skill Monuments | Hasadék képességemlékmű |
+| `Combat Monuments` | Combat Monuments | Harci emlékművek |
+| `Skill Monuments` | Skill Monuments | Képességemlékművek |
+| `Rift Points` | Rift Points | Hasadékpontok |
+| `Rift Wings` | Rift Wings | Hasadékszárnyak |
+| `No Rift Points left` | No Rift Points left | Nincs több hasadékpont |
+| `World Boss` | World Boss | Világboss |
+| `Dropped by the World Boss` | Dropped by the World Boss | A Világboss ejti |
+| `Drops from the World Boss.` | Drops from the World Boss. | A Világbossból esik. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | A Világbossból esik. Találat esetén egy véletlenszerű, még nem birtokolt Isten eszközt kapsz. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | A Világbossból esik. Hasadék bájitalokra (Sörfőzés) és a Káosz / Isten köpenyre költhető |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | A Világbossból esik. Ebből készül a Káosz köpeny |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | A Világbossból esik. Ebből készül az Isten köpeny |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Növeli a Világboss jutalmait. Ára 1 hasadékpont (5 Hasadék harci emlékmű). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Növeli a Világboss jutalmait. Ára 1 hasadékpont (5 Hasadék képességemlékmű). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Növeli az automatikus bankba küldési és automatikus feldolgozási esélyt |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Automatikus bankba küldés és automatikus feldolgozás |
+| `Rift Tree Unlock` | Rift Tree Unlock | Hasadékfa feloldása |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Nyílkészítés feloldása |
+| `Missile Craft Unlock` | Missile Craft Unlock | Lövedékkészítés feloldása |
+| `Stacks with the other tiers` | Stacks with the other tiers | Halmozódik a többi szinttel |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Hasadék bájital |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Hasadék bájital |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Hasadék bájital |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Káosz] [T11] Káosz hasadék köpenyszövet |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [Isten] [T12] Isten hasadék köpenyszövet |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Káosz] [T11] Káosz köpeny |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [Isten] [T12] Isten köpeny |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [Isten] [T7] Elvarázsolt horgászbot |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [Isten] [T7] Elvarázsolt csákány |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [Isten] [T7] Elvarázsolt sarló |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [Isten] [T7] Elvarázsolt vezetőcsatorna |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [Isten] [T7] Elvarázsolt ültetőkanál |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [Isten] [T7] Elvarázsolt tolvajkulcs |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [Isten] [T7] Elvarázsolt hangszer |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [Isten] [T7] Elvarázsolt edzőcipő |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [Isten] [T7] Selejtező kés |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [Isten] [T7] Szerencsés talizmán |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [Isten] [T7] Elvarázsolt füstölő |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [Isten] [T7] Elvarázsolt serpenyő |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [Isten] [T7] Elvarázsolt kalapács |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [Isten] [T7] Elvarázsolt véső |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [Isten] [T7] Elvarázsolt prizma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [Isten] [T7] Elvarázsolt mozsár |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [Isten] [T7] Elvarázsolt pikkely |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [Isten] [T7] Elvarázsolt lencse |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [Isten] [T7] Elvarázsolt lámpás |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [Isten] [T7] Elvarázsolt kardgomb |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [Isten] [T7] Elvarázsolt markolat |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [Isten] [T7] Elvarázsolt rovátka |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [Isten] [T7] Elvarázsolt íjhúr |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [Isten] [T7] Elvarázsolt gömb |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [Isten] [T7] Elvarázsolt katalizátor |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [Isten] [T7] Elvarázsolt rugó |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [Isten] [T7] Elvarázsolt alátét |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [Isten] [T7] Elvarázsolt kenőcs |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [Isten] [T7] Elvarázsolt ereklye |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Nyílkészítő hasadék tegeze |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Nyílkészítő hasadék tegeze |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Nyílkészítő hasadék tegeze |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Átitató hasadék tegeze |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Átitató hasadék tegeze |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Átitató hasadék tegeze |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [Isten] [T7] Elvarázsolt koponya |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [Isten] [T7] Elvarázsolt erődítés |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% hasadékjutalom |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ingyenes kezdőpont, statisztikák nélkül. Hasadékpontokat bármelyik szárnyra költhetsz: {0} {1} = 1 hasadékpont. Neked {2} van. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nincs elég hasadékpont ({0} {1} = 1 pont). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} begyűjtve = {1, plural, one {# hasadékpont} other {# hasadékpont}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Világboss-jutalmak {0}/{1} (készítésenként +{2} nyílvessző, +{3} lövedék) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | A Hasadék tegezek minden nyílkészítéshez (Nyílkészítő) vagy lövedék-átitatáshoz (Átitató) lőszert adnak. Minden {0} Hasadék emlékmű egy pont a Feltárás (Harc) vagy a Megerősítés (Képesség) fájának hasadékszárnyához. |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Minden {0} egy pont a(z) {1} fájának hasadékszárnyához |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} nyílvessző készítésenként |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} lövedék átitatásonként |
+| `@rift_items_duration` | {0} gathered items duration | {0} begyűjtött tárgynyi időtartam |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% automatikus feldolgozási esély (minden készség) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% automatikus bankba küldési esély (minden készség) |

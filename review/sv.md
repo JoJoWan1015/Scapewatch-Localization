@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Upptäck |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Kockens krydda |
 | `Chef's Spice` | Chef's Spice | Kockens krydda |
 | `Chef` | Chef | Kock |
+| `Cards` | Cards | Kort |
+| `Table` | Table | Tabell |
+| `Total Rank` | Total Rank | Total rang |
+| `Rift Shards` | Rift Shards | Revskärvor |
+| `Rift Potion` | Rift Potion | Revtrolldryck |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Kaos-revmanteltyg |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Guda-revmanteltyg |
+| `Chaos Cape` | Chaos Cape | Kaosmantel |
+| `God Cape` | God Cape | Gudamantel |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Pilmakarens revkoger |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Besjälarens revkoger |
+| `Rift Combat Monument` | Rift Combat Monument | Revstridsmonument |
+| `Rift Skill Monument` | Rift Skill Monument | Revfärdighetsmonument |
+| `Rift Combat Monuments` | Rift Combat Monuments | Revstridsmonument |
+| `Rift Skill Monuments` | Rift Skill Monuments | Revfärdighetsmonument |
+| `Combat Monuments` | Combat Monuments | Stridsmonument |
+| `Skill Monuments` | Skill Monuments | Färdighetsmonument |
+| `Rift Points` | Rift Points | Revpoäng |
+| `Rift Wings` | Rift Wings | Revflyglar |
+| `No Rift Points left` | No Rift Points left | Inga revpoäng kvar |
+| `World Boss` | World Boss | Världsboss |
+| `Dropped by the World Boss` | Dropped by the World Boss | Tappas av världsbossen |
+| `Drops from the World Boss.` | Drops from the World Boss. | Droppar från världsbossen. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Droppar från världsbossen. En träff ger ett slumpat Gudaverktyg som du inte äger än. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Droppar från världsbossen. Används till Revtrolldrycker (Brygg) och Kaos-/Gudamanteln |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Droppar från världsbossen. Används till Kaosmanteln |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Droppar från världsbossen. Används till Gudamanteln |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Höjer belöningarna från världsbossen. Kostar 1 revpoäng (5 Revstridsmonument). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Höjer belöningarna från världsbossen. Kostar 1 revpoäng (5 Revfärdighetsmonument). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Höjer chansen till autobankning & autobearbetning |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Autobankning & autobearbetning |
+| `Rift Tree Unlock` | Rift Tree Unlock | Revträd-upplåsning |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Piltillverkning-upplåsning |
+| `Missile Craft Unlock` | Missile Craft Unlock | Projektiltillverkning-upplåsning |
+| `Stacks with the other tiers` | Stacks with the other tiers | Staplas med de andra nivåerna |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Revtrolldryck |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Revtrolldryck |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Revtrolldryck |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Kaos-revmanteltyg |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Guda-revmanteltyg |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Kaosmantel |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Gudamantel |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Förtrollat metspö |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Förtrollad hacka |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Förtrollad skära |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Förtrollad ledningskanal |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Förtrollad planteringsspade |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Förtrollad dyrk |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Förtrollat instrument |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Förtrollade gymnastikskor |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Gallringskniv |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Lyckoamulett |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Förtrollat rökelsekar |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Förtrollad stekpanna |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Förtrollad hammare |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Förtrollad mejsel |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Förtrollat prisma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Förtrollad mortel |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Förtrollade fjäll |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Förtrollad lins |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Förtrollad lykta |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Förtrollad knapp |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Förtrollat grepp |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Förtrollad skåra |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Förtrollad bågsträng |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Förtrollat klot |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Förtrollad katalysator |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Förtrollad fjäder |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Förtrollat mellanlägg |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Förtrollad salva |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Förtrollad relik |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Pilmakarens revkoger |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Pilmakarens revkoger |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Pilmakarens revkoger |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Besjälarens revkoger |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Besjälarens revkoger |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Besjälarens revkoger |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Förtrollad dödskalle |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Förtrollad befästning |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% revbelöningar |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, inga statistikvärden. Lägg revpoäng på valfri flygel: {0} {1} = 1 revpoäng. Du har {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Inte tillräckligt med revpoäng ({0} {1} = 1 poäng). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} insamlade = {1, plural, one {# revpoäng} other {# revpoäng}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Världsbossbelöningar {0}/{1} (pilar +{2}, projektiler +{3} per tillverkning) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Revkograr ger extra ammunition vid varje piltillverkning (Pilmakarens) eller projektilbesjälning (Besjälarens). Per {0} Revmonument får du en poäng till revflygeln i Djupdyk-trädet (Strid) eller Befästa-trädet (Färdighet). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Per {0} får du en poäng till revflygeln i {1}-trädet |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} pil per tillverkning |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} projektil per besjälning |
+| `@rift_items_duration` | {0} gathered items duration | varar {0} insamlade föremål |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% chans till autobearbetning (alla färdigheter) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% chans till autobankning (alla färdigheter) |

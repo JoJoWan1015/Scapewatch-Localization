@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Tempero do chef |
 | `Chef's Spice` | Chef's Spice | Tempero do chef |
 | `Chef` | Chef | Chef |
+| `Cards` | Cards | Cartões |
+| `Table` | Table | Tabela |
+| `Total Rank` | Total Rank | Posição total |
+| `Rift Shards` | Rift Shards | Estilhaços da Fenda |
+| `Rift Potion` | Rift Potion | Poção da Fenda |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Tecido da Fenda para capa do caos |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Tecido da Fenda para capa dos deuses |
+| `Chaos Cape` | Chaos Cape | Capa do caos |
+| `God Cape` | God Cape | Capa dos deuses |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Aljava da Fenda do flecheiro |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Aljava da Fenda do imbuidor |
+| `Rift Combat Monument` | Rift Combat Monument | Monumento de combate da Fenda |
+| `Rift Skill Monument` | Rift Skill Monument | Monumento de habilidade da Fenda |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monumentos de combate da Fenda |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumentos de habilidade da Fenda |
+| `Combat Monuments` | Combat Monuments | Monumentos de combate |
+| `Skill Monuments` | Skill Monuments | Monumentos de habilidade |
+| `Rift Points` | Rift Points | Pontos da Fenda |
+| `Rift Wings` | Rift Wings | Asas da Fenda |
+| `No Rift Points left` | No Rift Points left | Sem pontos da Fenda restantes |
+| `World Boss` | World Boss | Chefe mundial |
+| `Dropped by the World Boss` | Dropped by the World Boss | Largado pelo Chefe mundial |
+| `Drops from the World Boss.` | Drops from the World Boss. | Cai do Chefe mundial. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Cai do Chefe mundial. Um acerto concede uma ferramenta dos deuses aleatória que você não possui. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Caem do Chefe mundial. Gastos em Poções da Fenda (Destilação) e na Capa do caos / dos deuses |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Cai do Chefe mundial. Serve para fazer a Capa do caos |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Cai do Chefe mundial. Serve para fazer a Capa dos deuses |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Aumenta as recompensas do Chefe mundial. Custa 1 ponto da Fenda (5 Monumentos de combate da Fenda). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Aumenta as recompensas do Chefe mundial. Custa 1 ponto da Fenda (5 Monumentos de habilidade da Fenda). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Aumenta a chance de envio automático ao banco e de processamento automático |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Envio automático ao banco e processamento automático |
+| `Rift Tree Unlock` | Rift Tree Unlock | Desbloqueio de árvore da Fenda |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Desbloqueio de criação de flechas |
+| `Missile Craft Unlock` | Missile Craft Unlock | Desbloqueio de criação de projéteis |
+| `Stacks with the other tiers` | Stacks with the other tiers | Acumula com os outros tiers |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Poção da Fenda |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Poção da Fenda |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Poção da Fenda |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Tecido da Fenda para capa do caos |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Tecido da Fenda para capa dos deuses |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Capa do caos |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Capa dos deuses |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Vara encantada |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Picareta encantada |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Foice encantada |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Conduto encantado |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Pá de jardim encantada |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Gazua encantada |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Instrumento encantado |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Tênis encantado |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Faca de abate |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Talismã da sorte |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Incensário encantado |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Frigideira encantada |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Martelo encantado |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Formão encantado |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Prisma encantado |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Almofariz encantado |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Escamas encantadas |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lente encantada |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Lanterna encantada |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Pomo encantado |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Empunhadura encantada |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Entalhe encantado |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Corda de arco encantada |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Orbe encantado |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Catalisador encantado |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Mola encantada |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Calço encantado |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Unguento encantado |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Relíquia encantada |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Aljava da Fenda do flecheiro |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Aljava da Fenda do flecheiro |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Aljava da Fenda do flecheiro |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Aljava da Fenda do imbuidor |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Aljava da Fenda do imbuidor |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Aljava da Fenda do imbuidor |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Crânio encantado |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificação encantada |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% recompensas da Fenda |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Início gratuito, sem atributos. Gaste pontos da Fenda em qualquer uma das asas: {0} {1} = 1 ponto da Fenda. Você tem {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Pontos da Fenda insuficientes ({0} {1} = 1 ponto). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total obtido: {0} = {1, plural, one {# ponto da Fenda} many {# pontos da Fenda} other {# pontos da Fenda}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Recompensas do Chefe mundial {0}/{1} (flechas +{2}, projéteis +{3} por criação) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | As Aljavas da Fenda adicionam munição a cada criação de flechas (do flecheiro) ou imbuição de projéteis (do imbuidor). A cada {0} Monumentos da Fenda, um ponto para a asa da Fenda da árvore de Sondagem (Combate) ou de Fortificação (Habilidade). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | A cada {0}, um ponto para a asa da Fenda da árvore de {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} flecha por criação |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} projétil por imbuição |
+| `@rift_items_duration` | {0} gathered items duration | {0} itens coletados de duração |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% de chance de processamento automático (todas as habilidades) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% de chance de envio automático ao banco (todas as habilidades) |

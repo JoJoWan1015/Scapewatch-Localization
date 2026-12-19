@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] シェフのスパイス |
 | `Chef's Spice` | Chef's Spice | シェフのスパイス |
 | `Chef` | Chef | シェフ |
+| `Cards` | Cards | カード |
+| `Table` | Table | 表 |
+| `Total Rank` | Total Rank | 総合ランク |
+| `Rift Shards` | Rift Shards | 裂け目の破片 |
+| `Rift Potion` | Rift Potion | 裂け目のポーション |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | 混沌の裂け目ケープ布 |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | 神の裂け目ケープ布 |
+| `Chaos Cape` | Chaos Cape | 混沌のケープ |
+| `God Cape` | God Cape | 神のケープ |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | 矢職人の裂け目矢筒 |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | 付与者の裂け目矢筒 |
+| `Rift Combat Monument` | Rift Combat Monument | 裂け目の戦闘モニュメント |
+| `Rift Skill Monument` | Rift Skill Monument | 裂け目のスキルモニュメント |
+| `Rift Combat Monuments` | Rift Combat Monuments | 裂け目の戦闘モニュメント |
+| `Rift Skill Monuments` | Rift Skill Monuments | 裂け目のスキルモニュメント |
+| `Combat Monuments` | Combat Monuments | 戦闘モニュメント |
+| `Skill Monuments` | Skill Monuments | スキルモニュメント |
+| `Rift Points` | Rift Points | 裂け目ポイント |
+| `Rift Wings` | Rift Wings | 裂け目の翼 |
+| `No Rift Points left` | No Rift Points left | 裂け目ポイントが残っていません |
+| `World Boss` | World Boss | ワールドボス |
+| `Dropped by the World Boss` | Dropped by the World Boss | ワールドボスからドロップ |
+| `Drops from the World Boss.` | Drops from the World Boss. | ワールドボスからドロップします。 |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | ワールドボスからドロップ。当たると未所持の神のツールをランダムに1つ獲得。 |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | ワールドボスからドロップ。裂け目のポーション（醸造）と混沌のケープ／神のケープに使用 |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | ワールドボスからドロップ。混沌のケープの素材 |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | ワールドボスからドロップ。神のケープの素材 |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | ワールドボスの報酬が増加。裂け目ポイントを1消費（裂け目の戦闘モニュメント5個分）。 |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | ワールドボスの報酬が増加。裂け目ポイントを1消費（裂け目のスキルモニュメント5個分）。 |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | 自動預け入れ確率と自動加工確率を上げる |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | 自動預け入れと自動加工 |
+| `Rift Tree Unlock` | Rift Tree Unlock | 裂け目ツリー解放 |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | アロー製作解放 |
+| `Missile Craft Unlock` | Missile Craft Unlock | ミサイル製作解放 |
+| `Stacks with the other tiers` | Stacks with the other tiers | 他のティアと加算 |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] 裂け目のポーション |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] 裂け目のポーション |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] 裂け目のポーション |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] 混沌の裂け目ケープ布 |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] 神の裂け目ケープ布 |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] 混沌のケープ |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] 神のケープ |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] 魔法付与の釣り竿 |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] 魔法付与のツルハシ |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] 魔法付与の鎌 |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] 魔法付与の導管 |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] 魔法付与のこて |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] 魔法付与のロックピック |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] 魔法付与の楽器 |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] 魔法付与のトレーナー |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] 間引きナイフ |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] 幸運チャーム |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] 魔法付与の香炉 |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] 魔法付与のスキレット |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] 魔法付与のハンマー |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] 魔法付与のノミ |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] 魔法付与のプリズム |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] 魔法付与の乳鉢 |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] 魔法付与の鱗 |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] 魔法付与のレンズ |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] 魔法付与のランタン |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] 魔法付与のポンメル |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] 魔法付与のグリップ |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] 魔法付与の切り込み |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] 魔法付与の弓弦 |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] 魔法付与のオーブ |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] 魔法付与の触媒 |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] 魔法付与のバネ |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] 魔法付与のシム |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] 魔法付与の軟膏 |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] 魔法付与のレリック |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] 矢職人の裂け目矢筒 |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] 矢職人の裂け目矢筒 |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] 矢職人の裂け目矢筒 |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] 付与者の裂け目矢筒 |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] 付与者の裂け目矢筒 |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 付与者の裂け目矢筒 |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 魔法付与の頭蓋骨 |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 魔法付与の城塞 |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 裂け目報酬 |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 無料の起点、ステータスなし。裂け目ポイントはどちらの翼にも使えます：{1}{0}個 = 裂け目ポイント1。現在{2}個所持。 |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 裂け目ポイントが足りません（{1}{0}個 = 1ポイント）。 |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0}個収集 = {1, plural, other {裂け目ポイント#}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | ワールドボス報酬 {0}/{1}（製作ごとにアロー+{2}、ミサイル+{3}） |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | 裂け目矢筒は、アロー製作（矢職人の矢筒）またはミサイル付与（付与者の矢筒）のたびに弾薬を追加します。裂け目のモニュメント{0}個ごとに、探窟（戦闘）または堅守（スキル）ツリーの裂け目の翼のポイントが1つ得られます。 |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | {0}個ごとに{1}ツリーの裂け目の翼に1ポイント |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | 製作ごとにアロー+{0} |
+| `@rift_quiver_missile` | +{0} missile per Imbue | 付与ごとにミサイル+{0} |
+| `@rift_items_duration` | {0} gathered items duration | 採取アイテム{0}個分の持続時間 |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | 自動加工確率+{0}%（全スキル） |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | 自動預け入れ確率+{0}%（全スキル） |

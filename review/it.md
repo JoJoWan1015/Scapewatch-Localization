@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cantare |
 | Discover | Scoprire |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Spezia dello Chef |
 | `Chef's Spice` | Chef's Spice | Spezia dello Chef |
 | `Chef` | Chef | Cuoco |
+| `Cards` | Cards | Schede |
+| `Table` | Table | Tabella |
+| `Total Rank` | Total Rank | Posizione Totale |
+| `Rift Shards` | Rift Shards | Schegge della Frattura |
+| `Rift Potion` | Rift Potion | Pozione della Frattura |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Stoffa della Frattura per Mantello del Caos |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | Stoffa della Frattura per Mantello degli Dei |
+| `Chaos Cape` | Chaos Cape | Mantello del Caos |
+| `God Cape` | God Cape | Mantello degli Dei |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Faretra della Frattura del Fabbricante di Frecce |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Faretra della Frattura dell'Infonditore |
+| `Rift Combat Monument` | Rift Combat Monument | Monumento di Combattimento della Frattura |
+| `Rift Skill Monument` | Rift Skill Monument | Monumento di Abilità della Frattura |
+| `Rift Combat Monuments` | Rift Combat Monuments | Monumenti di Combattimento della Frattura |
+| `Rift Skill Monuments` | Rift Skill Monuments | Monumenti di Abilità della Frattura |
+| `Combat Monuments` | Combat Monuments | Monumenti Combattimento |
+| `Skill Monuments` | Skill Monuments | Monumenti Abilità |
+| `Rift Points` | Rift Points | Punti Frattura |
+| `Rift Wings` | Rift Wings | Ali della Frattura |
+| `No Rift Points left` | No Rift Points left | Nessun punto Frattura rimasto |
+| `World Boss` | World Boss | Boss Mondiale |
+| `Dropped by the World Boss` | Dropped by the World Boss | Rilasciato dal Boss Mondiale |
+| `Drops from the World Boss.` | Drops from the World Boss. | Cade dal Boss Mondiale. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Cade dal Boss Mondiale. Un successo concede uno strumento degli Dei casuale che non possiedi. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Cadono dal Boss Mondiale. Si spendono per le Pozioni della Frattura (Distillare) e per il Mantello del Caos / degli Dei |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Cade dal Boss Mondiale. Serve a creare il Mantello del Caos |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Cade dal Boss Mondiale. Serve a creare il Mantello degli Dei |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Aumenta le ricompense del Boss Mondiale. Costa 1 punto Frattura (5 Monumenti di Combattimento della Frattura). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Aumenta le ricompense del Boss Mondiale. Costa 1 punto Frattura (5 Monumenti di Abilità della Frattura). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Aumenta la probabilità di deposito automatico in banca e di lavorazione automatica |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Deposito automatico in banca e lavorazione automatica |
+| `Rift Tree Unlock` | Rift Tree Unlock | Sblocco Albero della Frattura |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Sblocco Creazione Frecce |
+| `Missile Craft Unlock` | Missile Craft Unlock | Sblocco Creazione Proiettili |
+| `Stacks with the other tiers` | Stacks with the other tiers | Si cumula con gli altri livelli |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Pozione della Frattura |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Pozione della Frattura |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Pozione della Frattura |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Stoffa della Frattura per Mantello del Caos |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] Stoffa della Frattura per Mantello degli Dei |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Mantello del Caos |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] Mantello degli Dei |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Canna Incantata |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Piccone Incantato |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Falce Incantata |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Condotto Incantato |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Cazzuola Incantata |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Grimaldello Incantato |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Strumento Incantato |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Scarpe da Ginnastica Incantate |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Coltello dello Sterminio |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Talismano Fortunato |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Incensiere Incantato |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Padella Incantata |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Martello Incantato |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Scalpello Incantato |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Prisma Incantato |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Mortaio Incantato |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Squame Incantate |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Lente Incantata |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Lanterna Incantata |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Pomo Incantato |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Impugnatura Incantata |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Tacca Incantata |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Corda d'Arco Incantata |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Sfera Incantata |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Catalizzatore Incantato |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Molla Incantata |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Spessore Incantato |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Unguento Incantato |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Reliquia Incantata |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Faretra della Frattura del Fabbricante di Frecce |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Faretra della Frattura del Fabbricante di Frecce |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Faretra della Frattura del Fabbricante di Frecce |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Faretra della Frattura dell'Infonditore |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Faretra della Frattura dell'Infonditore |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Faretra della Frattura dell'Infonditore |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Teschio Incantato |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificazione Incantata |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% ricompense Frattura |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Inizio gratuito, nessuna statistica. Spendi i punti Frattura su una delle due ali: {0} {1} = 1 punto Frattura. Ne hai {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Punti Frattura insufficienti ({0} {1} = 1 punto). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Totale ottenuto: {0} = {1, plural, one {# punto Frattura} many {# punti Frattura} other {# punti Frattura}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Ricompense del Boss Mondiale {0}/{1} (frecce +{2}, proiettili +{3} per creazione) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Le Faretre della Frattura aggiungono munizioni a ogni creazione di frecce (Fabbricante di Frecce) o infusione di proiettili (Infonditore). Ogni {0} Monumenti della Frattura danno un punto all'ala della Frattura dell'albero di Affondo (Combattimento) o di Rinforzo (Abilità). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Ogni {0} danno un punto all'ala della Frattura dell'albero di {1} |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} freccia per creazione |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} proiettile per infusione |
+| `@rift_items_duration` | {0} gathered items duration | {0} oggetti raccolti di durata |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% di probabilità di lavorazione automatica (tutte le abilità) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% di probabilità di deposito automatico in banca (tutte le abilità) |

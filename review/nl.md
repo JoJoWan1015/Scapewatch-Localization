@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Ontdekken |
 
-## Lines to review (1514)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1584,3 +1584,94 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Chefs kruiden |
 | `Chef's Spice` | Chef's Spice | Chefs kruiden |
 | `Chef` | Chef | Chef |
+| `Cards` | Cards | Kaarten |
+| `Table` | Table | Tabel |
+| `Total Rank` | Total Rank | Totale rang |
+| `Rift Shards` | Rift Shards | Kloofscherven |
+| `Rift Potion` | Rift Potion | Kloofdrankje |
+| `Chaos Rift Cape Cloth` | Chaos Rift Cape Cloth | Chaos-kloofmantelstof |
+| `God Rift Cape Cloth` | God Rift Cape Cloth | God-kloofmantelstof |
+| `Chaos Cape` | Chaos Cape | Chaos-mantel |
+| `God Cape` | God Cape | God-mantel |
+| `Fletcher's Rift Quiver` | Fletcher's Rift Quiver | Kloofkoker van de Pijlenmaker |
+| `Imbuer's Rift Quiver` | Imbuer's Rift Quiver | Kloofkoker van de Doordrenker |
+| `Rift Combat Monument` | Rift Combat Monument | Kloofgevechtsmonument |
+| `Rift Skill Monument` | Rift Skill Monument | Kloofvaardigheidsmonument |
+| `Rift Combat Monuments` | Rift Combat Monuments | Kloofgevechtsmonumenten |
+| `Rift Skill Monuments` | Rift Skill Monuments | Kloofvaardigheidsmonumenten |
+| `Combat Monuments` | Combat Monuments | Gevechtsmonumenten |
+| `Skill Monuments` | Skill Monuments | Vaardigheidsmonumenten |
+| `Rift Points` | Rift Points | Kloofpunten |
+| `Rift Wings` | Rift Wings | Kloofvleugels |
+| `No Rift Points left` | No Rift Points left | Geen kloofpunten over |
+| `World Boss` | World Boss | Wereldbaas |
+| `Dropped by the World Boss` | Dropped by the World Boss | Buit van de Wereldbaas |
+| `Drops from the World Boss.` | Drops from the World Boss. | Gedropt door de Wereldbaas. |
+| `Drops from the World Boss. A hit grants a random unowned God tool.` | Drops from the World Boss. A hit grants a random unowned God tool. | Gedropt door de Wereldbaas. Een treffer geeft een willekeurig God-gereedschap dat je nog niet bezit. |
+| `Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape` | Drops from the World Boss. Spent on Rift Potions (Brew) and the Chaos / God Cape | Gedropt door de Wereldbaas. Besteed aan Kloofdrankjes (Brouwen) en de Chaos-/God-mantel |
+| `Drops from the World Boss. Makes the Chaos Cape` | Drops from the World Boss. Makes the Chaos Cape | Gedropt door de Wereldbaas. Gebruikt voor de Chaos-mantel |
+| `Drops from the World Boss. Makes the God Cape` | Drops from the World Boss. Makes the God Cape | Gedropt door de Wereldbaas. Gebruikt voor de God-mantel |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Combat Monuments). | Verhoogt de beloningen van de Wereldbaas. Kost 1 kloofpunt (5 Kloofgevechtsmonumenten). |
+| `Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments).` | Raises World Boss rewards. Costs 1 Rift Point (5 Rift Skill Monuments). | Verhoogt de beloningen van de Wereldbaas. Kost 1 kloofpunt (5 Kloofvaardigheidsmonumenten). |
+| `Raises the auto-bank & auto-process chance` | Raises the auto-bank & auto-process chance | Verhoogt de kans op auto-banken en auto-verwerking |
+| `Auto-bank & auto-process` | Auto-bank & auto-process | Auto-banken en auto-verwerking |
+| `Rift Tree Unlock` | Rift Tree Unlock | Kloofboom-ontgrendeling |
+| `Arrow Craft Unlock` | Arrow Craft Unlock | Pijlvervaardiging-ontgrendeling |
+| `Missile Craft Unlock` | Missile Craft Unlock | Projectielvervaardiging-ontgrendeling |
+| `Stacks with the other tiers` | Stacks with the other tiers | Stapelt met de andere tiers |
+| `[T4] Rift Potion` | [T4] Rift Potion | [T4] Kloofdrankje |
+| `[T7] Rift Potion` | [T7] Rift Potion | [T7] Kloofdrankje |
+| `[T10] Rift Potion` | [T10] Rift Potion | [T10] Kloofdrankje |
+| `[Chaos] [T11] Chaos Rift Cape Cloth` | [Chaos] [T11] Chaos Rift Cape Cloth | [Chaos] [T11] Chaos-kloofmantelstof |
+| `[God] [T12] God Rift Cape Cloth` | [God] [T12] God Rift Cape Cloth | [God] [T12] God-kloofmantelstof |
+| `[Chaos] [T11] Chaos Cape` | [Chaos] [T11] Chaos Cape | [Chaos] [T11] Chaos-mantel |
+| `[God] [T12] God Cape` | [God] [T12] God Cape | [God] [T12] God-mantel |
+| `[God] [T7] Enchanted Rod` | [God] [T7] Enchanted Rod | [God] [T7] Betoverde hengel |
+| `[God] [T7] Enchanted Pickaxe` | [God] [T7] Enchanted Pickaxe | [God] [T7] Betoverde houweel |
+| `[God] [T7] Enchanted Sickle` | [God] [T7] Enchanted Sickle | [God] [T7] Betoverde sikkel |
+| `[God] [T7] Enchanted Conduit` | [God] [T7] Enchanted Conduit | [God] [T7] Betoverde geleider |
+| `[God] [T7] Enchanted Trowel` | [God] [T7] Enchanted Trowel | [God] [T7] Betoverde plantschep |
+| `[God] [T7] Enchanted Lockpick` | [God] [T7] Enchanted Lockpick | [God] [T7] Betoverde loper |
+| `[God] [T7] Enchanted Instrument` | [God] [T7] Enchanted Instrument | [God] [T7] Betoverd instrument |
+| `[God] [T7] Enchanted Trainers` | [God] [T7] Enchanted Trainers | [God] [T7] Betoverde sportschoenen |
+| `[God] [T7] Culling Knife` | [God] [T7] Culling Knife | [God] [T7] Uitdunnend mes |
+| `[God] [T7] Lucky Charm` | [God] [T7] Lucky Charm | [God] [T7] Gelukstalisman |
+| `[God] [T7] Enchanted Censer` | [God] [T7] Enchanted Censer | [God] [T7] Betoverd wierookvat |
+| `[God] [T7] Enchanted Skillet` | [God] [T7] Enchanted Skillet | [God] [T7] Betoverde koekenpan |
+| `[God] [T7] Enchanted Hammer` | [God] [T7] Enchanted Hammer | [God] [T7] Betoverde hamer |
+| `[God] [T7] Enchanted Chisel` | [God] [T7] Enchanted Chisel | [God] [T7] Betoverde beitel |
+| `[God] [T7] Enchanted Prism` | [God] [T7] Enchanted Prism | [God] [T7] Betoverd prisma |
+| `[God] [T7] Enchanted Mortar` | [God] [T7] Enchanted Mortar | [God] [T7] Betoverde vijzel |
+| `[God] [T7] Enchanted Scales` | [God] [T7] Enchanted Scales | [God] [T7] Betoverde schubben |
+| `[God] [T7] Enchanted Lens` | [God] [T7] Enchanted Lens | [God] [T7] Betoverde lens |
+| `[God] [T7] Enchanted Lantern` | [God] [T7] Enchanted Lantern | [God] [T7] Betoverde lantaarn |
+| `[God] [T7] Enchanted Pommel` | [God] [T7] Enchanted Pommel | [God] [T7] Betoverde knop |
+| `[God] [T7] Enchanted Grip` | [God] [T7] Enchanted Grip | [God] [T7] Betoverde greep |
+| `[God] [T7] Enchanted Notch` | [God] [T7] Enchanted Notch | [God] [T7] Betoverde inkeping |
+| `[God] [T7] Enchanted Bowstring` | [God] [T7] Enchanted Bowstring | [God] [T7] Betoverde boogpees |
+| `[God] [T7] Enchanted Orb` | [God] [T7] Enchanted Orb | [God] [T7] Betoverde bol |
+| `[God] [T7] Enchanted Catalyst` | [God] [T7] Enchanted Catalyst | [God] [T7] Betoverde katalysator |
+| `[God] [T7] Enchanted Spring` | [God] [T7] Enchanted Spring | [God] [T7] Betoverde veer |
+| `[God] [T7] Enchanted Shim` | [God] [T7] Enchanted Shim | [God] [T7] Betoverd vulplaatje |
+| `[God] [T7] Enchanted Salve` | [God] [T7] Enchanted Salve | [God] [T7] Betoverde zalf |
+| `[God] [T7] Enchanted Relic` | [God] [T7] Enchanted Relic | [God] [T7] Betoverd relikwie |
+| `[T1] Fletcher's Rift Quiver` | [T1] Fletcher's Rift Quiver | [T1] Kloofkoker van de Pijlenmaker |
+| `[T2] Fletcher's Rift Quiver` | [T2] Fletcher's Rift Quiver | [T2] Kloofkoker van de Pijlenmaker |
+| `[T3] Fletcher's Rift Quiver` | [T3] Fletcher's Rift Quiver | [T3] Kloofkoker van de Pijlenmaker |
+| `[T1] Imbuer's Rift Quiver` | [T1] Imbuer's Rift Quiver | [T1] Kloofkoker van de Doordrenker |
+| `[T2] Imbuer's Rift Quiver` | [T2] Imbuer's Rift Quiver | [T2] Kloofkoker van de Doordrenker |
+| `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kloofkoker van de Doordrenker |
+| `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Betoverde schedel |
+| `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Betoverde versterking |
+| `@rtv_rift_rewards` | {0}% rift rewards | {0}% kloofbeloningen |
+| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, geen statistieken. Besteed kloofpunten aan een van beide vleugels: {0} {1} = 1 kloofpunt. Je hebt er {2}. |
+| `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Niet genoeg kloofpunten ({0} {1} = 1 punt). |
+| `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} verzameld = {1, plural, one {# kloofpunt} other {# kloofpunten}} |
+| `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Wereldbaasbeloningen {0}/{1} (pijlen +{2}, projectielen +{3} per vervaardiging) |
+| `@rift_quiver_help` | Rift Quivers add ammo to every arrow craft (Fletcher's) or missile imbue (Imbuer's). Every {0} Rift Monuments is a point for the Delve (Combat) or Fortify (Skill) tree's Rift wing. | Kloofkokers voegen munitie toe aan elke pijlvervaardiging (Pijlenmaker) of projectieldoordrenking (Doordrenker). Per {0} Kloofmonumenten krijg je een punt voor de kloofvleugel van de Delven-boom (Gevecht) of de Verstevigen-boom (Vaardigheid). |
+| `@rift_monument_point` | Every {0} is one point for the {1} tree's Rift wing | Per {0} krijg je een punt voor de kloofvleugel van de {1}-boom |
+| `@rift_quiver_arrow` | +{0} arrow per Craft | +{0} pijl per vervaardiging |
+| `@rift_quiver_missile` | +{0} missile per Imbue | +{0} projectiel per doordrenking |
+| `@rift_items_duration` | {0} gathered items duration | Duur: {0} verzamelde voorwerpen |
+| `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% kans op auto-verwerking (alle vaardigheden) |
+| `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% kans op auto-banken (alle vaardigheden) |
