@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Upptäck |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Besjälarens revkoger |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Förtrollad dödskalle |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Förtrollad befästning |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% revbelöningar |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, inga statistikvärden. Lägg revpoäng på valfri flygel: {0} {1} = 1 revpoäng. Du har {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Inte tillräckligt med revpoäng ({0} {1} = 1 poäng). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} insamlade = {1, plural, one {# revpoäng} other {# revpoäng}} |

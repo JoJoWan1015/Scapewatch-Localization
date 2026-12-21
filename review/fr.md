@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Découverte |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Carquois de Faille de l'imprégnateur |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Crâne enchanté |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortification enchantée |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% récompenses de Faille |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Point de départ gratuit, sans statistiques. Dépensez des points de Faille sur l'une ou l'autre aile : {0} {1} = 1 point de Faille. Vous en possédez {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Pas assez de points de Faille ({0} {1} = 1 point). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total collecté : {0} = {1, plural, one {# point de Faille} many {# points de Faille} other {# points de Faille}} |

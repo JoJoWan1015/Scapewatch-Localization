@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bárd |
 | Discover | Felfedezés |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Átitató hasadék tegeze |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [Isten] [T7] Elvarázsolt koponya |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [Isten] [T7] Elvarázsolt erődítés |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% hasadékjutalom |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ingyenes kezdőpont, statisztikák nélkül. Hasadékpontokat bármelyik szárnyra költhetsz: {0} {1} = 1 hasadékpont. Neked {2} van. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nincs elég hasadékpont ({0} {1} = 1 pont). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} begyűjtve = {1, plural, one {# hasadékpont} other {# hasadékpont}} |

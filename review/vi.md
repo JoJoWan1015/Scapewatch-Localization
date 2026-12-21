@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Ống tên khe nứt của người phù phép |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Đầu lâu phù phép |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Công sự phù phép |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% phần thưởng khe nứt |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Khởi đầu miễn phí, không có chỉ số. Dùng Điểm khe nứt cho nhánh nào cũng được: {0} {1} = 1 Điểm khe nứt. Bạn có {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Không đủ Điểm khe nứt ({0} {1} = 1 điểm). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Đã thu thập {0} = {1, plural, other {# điểm khe nứt}} |

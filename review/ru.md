@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Открытие |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Колчан разлома наделяющего |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Зачарованный череп |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Зачарованное укрепление |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% награды разлома |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Бесплатный старт, без характеристик. Тратьте очки разлома на любую из двух ветвей: {0} {1} = 1 очко разлома. У вас: {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Недостаточно очков разлома ({0} {1} = 1 очко). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Собрано: {0} = {1, plural, one {# очко разлома} few {# очка разлома} many {# очков разлома} other {# очка разлома}} |

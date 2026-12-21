@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Pieśń |
 | Discover | Odkrywanie |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kołczan nasycającego ze Szczeliny |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Zaklęta czaszka |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Zaklęte umocnienie |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% nagród Szczeliny |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Darmowy start, bez statystyk. Wydawaj punkty Szczeliny na dowolną z dwóch gałęzi: {0} {1} = 1 punkt Szczeliny. Masz: {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Za mało punktów Szczeliny ({0} {1} = 1 punkt). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Zebrano: {0} = {1, plural, one {# punkt Szczeliny} few {# punkty Szczeliny} many {# punktów Szczeliny} other {# punktu Szczeliny}} |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Prosycovačův toulec trhliny |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Začarovaná lebka |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Začarované opevnění |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% odměny trhliny |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Start zdarma, bez statistik. Utrácej body trhliny za kteroukoli z obou větví: {0} {1} = 1 bod trhliny. Máš {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nedostatek bodů trhliny ({0} {1} = 1 bod). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Sebráno: {0} = {1, plural, one {# bod trhliny} few {# body trhliny} many {# bodu trhliny} other {# bodů trhliny}} |

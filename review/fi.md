@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kyllästäjän repeämäviini |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Lumottu pääkallo |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Lumottu varustus |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% repeämäpalkinnot |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ilmainen aloitus, ei ominaisuuksia. Käytä repeämäpisteitä kumpaan tahansa siipeen: {0} {1} = 1 repeämäpiste. Sinulla on {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Ei tarpeeksi repeämäpisteitä ({0} {1} = 1 piste). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} kerätty = {1, plural, one {# repeämäpiste} other {# repeämäpistettä}} |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Aljava da Fenda do imbuidor |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Crânio encantado |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificação encantada |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% recompensas da Fenda |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Início gratuito, sem atributos. Gasta pontos da Fenda em qualquer uma das asas: {0} {1} = 1 ponto da Fenda. Tens {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Pontos da Fenda insuficientes ({0} {1} = 1 ponto). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total obtido: {0} = {1, plural, one {# ponto da Fenda} many {# pontos da Fenda} other {# pontos da Fenda}} |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Penyair |
 | Discover | Terokai |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Tarkas Rekahan Penyerap |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Tengkorak bertuah |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Kubu bertuah |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% ganjaran Rekahan |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Permulaan percuma, tiada statistik. Belanjakan Mata Rekahan pada mana-mana sayap: {0} {1} = 1 Mata Rekahan. Anda mempunyai {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Mata Rekahan tidak mencukupi ({0} {1} = 1 mata). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} dikumpul = {1, plural, other {# Mata Rekahan}} |

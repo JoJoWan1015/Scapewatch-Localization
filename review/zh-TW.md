@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 灌注師裂隙箭袋 |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 附魔頭骨 |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 附魔壁壘 |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 裂隙獎勵 |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 免費起點，無屬性。裂隙點數可用於任一分支：{0} 個{1} = 1 點裂隙點數。你擁有 {2} 個。 |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 裂隙點數不足（{0} 個{1} = 1 點）。 |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | 已收集 {0} 個 = {1, plural, other {# 點裂隙點數}} |

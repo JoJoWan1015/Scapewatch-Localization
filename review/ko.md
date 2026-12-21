@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 주입자의 균열 화살통 |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 마법 부여 두개골 |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 마법 부여 요새 |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 균열 보상 |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 무료 시작점, 능력치 없음. 균열 포인트는 양쪽 날개 어디에나 사용 가능: {1} {0}개 = 균열 포인트 1점. 현재 {2}개 보유. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 균열 포인트 부족 ({1} {0}개 = 1포인트). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0}개 수집 = {1, plural, other {균열 포인트 #점}} |

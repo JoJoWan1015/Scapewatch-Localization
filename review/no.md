@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Oppdag |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Gjennomsyrerens rift-kogger |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Fortryllet hodeskalle |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortryllet befestning |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% rift-belønninger |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, ingen statistikk. Bruk rift-poeng på en av de to fløyene: {0} {1} = 1 rift-poeng. Du har {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Ikke nok rift-poeng ({0} {1} = 1 poeng). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} samlet = {1, plural, one {# rift-poeng} other {# rift-poeng}} |

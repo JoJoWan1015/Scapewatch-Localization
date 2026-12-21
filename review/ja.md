@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1605)
+## Lines to review (1604)
 
 | Key | English | Current |
 |---|---|---|
@@ -1663,7 +1663,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 付与者の裂け目矢筒 |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 魔法付与の頭蓋骨 |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 魔法付与の城塞 |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 裂け目報酬 |
 | `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 無料の起点、ステータスなし。裂け目ポイントはどちらの翼にも使えます：{1}{0}個 = 裂け目ポイント1。現在{2}個所持。 |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 裂け目ポイントが足りません（{1}{0}個 = 1ポイント）。 |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0}個収集 = {1, plural, other {裂け目ポイント#}} |
