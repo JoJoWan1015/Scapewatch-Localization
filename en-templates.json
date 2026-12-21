@@ -715,7 +715,7 @@
   "@rift_clover_line": "Lucky tasks get +{0}% quantity",
   "@rift_spark_line": "Attacks {0}% faster",
   "@rift_imp_source": "Drops from the World Boss: 1/{0} per reward roll, shiny 1 in {1}.",
-  "@rift_relics_row": "Rift Relics {0}/{1} ({2})",
+  "@world_boss_rewards_row_full": "World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft, {4})",
   "@b:eff_lv_every_combat": "+{0} effective level to every combat skill",
   "@b:heal_every_source": "+{0}% healing from every source",
   "@b:healing": "+{0}% healing",
