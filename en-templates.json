@@ -707,5 +707,18 @@
   "@rift_items_duration": "{0} gathered items duration",
   "@b:auto_process_all": "+{0}% auto-process chance (all skills)",
   "@b:auto_bank_all": "+{0}% auto-bank chance (all skills)",
-  "@rift_horseshoe_luck": "+{0} Luck XP for every Vigor XP from walking"
+  "@rift_horseshoe_walk": "Every Vigor XP from walking pays {0} Vigor XP and {1} Luck XP",
+  "@rift_die_line": "The first reroll of each queue row has a {0}% chance to cost no credits",
+  "@rift_die_note": "Loaded Rift Die: {0}% chance this reroll is free",
+  "@rift_die_free": "Loaded Rift Die: free reroll! ({0} credits kept)",
+  "@rift_key_line": "+{0} loot roll in every Treasure Chest",
+  "@rift_clover_line": "Lucky tasks get +{0}% quantity",
+  "@rift_spark_line": "Attacks {0}% faster",
+  "@rift_imp_source": "Drops from the World Boss: 1/{0} per reward roll, shiny 1 in {1}.",
+  "@rift_relics_row": "Rift Relics {0}/{1} ({2})",
+  "@b:eff_lv_every_combat": "+{0} effective level to every combat skill",
+  "@b:heal_every_source": "+{0}% healing from every source",
+  "@b:healing": "+{0}% healing",
+  "@b:paren_max_hp": "(+{0} max HP)",
+  "@b:paren_max_spirit": "(+{0} max Spirit)"
 }
