@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumentos de combate",
   "Skill Monuments": "Monumentos de habilidad",
   "Rift Points": "Puntos de Grieta",
-  "Rift Wings": "Alas de Grieta",
   "No Rift Points left": "No quedan puntos de Grieta",
   "World Boss": "Jefe mundial",
   "Dropped by the World Boss": "Soltado por el Jefe mundial",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Carcaj de Grieta del imbuidor",
   "[God] [T7] Enchanted Skull": "[God] [T7] Cráneo encantado",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortificación encantada",
-  "@rift_start_tip": "Inicio gratuito, sin estadísticas. Gasta puntos de Grieta en cualquiera de las dos alas: {0} {1} = 1 punto de Grieta. Tienes {2}.",
   "@rift_not_enough": "No tienes suficientes puntos de Grieta ({0} {1} = 1 punto).",
   "@rift_monuments_collected": "Total obtenido: {0} = {1, plural, one {# punto de Grieta} many {# puntos de Grieta} other {# puntos de Grieta}}",
   "@world_boss_rewards_row": "Recompensas del Jefe mundial {0}/{1} (flechas +{2}, proyectiles +{3} por fabricación)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {TIRADA DE RECOMPENSA} other {TIRADAS DE RECOMPENSA}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {tirada de recompensa} other {tiradas de recompensa}}",
   "{0} (you)": "{0} (tú)",
-  "{0} / 20 points": "{0} / 20 puntos",
   "{0} / {1} Rift Shards": "{0} / {1} Esquirlas de Grieta",
   "{0} BREAKS! Exposed to {1}": "¡{0} SE ROMPE! Expuesto a la senda {1}",
   "{0} FALLS!": "¡{0} CAE!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} niveles de Vida",
   "@rtv_defend_levels": "{0} niveles de Defensa",
   "@rtv_dodge_levels": "{0} niveles de Esquiva",
-  "@rtv_spirit_levels": "{0} niveles de Espíritu"
+  "@rtv_spirit_levels": "{0} niveles de Espíritu",
+  "Rift Gate": "Puerta de Grieta",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Puerta de Grieta. Cómprala primero: abre ambas alas. Experiencia obtenida en todas las habilidades.",
+  "{0} / {1} points": "{0} / {1} puntos"
 }

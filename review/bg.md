@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Откритие |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Бойни монументи |
 | `Skill Monuments` | Skill Monuments | Монументи за умения |
 | `Rift Points` | Rift Points | Точки на разлома |
-| `Rift Wings` | Rift Wings | Клонове на разлома |
 | `No Rift Points left` | No Rift Points left | Няма оставащи точки на разлома |
 | `World Boss` | World Boss | Световен бос |
 | `Dropped by the World Boss` | Dropped by the World Boss | Пуска се от Световния бос |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Колчан на разлома за наделяващ |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Омагьосан череп |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Омагьосано укрепление |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Безплатно начало, без характеристики. Харчи точки на разлома за който и да е от двата клона: {0} {1} = 1 точка на разлома. Имаш {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Нямаш достатъчно точки на разлома ({0} {1} = 1 точка). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Събрани: {0} = {1, plural, one {# точка на разлома} other {# точки на разлома}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Награди от Световния бос {0}/{1} (стрели +{2}, снаряди +{3} на изработка) |

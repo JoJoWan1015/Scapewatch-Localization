@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Tượng đài chiến đấu |
 | `Skill Monuments` | Skill Monuments | Tượng đài kỹ năng |
 | `Rift Points` | Rift Points | Điểm khe nứt |
-| `Rift Wings` | Rift Wings | Nhánh khe nứt |
 | `No Rift Points left` | No Rift Points left | Hết điểm khe nứt |
 | `World Boss` | World Boss | Trùm thế giới |
 | `Dropped by the World Boss` | Dropped by the World Boss | Rớt từ Trùm thế giới |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Ống tên khe nứt của người phù phép |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Đầu lâu phù phép |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Công sự phù phép |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Khởi đầu miễn phí, không có chỉ số. Dùng Điểm khe nứt cho nhánh nào cũng được: {0} {1} = 1 Điểm khe nứt. Bạn có {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Không đủ Điểm khe nứt ({0} {1} = 1 điểm). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Đã thu thập {0} = {1, plural, other {# điểm khe nứt}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Phần thưởng Trùm thế giới {0}/{1} (+{2} mũi tên, +{3} đạn phóng mỗi lần chế tạo) |

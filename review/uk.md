@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бардівство |
 | Discover | Дослідження |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Бойові монументи |
 | `Skill Monuments` | Skill Monuments | Монументи навичок |
 | `Rift Points` | Rift Points | Очки розламу |
-| `Rift Wings` | Rift Wings | Гілки розламу |
 | `No Rift Points left` | No Rift Points left | Очок розламу не залишилось |
 | `World Boss` | World Boss | Світовий бос |
 | `Dropped by the World Boss` | Dropped by the World Boss | Випадає зі Світового боса |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Сагайдак розламу наповнювача |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Зачарований череп |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Зачароване укріплення |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Безкоштовний старт, без характеристик. Витрачайте очки розламу на будь-яку з двох гілок: {0} {1} = 1 очко розламу. У вас: {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Недостатньо очок розламу ({0} {1} = 1 очко). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Зібрано: {0} = {1, plural, one {# очко розламу} few {# очки розламу} many {# очок розламу} other {# очка розламу}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Нагороди Світового боса {0}/{1} (стріли +{2}, снаряди +{3} за виготовлення) |

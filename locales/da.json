@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Kampmonumenter",
   "Skill Monuments": "Færdighedsmonumenter",
   "Rift Points": "Riftpoint",
-  "Rift Wings": "Riftfløje",
   "No Rift Points left": "Ingen riftpoint tilbage",
   "World Boss": "Verdensboss",
   "Dropped by the World Boss": "Tabes af verdensbossen",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Indgyderens riftkogger",
   "[God] [T7] Enchanted Skull": "[God] [T7] Fortryllet kranium",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortryllet befæstning",
-  "@rift_start_tip": "Gratis start, ingen statistik. Brug riftpoint på en af de to fløje: {0} {1} = 1 riftpoint. Du har {2}.",
   "@rift_not_enough": "Ikke nok riftpoint ({0} {1} = 1 point).",
   "@rift_monuments_collected": "{0} samlet = {1, plural, one {# riftpoint} other {# riftpoint}}",
   "@world_boss_rewards_row": "Verdensboss-belønninger {0}/{1} (pile +{2}, projektiler +{3} pr. fremstilling)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {BELØNNINGSKAST} other {BELØNNINGSKAST}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {belønningskast} other {belønningskast}}",
   "{0} (you)": "{0} (dig)",
-  "{0} / 20 points": "{0} / 20 point",
   "{0} / {1} Rift Shards": "{0} / {1} Riftskår",
   "{0} BREAKS! Exposed to {1}": "{0} BRISTER! Blottet over for {1}",
   "{0} FALLS!": "{0} FALDER!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Liv-niveauer",
   "@rtv_defend_levels": "{0} Forsvar-niveauer",
   "@rtv_dodge_levels": "{0} Undvig-niveauer",
-  "@rtv_spirit_levels": "{0} Ånd-niveauer"
+  "@rtv_spirit_levels": "{0} Ånd-niveauer",
+  "Rift Gate": "Riftport",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Riftport. Køb den først: den åbner begge fløje. Erfaring optjent på tværs af alle færdigheder.",
+  "{0} / {1} points": "{0} / {1} point"
 }

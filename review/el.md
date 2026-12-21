@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Βάρδος |
 | Discover | Ανακάλυψη |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Μνημεία μάχης |
 | `Skill Monuments` | Skill Monuments | Μνημεία δεξιότητας |
 | `Rift Points` | Rift Points | Πόντοι Ρήγματος |
-| `Rift Wings` | Rift Wings | Πτέρυγες Ρήγματος |
 | `No Rift Points left` | No Rift Points left | Δεν απομένουν πόντοι Ρήγματος |
 | `World Boss` | World Boss | Παγκόσμιο Αφεντικό |
 | `Dropped by the World Boss` | Dropped by the World Boss | Λεία από το Παγκόσμιο Αφεντικό |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Φαρέτρα Ρήγματος του εμποτιστή |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Μαγεμένο κρανίο |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Μαγεμένη οχύρωση |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Δωρεάν αφετηρία, χωρίς στατιστικά. Ξόδεψε πόντους Ρήγματος σε όποια πτέρυγα θέλεις: {0} {1} = 1 πόντος Ρήγματος. Έχεις {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Δεν έχεις αρκετούς πόντους Ρήγματος ({0} {1} = 1 πόντος). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} συλλεγμένα = {1, plural, one {# πόντος Ρήγματος} other {# πόντοι Ρήγματος}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Ανταμοιβές Παγκόσμιου Αφεντικού {0}/{1} (βέλη: +{2}, βλήματα: +{3} ανά κατασκευή) |

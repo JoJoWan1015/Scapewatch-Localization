@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumento ng kombat",
   "Skill Monuments": "Monumento ng kasanayan",
   "Rift Points": "Puntos ng Bitak",
-  "Rift Wings": "Mga pakpak ng Bitak",
   "No Rift Points left": "Wala nang natitirang puntos ng Bitak",
   "World Boss": "Pandaigdigang Boss",
   "Dropped by the World Boss": "Inihuhulog ng Pandaigdigang Boss",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Kaluban ng Bitak ng tagabigay-bisa",
   "[God] [T7] Enchanted Skull": "[God] [T7] Engkantadong bungo",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Engkantadong muog",
-  "@rift_start_tip": "Libreng simula, walang stats. Gastusin ang puntos ng Bitak sa alinmang pakpak: {0} {1} = 1 puntos ng Bitak. Mayroon kang {2}.",
   "@rift_not_enough": "Kulang ang puntos ng Bitak ({0} {1} = 1 puntos).",
   "@rift_monuments_collected": "{0} nakolekta = {1, plural, one {# puntos ng Bitak} other {# puntos ng Bitak}}",
   "@world_boss_rewards_row": "Mga Gantimpala ng Pandaigdigang Boss {0}/{1} (+{2} palaso, +{3} misil kada paggawa)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {ROLL NG GANTIMPALA} other {ROLL NG GANTIMPALA}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {roll ng gantimpala} other {roll ng gantimpala}}",
   "{0} (you)": "{0} (ikaw)",
-  "{0} / 20 points": "{0} / 20 puntos",
   "{0} / {1} Rift Shards": "{0} / {1} tipak ng Bitak",
   "{0} BREAKS! Exposed to {1}": "NASIRA ANG {0}! Lantad sa {1}",
   "{0} FALLS!": "{0} AY BUMAGSAK!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} level ng Buhay",
   "@rtv_defend_levels": "{0} level ng Depensa",
   "@rtv_dodge_levels": "{0} level ng Umiwas",
-  "@rtv_spirit_levels": "{0} level ng Espiritu"
+  "@rtv_spirit_levels": "{0} level ng Espiritu",
+  "Rift Gate": "Tarangkahan ng Bitak",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Tarangkahan ng Bitak. Bilhin muna ito: binubuksan nito ang dalawang pakpak. Karanasan na nakukuha sa bawat skill.",
+  "{0} / {1} points": "{0} / {1} puntos"
 }

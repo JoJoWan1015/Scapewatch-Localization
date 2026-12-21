@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumenti Combattimento",
   "Skill Monuments": "Monumenti Abilità",
   "Rift Points": "Punti Frattura",
-  "Rift Wings": "Ali della Frattura",
   "No Rift Points left": "Nessun punto Frattura rimasto",
   "World Boss": "Boss Mondiale",
   "Dropped by the World Boss": "Rilasciato dal Boss Mondiale",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Faretra della Frattura dell'Infonditore",
   "[God] [T7] Enchanted Skull": "[God] [T7] Teschio Incantato",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortificazione Incantata",
-  "@rift_start_tip": "Inizio gratuito, nessuna statistica. Spendi i punti Frattura su una delle due ali: {0} {1} = 1 punto Frattura. Ne hai {2}.",
   "@rift_not_enough": "Punti Frattura insufficienti ({0} {1} = 1 punto).",
   "@rift_monuments_collected": "Totale ottenuto: {0} = {1, plural, one {# punto Frattura} many {# punti Frattura} other {# punti Frattura}}",
   "@world_boss_rewards_row": "Ricompense del Boss Mondiale {0}/{1} (frecce +{2}, proiettili +{3} per creazione)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {TIRO DI RICOMPENSA} other {TIRI DI RICOMPENSA}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {tiro di ricompensa} other {tiri di ricompensa}}",
   "{0} (you)": "{0} (tu)",
-  "{0} / 20 points": "{0} / 20 punti",
   "{0} / {1} Rift Shards": "{0} / {1} Schegge della Frattura",
   "{0} BREAKS! Exposed to {1}": "{0} SI SPEZZA! Esposto a {1}",
   "{0} FALLS!": "{0} CADE!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} livelli di Vita",
   "@rtv_defend_levels": "{0} livelli di Difendere",
   "@rtv_dodge_levels": "{0} livelli di Schivata",
-  "@rtv_spirit_levels": "{0} livelli di Spirito"
+  "@rtv_spirit_levels": "{0} livelli di Spirito",
+  "Rift Gate": "Porta della Frattura",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Porta della Frattura. Comprala per prima: apre entrambe le ali. Esperienza ottenuta in ogni abilità.",
+  "{0} / {1} points": "{0} / {1} punti"
 }

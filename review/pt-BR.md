@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumentos de combate |
 | `Skill Monuments` | Skill Monuments | Monumentos de habilidade |
 | `Rift Points` | Rift Points | Pontos da Fenda |
-| `Rift Wings` | Rift Wings | Asas da Fenda |
 | `No Rift Points left` | No Rift Points left | Sem pontos da Fenda restantes |
 | `World Boss` | World Boss | Chefe mundial |
 | `Dropped by the World Boss` | Dropped by the World Boss | Largado pelo Chefe mundial |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Aljava da Fenda do imbuidor |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Crânio encantado |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificação encantada |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Início gratuito, sem atributos. Gaste pontos da Fenda em qualquer uma das asas: {0} {1} = 1 ponto da Fenda. Você tem {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Pontos da Fenda insuficientes ({0} {1} = 1 ponto). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total obtido: {0} = {1, plural, one {# ponto da Fenda} many {# pontos da Fenda} other {# pontos da Fenda}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Recompensas do Chefe mundial {0}/{1} (flechas +{2}, projéteis +{3} por criação) |

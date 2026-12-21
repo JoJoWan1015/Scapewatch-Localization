@@ -12070,7 +12070,6 @@
   "Combat Monuments": "전투 기념비",
   "Skill Monuments": "스킬 기념비",
   "Rift Points": "균열 포인트",
-  "Rift Wings": "균열 날개",
   "No Rift Points left": "남은 균열 포인트 없음",
   "World Boss": "월드 보스",
   "Dropped by the World Boss": "월드 보스에게서 드롭",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] 주입자의 균열 화살통",
   "[God] [T7] Enchanted Skull": "[God] [T7] 마법 부여 두개골",
   "[God] [T7] Enchanted Fortification": "[God] [T7] 마법 부여 요새",
-  "@rift_start_tip": "무료 시작점, 능력치 없음. 균열 포인트는 양쪽 날개 어디에나 사용 가능: {1} {0}개 = 균열 포인트 1점. 현재 {2}개 보유.",
   "@rift_not_enough": "균열 포인트 부족 ({1} {0}개 = 1포인트).",
   "@rift_monuments_collected": "{0}개 수집 = {1, plural, other {균열 포인트 #점}}",
   "@world_boss_rewards_row": "월드 보스 보상 {0}/{1} (제작당 화살 +{2}, 미사일 +{3})",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {보상 굴림}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {보상 굴림}}",
   "{0} (you)": "{0} (나)",
-  "{0} / 20 points": "{0} / 20 포인트",
   "{0} / {1} Rift Shards": "{0} / {1} 균열의 파편",
   "{0} BREAKS! Exposed to {1}": "{0} 파괴! {1}에 노출",
   "{0} FALLS!": "{0} 쓰러지다!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} 생명력 레벨",
   "@rtv_defend_levels": "{0} 방어 레벨",
   "@rtv_dodge_levels": "{0} 회피 레벨",
-  "@rtv_spirit_levels": "{0} 정신력 레벨"
+  "@rtv_spirit_levels": "{0} 정신력 레벨",
+  "Rift Gate": "균열의 관문",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "균열의 관문. 가장 먼저 구매하세요: 양쪽 날개를 모두 엽니다. 모든 기술에서 얻는 경험치.",
+  "{0} / {1} points": "{0} / {1} 포인트"
 }

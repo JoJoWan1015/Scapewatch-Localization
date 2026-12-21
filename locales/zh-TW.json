@@ -12071,7 +12071,6 @@
   "Combat Monuments": "戰鬥紀念碑",
   "Skill Monuments": "技能紀念碑",
   "Rift Points": "裂隙點數",
-  "Rift Wings": "裂隙分支",
   "No Rift Points left": "沒有剩餘裂隙點數",
   "World Boss": "世界首領",
   "Dropped by the World Boss": "由世界首領掉落",
@@ -12132,7 +12131,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] 灌注師裂隙箭袋",
   "[God] [T7] Enchanted Skull": "[God] [T7] 附魔頭骨",
   "[God] [T7] Enchanted Fortification": "[God] [T7] 附魔壁壘",
-  "@rift_start_tip": "免費起點，無屬性。裂隙點數可用於任一分支：{0} 個{1} = 1 點裂隙點數。你擁有 {2} 個。",
   "@rift_not_enough": "裂隙點數不足（{0} 個{1} = 1 點）。",
   "@rift_monuments_collected": "已收集 {0} 個 = {1, plural, other {# 點裂隙點數}}",
   "@world_boss_rewards_row": "世界首領獎勵 {0}/{1}（每次製作箭 +{2}、彈丸 +{3}）",
@@ -12449,7 +12447,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {次獎勵擲骰}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {次獎勵擲骰}}",
   "{0} (you)": "{0}（你）",
-  "{0} / 20 points": "{0} / 20 點",
   "{0} / {1} Rift Shards": "{0} / {1} 裂隙碎片",
   "{0} BREAKS! Exposed to {1}": "{0}被擊破！對{1}破防",
   "{0} FALLS!": "{0}倒下了！",
@@ -12523,5 +12520,8 @@
   "@rtv_life_levels": "{0} 生命等級",
   "@rtv_defend_levels": "{0} 格擋等級",
   "@rtv_dodge_levels": "{0} 閃避等級",
-  "@rtv_spirit_levels": "{0} 精神等級"
+  "@rtv_spirit_levels": "{0} 精神等級",
+  "Rift Gate": "裂隙之門",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "裂隙之門。請最先購買：開啟兩翼。所有技能獲得的經驗。",
+  "{0} / {1} points": "{0} / {1} 點"
 }

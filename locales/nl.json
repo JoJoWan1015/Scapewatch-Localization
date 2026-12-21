@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Gevechtsmonumenten",
   "Skill Monuments": "Vaardigheidsmonumenten",
   "Rift Points": "Kloofpunten",
-  "Rift Wings": "Kloofvleugels",
   "No Rift Points left": "Geen kloofpunten over",
   "World Boss": "Wereldbaas",
   "Dropped by the World Boss": "Buit van de Wereldbaas",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Kloofkoker van de Doordrenker",
   "[God] [T7] Enchanted Skull": "[God] [T7] Betoverde schedel",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Betoverde versterking",
-  "@rift_start_tip": "Gratis start, geen statistieken. Besteed kloofpunten aan een van beide vleugels: {0} {1} = 1 kloofpunt. Je hebt er {2}.",
   "@rift_not_enough": "Niet genoeg kloofpunten ({0} {1} = 1 punt).",
   "@rift_monuments_collected": "{0} verzameld = {1, plural, one {# kloofpunt} other {# kloofpunten}}",
   "@world_boss_rewards_row": "Wereldbaasbeloningen {0}/{1} (pijlen +{2}, projectielen +{3} per vervaardiging)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {BELONINGSWORP} other {BELONINGSWORPEN}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {beloningsworp} other {beloningsworpen}}",
   "{0} (you)": "{0} (jij)",
-  "{0} / 20 points": "{0} / 20 punten",
   "{0} / {1} Rift Shards": "{0} / {1} Kloofscherven",
   "{0} BREAKS! Exposed to {1}": "{0} BREEKT! Kwetsbaar voor {1}",
   "{0} FALLS!": "{0} VALT!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Leven-niveaus",
   "@rtv_defend_levels": "{0} Verdediging-niveaus",
   "@rtv_dodge_levels": "{0} Ontwijken-niveaus",
-  "@rtv_spirit_levels": "{0} Geest-niveaus"
+  "@rtv_spirit_levels": "{0} Geest-niveaus",
+  "Rift Gate": "Kloofpoort",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Kloofpoort. Koop deze als eerste: hij opent beide vleugels. Ervaring verdiend in elke vaardigheid.",
+  "{0} / {1} points": "{0} / {1} punten"
 }

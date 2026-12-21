@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Bojowe monumenty",
   "Skill Monuments": "Monumenty umiejętności",
   "Rift Points": "Punkty Szczeliny",
-  "Rift Wings": "Gałęzie Szczeliny",
   "No Rift Points left": "Brak punktów Szczeliny",
   "World Boss": "Światowy boss",
   "Dropped by the World Boss": "Wypada ze Światowego bossa",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Kołczan nasycającego ze Szczeliny",
   "[God] [T7] Enchanted Skull": "[God] [T7] Zaklęta czaszka",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Zaklęte umocnienie",
-  "@rift_start_tip": "Darmowy start, bez statystyk. Wydawaj punkty Szczeliny na dowolną z dwóch gałęzi: {0} {1} = 1 punkt Szczeliny. Masz: {2}.",
   "@rift_not_enough": "Za mało punktów Szczeliny ({0} {1} = 1 punkt).",
   "@rift_monuments_collected": "Zebrano: {0} = {1, plural, one {# punkt Szczeliny} few {# punkty Szczeliny} many {# punktów Szczeliny} other {# punktu Szczeliny}}",
   "@world_boss_rewards_row": "Nagrody ze Światowego bossa {0}/{1} (strzały +{2}, pociski +{3} na wytworzenie)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {RZUT NAGRODY} few {RZUTY NAGRODY} many {RZUTÓW NAGRODY} other {RZUTU NAGRODY}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {rzut nagrody} few {rzuty nagrody} many {rzutów nagrody} other {rzutu nagrody}}",
   "{0} (you)": "{0} (ty)",
-  "{0} / 20 points": "{0} / 20 pkt",
   "{0} / {1} Rift Shards": "Odłamki Szczeliny: {0} / {1}",
   "{0} BREAKS! Exposed to {1}": "{0} PĘKA! Odsłonięty: {1}",
   "{0} FALLS!": "{0} PADA!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} poziomy Życia",
   "@rtv_defend_levels": "{0} poziomy Obrony",
   "@rtv_dodge_levels": "{0} poziomy Uniku",
-  "@rtv_spirit_levels": "{0} poziomy Ducha"
+  "@rtv_spirit_levels": "{0} poziomy Ducha",
+  "Rift Gate": "Brama Szczeliny",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Brama Szczeliny. Kup ją jako pierwszą: otwiera oba skrzydła. Doświadczenie zdobywane we wszystkich umiejętnościach.",
+  "{0} / {1} points": "{0} / {1} pkt"
 }

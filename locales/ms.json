@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumen Tempur",
   "Skill Monuments": "Monumen Kemahiran",
   "Rift Points": "Mata Rekahan",
-  "Rift Wings": "Sayap Rekahan",
   "No Rift Points left": "Tiada baki Mata Rekahan",
   "World Boss": "Bos Dunia",
   "Dropped by the World Boss": "Dijatuhkan oleh Bos Dunia",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Tarkas Rekahan Penyerap",
   "[God] [T7] Enchanted Skull": "[God] [T7] Tengkorak bertuah",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Kubu bertuah",
-  "@rift_start_tip": "Permulaan percuma, tiada statistik. Belanjakan Mata Rekahan pada mana-mana sayap: {0} {1} = 1 Mata Rekahan. Anda mempunyai {2}.",
   "@rift_not_enough": "Mata Rekahan tidak mencukupi ({0} {1} = 1 mata).",
   "@rift_monuments_collected": "{0} dikumpul = {1, plural, other {# Mata Rekahan}}",
   "@world_boss_rewards_row": "Ganjaran Bos Dunia {0}/{1} (+{2} anak panah, +{3} peluru setiap pembuatan)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {CABUTAN GANJARAN}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {cabutan ganjaran}}",
   "{0} (you)": "{0} (anda)",
-  "{0} / 20 points": "{0} / 20 mata",
   "{0} / {1} Rift Shards": "{0} / {1} Serpihan Rekahan",
   "{0} BREAKS! Exposed to {1}": "{0} PECAH! Terdedah kepada {1}",
   "{0} FALLS!": "{0} TUMBANG!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} tahap Kehidupan",
   "@rtv_defend_levels": "{0} tahap Bertahan",
   "@rtv_dodge_levels": "{0} tahap Elak",
-  "@rtv_spirit_levels": "{0} tahap Roh"
+  "@rtv_spirit_levels": "{0} tahap Roh",
+  "Rift Gate": "Gerbang Rekahan",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Gerbang Rekahan. Beli ini dahulu: ia membuka kedua-dua sayap. Pengalaman diperoleh merentasi setiap kemahiran.",
+  "{0} / {1} points": "{0} / {1} mata"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descubrimiento |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumentos de combate |
 | `Skill Monuments` | Skill Monuments | Monumentos de habilidad |
 | `Rift Points` | Rift Points | Puntos de Grieta |
-| `Rift Wings` | Rift Wings | Alas de Grieta |
 | `No Rift Points left` | No Rift Points left | No quedan puntos de Grieta |
 | `World Boss` | World Boss | Jefe mundial |
 | `Dropped by the World Boss` | Dropped by the World Boss | Soltado por el Jefe mundial |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Carcaj de Grieta del imbuidor |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Cráneo encantado |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificación encantada |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Inicio gratuito, sin estadísticas. Gasta puntos de Grieta en cualquiera de las dos alas: {0} {1} = 1 punto de Grieta. Tienes {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | No tienes suficientes puntos de Grieta ({0} {1} = 1 punto). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Total obtenido: {0} = {1, plural, one {# punto de Grieta} many {# puntos de Grieta} other {# puntos de Grieta}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Recompensas del Jefe mundial {0}/{1} (flechas +{2}, proyectiles +{3} por fabricación) |

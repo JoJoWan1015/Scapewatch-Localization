@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Taistelumonumentit",
   "Skill Monuments": "Taitomonumentit",
   "Rift Points": "Repeämäpisteet",
-  "Rift Wings": "Repeämäsiivet",
   "No Rift Points left": "Ei repeämäpisteitä jäljellä",
   "World Boss": "Maailmanpomo",
   "Dropped by the World Boss": "Maailmanpomon pudottama",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Kyllästäjän repeämäviini",
   "[God] [T7] Enchanted Skull": "[God] [T7] Lumottu pääkallo",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Lumottu varustus",
-  "@rift_start_tip": "Ilmainen aloitus, ei ominaisuuksia. Käytä repeämäpisteitä kumpaan tahansa siipeen: {0} {1} = 1 repeämäpiste. Sinulla on {2}.",
   "@rift_not_enough": "Ei tarpeeksi repeämäpisteitä ({0} {1} = 1 piste).",
   "@rift_monuments_collected": "{0} kerätty = {1, plural, one {# repeämäpiste} other {# repeämäpistettä}}",
   "@world_boss_rewards_row": "Maailmanpomon palkinnot {0}/{1} (nuolet +{2}, ammukset +{3} per valmistus)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {PALKINTOHEITTO} other {PALKINTOHEITTOA}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {palkintoheitto} other {palkintoheittoa}}",
   "{0} (you)": "{0} (sinä)",
-  "{0} / 20 points": "{0} / 20 pistettä",
   "{0} / {1} Rift Shards": "Repeämäsirpaleet: {0} / {1}",
   "{0} BREAKS! Exposed to {1}": "{0} MURTUU! Altis {1}-polulle",
   "{0} FALLS!": "{0} KAATUU!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Elämä-tasoa",
   "@rtv_defend_levels": "{0} Puolusta-tasoa",
   "@rtv_dodge_levels": "{0} Väistö-tasoa",
-  "@rtv_spirit_levels": "{0} Henki-tasoa"
+  "@rtv_spirit_levels": "{0} Henki-tasoa",
+  "Rift Gate": "Repeämäportti",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Repeämäportti. Osta se ensin: se avaa molemmat siivet. Kokemusta kaikista taidoista.",
+  "{0} / {1} points": "{0} / {1} pistettä"
 }

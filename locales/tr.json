@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Dövüş Anıtları",
   "Skill Monuments": "Yetenek Anıtları",
   "Rift Points": "Yarık Puanı",
-  "Rift Wings": "Yarık Kanatları",
   "No Rift Points left": "Yarık puanı kalmadı",
   "World Boss": "Dünya Patronu",
   "Dropped by the World Boss": "Dünya Patronu'ndan düşer",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Aşılayıcının Yarık okluğu",
   "[God] [T7] Enchanted Skull": "[God] [T7] Büyülü kafatası",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Büyülü tahkimat",
-  "@rift_start_tip": "Ücretsiz başlangıç, istatistik yok. Yarık Puanlarını iki kanattan birine harca: {0} {1} = 1 Yarık Puanı. Sende {2} var.",
   "@rift_not_enough": "Yeterli Yarık Puanı yok ({0} {1} = 1 puan).",
   "@rift_monuments_collected": "{0} toplandı = {1, plural, one {# Yarık Puanı} other {# Yarık Puanı}}",
   "@world_boss_rewards_row": "Dünya Patronu ödülleri {0}/{1} (üretim başına +{2} ok, +{3} mermi)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {ÖDÜL ATIŞI} other {ÖDÜL ATIŞI}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {ödül atışı} other {ödül atışı}}",
   "{0} (you)": "{0} (sen)",
-  "{0} / 20 points": "{0} / 20 puan",
   "{0} / {1} Rift Shards": "{0} / {1} Yarık kıymığı",
   "{0} BREAKS! Exposed to {1}": "{0} KIRILDI! Savunmasız: {1}",
   "{0} FALLS!": "{0} DÜŞTÜ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Yaşam seviyesi",
   "@rtv_defend_levels": "{0} Savunma seviyesi",
   "@rtv_dodge_levels": "{0} Sıyrılma seviyesi",
-  "@rtv_spirit_levels": "{0} Ruh seviyesi"
+  "@rtv_spirit_levels": "{0} Ruh seviyesi",
+  "Rift Gate": "Yarık Kapısı",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Yarık Kapısı. Önce bunu satın al: iki kanadı da açar. Her beceride kazanılan deneyim.",
+  "{0} / {1} points": "{0} / {1} puan"
 }

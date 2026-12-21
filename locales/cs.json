@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Bojové monumenty",
   "Skill Monuments": "Dovednostní monumenty",
   "Rift Points": "Body trhliny",
-  "Rift Wings": "Větve trhliny",
   "No Rift Points left": "Žádné zbývající body trhliny",
   "World Boss": "Světový boss",
   "Dropped by the World Boss": "Vypadává ze Světového bosse",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Prosycovačův toulec trhliny",
   "[God] [T7] Enchanted Skull": "[God] [T7] Začarovaná lebka",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Začarované opevnění",
-  "@rift_start_tip": "Start zdarma, bez statistik. Utrácej body trhliny za kteroukoli z obou větví: {0} {1} = 1 bod trhliny. Máš {2}.",
   "@rift_not_enough": "Nedostatek bodů trhliny ({0} {1} = 1 bod).",
   "@rift_monuments_collected": "Sebráno: {0} = {1, plural, one {# bod trhliny} few {# body trhliny} many {# bodu trhliny} other {# bodů trhliny}}",
   "@world_boss_rewards_row": "Odměny ze Světového bosse {0}/{1} (šípy +{2}, projektily +{3} za výrobu)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {HOD O ODMĚNU} few {HODY O ODMĚNU} many {HODU O ODMĚNU} other {HODŮ O ODMĚNU}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {hod o odměnu} few {hody o odměnu} many {hodu o odměnu} other {hodů o odměnu}}",
   "{0} (you)": "{0} (ty)",
-  "{0} / 20 points": "{0} / 20 bodů",
   "{0} / {1} Rift Shards": "Střepy trhliny: {0} / {1}",
   "{0} BREAKS! Exposed to {1}": "{0} PRASKÁ! Zranitelný vůči cestě {1}",
   "{0} FALLS!": "{0} PADÁ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} úrovně Života",
   "@rtv_defend_levels": "{0} úrovně Obrany",
   "@rtv_dodge_levels": "{0} úrovně Úhybu",
-  "@rtv_spirit_levels": "{0} úrovně Ducha"
+  "@rtv_spirit_levels": "{0} úrovně Ducha",
+  "Rift Gate": "Brána trhliny",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Brána trhliny. Kup ji jako první: otevírá obě křídla. Zkušenosti získané napříč všemi dovednostmi.",
+  "{0} / {1} points": "{0} / {1} bodů"
 }

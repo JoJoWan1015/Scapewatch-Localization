@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Бойові монументи",
   "Skill Monuments": "Монументи навичок",
   "Rift Points": "Очки розламу",
-  "Rift Wings": "Гілки розламу",
   "No Rift Points left": "Очок розламу не залишилось",
   "World Boss": "Світовий бос",
   "Dropped by the World Boss": "Випадає зі Світового боса",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Сагайдак розламу наповнювача",
   "[God] [T7] Enchanted Skull": "[God] [T7] Зачарований череп",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Зачароване укріплення",
-  "@rift_start_tip": "Безкоштовний старт, без характеристик. Витрачайте очки розламу на будь-яку з двох гілок: {0} {1} = 1 очко розламу. У вас: {2}.",
   "@rift_not_enough": "Недостатньо очок розламу ({0} {1} = 1 очко).",
   "@rift_monuments_collected": "Зібрано: {0} = {1, plural, one {# очко розламу} few {# очки розламу} many {# очок розламу} other {# очка розламу}}",
   "@world_boss_rewards_row": "Нагороди Світового боса {0}/{1} (стріли +{2}, снаряди +{3} за виготовлення)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {КИДОК НАГОРОДИ} few {КИДКИ НАГОРОДИ} many {КИДКІВ НАГОРОДИ} other {КИДКА НАГОРОДИ}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {кидок нагороди} few {кидки нагороди} many {кидків нагороди} other {кидка нагороди}}",
   "{0} (you)": "{0} (ви)",
-  "{0} / 20 points": "{0} / 20 очок",
   "{0} / {1} Rift Shards": "{0} / {1} уламків розламу",
   "{0} BREAKS! Exposed to {1}": "{0}: ПРОБИТО! Вразливий: {1}",
   "{0} FALLS!": "{0} ВПАВ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} рівні Життя",
   "@rtv_defend_levels": "{0} рівні Захищання",
   "@rtv_dodge_levels": "{0} рівні Ухилення",
-  "@rtv_spirit_levels": "{0} рівні Духу"
+  "@rtv_spirit_levels": "{0} рівні Духу",
+  "Rift Gate": "Брама розламу",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Брама розламу. Спершу купіть її: вона відкриває обидва крила. Досвід, отриманий у всіх навичках.",
+  "{0} / {1} points": "{0} / {1} очок"
 }

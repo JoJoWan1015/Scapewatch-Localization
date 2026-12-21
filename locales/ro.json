@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumente de luptă",
   "Skill Monuments": "Monumente de abilități",
   "Rift Points": "Puncte de falie",
-  "Rift Wings": "Ramuri de falie",
   "No Rift Points left": "Nu mai ai puncte de falie",
   "World Boss": "Bosul mondial",
   "Dropped by the World Boss": "Lăsat de Bosul mondial",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Tolbă de falie a imbuitorului",
   "[God] [T7] Enchanted Skull": "[God] [T7] Craniu fermecat",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortificație fermecată",
-  "@rift_start_tip": "Start gratuit, fără statistici. Cheltuiește punctele de falie pe oricare dintre cele două ramuri: {0} {1} = 1 punct de falie. Ai {2}.",
   "@rift_not_enough": "Puncte de falie insuficiente ({0} {1} = 1 punct).",
   "@rift_monuments_collected": "Colectate: {0} = {1, plural, one {# punct de falie} few {# puncte de falie} other {# de puncte de falie}}",
   "@world_boss_rewards_row": "Recompense de la Bosul mondial {0}/{1} (săgeți +{2}, proiectile +{3} per fabricare)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {ARUNCARE DE RECOMPENSĂ} few {ARUNCĂRI DE RECOMPENSĂ} other {ARUNCĂRI DE RECOMPENSĂ}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {aruncare de recompensă} few {aruncări de recompensă} other {de aruncări de recompensă}}",
   "{0} (you)": "{0} (tu)",
-  "{0} / 20 points": "{0} / 20 puncte",
   "{0} / {1} Rift Shards": "{0} / {1} Cioburi de falie",
   "{0} BREAKS! Exposed to {1}": "{0} CEDEAZĂ! Expus: {1}",
   "{0} FALLS!": "{0} CADE!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} niveluri de Viață",
   "@rtv_defend_levels": "{0} niveluri de Apără",
   "@rtv_dodge_levels": "{0} niveluri de Eschivă",
-  "@rtv_spirit_levels": "{0} niveluri de Spirit"
+  "@rtv_spirit_levels": "{0} niveluri de Spirit",
+  "Rift Gate": "Poartă de falie",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Poartă de falie. Cumpăr-o mai întâi: deschide ambele aripi. Experiență câștigată la fiecare abilitate.",
+  "{0} / {1} points": "{0} / {1} puncte"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Penyair |
 | Discover | Terokai |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumen Tempur |
 | `Skill Monuments` | Skill Monuments | Monumen Kemahiran |
 | `Rift Points` | Rift Points | Mata Rekahan |
-| `Rift Wings` | Rift Wings | Sayap Rekahan |
 | `No Rift Points left` | No Rift Points left | Tiada baki Mata Rekahan |
 | `World Boss` | World Boss | Bos Dunia |
 | `Dropped by the World Boss` | Dropped by the World Boss | Dijatuhkan oleh Bos Dunia |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Tarkas Rekahan Penyerap |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Tengkorak bertuah |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Kubu bertuah |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Permulaan percuma, tiada statistik. Belanjakan Mata Rekahan pada mana-mana sayap: {0} {1} = 1 Mata Rekahan. Anda mempunyai {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Mata Rekahan tidak mencukupi ({0} {1} = 1 mata). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} dikumpul = {1, plural, other {# Mata Rekahan}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Ganjaran Bos Dunia {0}/{1} (+{2} anak panah, +{3} peluru setiap pembuatan) |

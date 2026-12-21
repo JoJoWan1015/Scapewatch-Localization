@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Боевые монументы",
   "Skill Monuments": "Монументы навыков",
   "Rift Points": "Очки разлома",
-  "Rift Wings": "Ветви разлома",
   "No Rift Points left": "Очков разлома не осталось",
   "World Boss": "Мировой босс",
   "Dropped by the World Boss": "Выпадает с Мирового босса",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Колчан разлома наделяющего",
   "[God] [T7] Enchanted Skull": "[God] [T7] Зачарованный череп",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Зачарованное укрепление",
-  "@rift_start_tip": "Бесплатный старт, без характеристик. Тратьте очки разлома на любую из двух ветвей: {0} {1} = 1 очко разлома. У вас: {2}.",
   "@rift_not_enough": "Недостаточно очков разлома ({0} {1} = 1 очко).",
   "@rift_monuments_collected": "Собрано: {0} = {1, plural, one {# очко разлома} few {# очка разлома} many {# очков разлома} other {# очка разлома}}",
   "@world_boss_rewards_row": "Награды Мирового босса {0}/{1} (стрелы +{2}, снаряды +{3} за изготовление)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {БРОСОК НАГРАДЫ} few {БРОСКА НАГРАДЫ} many {БРОСКОВ НАГРАДЫ} other {БРОСКА НАГРАДЫ}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {бросок награды} few {броска награды} many {бросков награды} other {броска награды}}",
   "{0} (you)": "{0} (вы)",
-  "{0} / 20 points": "{0} / 20 очков",
   "{0} / {1} Rift Shards": "{0} / {1} осколков разлома",
   "{0} BREAKS! Exposed to {1}": "{0}: ПРОБИТО! Уязвим: {1}",
   "{0} FALLS!": "{0} ПАЛ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} уровня Жизни",
   "@rtv_defend_levels": "{0} уровня Защиты",
   "@rtv_dodge_levels": "{0} уровня Уклонения",
-  "@rtv_spirit_levels": "{0} уровня Духа"
+  "@rtv_spirit_levels": "{0} уровня Духа",
+  "Rift Gate": "Врата разлома",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Врата разлома. Сначала купите их: они открывают оба крыла. Опыт, получаемый во всех навыках.",
+  "{0} / {1} points": "{0} / {1} очков"
 }

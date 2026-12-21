@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumen Tempur",
   "Skill Monuments": "Monumen Keahlian",
   "Rift Points": "Poin Celah",
-  "Rift Wings": "Sayap Celah",
   "No Rift Points left": "Tidak ada Poin Celah tersisa",
   "World Boss": "Bos Dunia",
   "Dropped by the World Boss": "Dijatuhkan oleh Bos Dunia",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Tabung panah Celah Penyerap",
   "[God] [T7] Enchanted Skull": "[God] [T7] Tengkorak tersihir",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Benteng tersihir",
-  "@rift_start_tip": "Awal gratis, tanpa stat. Habiskan Poin Celah di salah satu sayap: {0} {1} = 1 Poin Celah. Kamu punya {2}.",
   "@rift_not_enough": "Poin Celah tidak cukup ({0} {1} = 1 poin).",
   "@rift_monuments_collected": "{0} terkumpul = {1, plural, other {# Poin Celah}}",
   "@world_boss_rewards_row": "Hadiah Bos Dunia {0}/{1} (+{2} anak panah, +{3} proyektil per pembuatan)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {UNDIAN HADIAH}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {undian hadiah}}",
   "{0} (you)": "{0} (kamu)",
-  "{0} / 20 points": "{0} / 20 poin",
   "{0} / {1} Rift Shards": "{0} / {1} Serpihan Celah",
   "{0} BREAKS! Exposed to {1}": "{0} HANCUR! Rentan terhadap {1}",
   "{0} FALLS!": "{0} TUMBANG!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} level Kehidupan",
   "@rtv_defend_levels": "{0} level Bertahan",
   "@rtv_dodge_levels": "{0} level Mengelak",
-  "@rtv_spirit_levels": "{0} level Roh"
+  "@rtv_spirit_levels": "{0} level Roh",
+  "Rift Gate": "Gerbang Celah",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Gerbang Celah. Beli ini terlebih dahulu: membuka kedua sayap. Pengalaman yang didapat di semua keahlian.",
+  "{0} / {1} points": "{0} / {1} poin"
 }

@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Tượng đài chiến đấu",
   "Skill Monuments": "Tượng đài kỹ năng",
   "Rift Points": "Điểm khe nứt",
-  "Rift Wings": "Nhánh khe nứt",
   "No Rift Points left": "Hết điểm khe nứt",
   "World Boss": "Trùm thế giới",
   "Dropped by the World Boss": "Rớt từ Trùm thế giới",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Ống tên khe nứt của người phù phép",
   "[God] [T7] Enchanted Skull": "[God] [T7] Đầu lâu phù phép",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Công sự phù phép",
-  "@rift_start_tip": "Khởi đầu miễn phí, không có chỉ số. Dùng Điểm khe nứt cho nhánh nào cũng được: {0} {1} = 1 Điểm khe nứt. Bạn có {2}.",
   "@rift_not_enough": "Không đủ Điểm khe nứt ({0} {1} = 1 điểm).",
   "@rift_monuments_collected": "Đã thu thập {0} = {1, plural, other {# điểm khe nứt}}",
   "@world_boss_rewards_row": "Phần thưởng Trùm thế giới {0}/{1} (+{2} mũi tên, +{3} đạn phóng mỗi lần chế tạo)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {LƯỢT QUAY THƯỞNG}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {lượt quay thưởng}}",
   "{0} (you)": "{0} (bạn)",
-  "{0} / 20 points": "{0} / 20 điểm",
   "{0} / {1} Rift Shards": "{0} / {1} Mảnh vụn khe nứt",
   "{0} BREAKS! Exposed to {1}": "{0} BỊ PHÁ! Lộ điểm yếu trước hệ {1}",
   "{0} FALLS!": "{0} GỤC NGÃ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} cấp Sinh mệnh",
   "@rtv_defend_levels": "{0} cấp Phòng thủ",
   "@rtv_dodge_levels": "{0} cấp Né tránh",
-  "@rtv_spirit_levels": "{0} cấp Linh thể"
+  "@rtv_spirit_levels": "{0} cấp Linh thể",
+  "Rift Gate": "Cổng khe nứt",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Cổng khe nứt. Hãy mua nút này đầu tiên: mở cả hai cánh. Kinh nghiệm nhận được trên mọi kỹ năng.",
+  "{0} / {1} points": "{0} / {1} điểm"
 }

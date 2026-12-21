@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monuments de combat",
   "Skill Monuments": "Monuments de compétence",
   "Rift Points": "Points de Faille",
-  "Rift Wings": "Ailes de Faille",
   "No Rift Points left": "Plus aucun point de Faille",
   "World Boss": "Boss mondial",
   "Dropped by the World Boss": "Lâché par le Boss mondial",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Carquois de Faille de l'imprégnateur",
   "[God] [T7] Enchanted Skull": "[God] [T7] Crâne enchanté",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortification enchantée",
-  "@rift_start_tip": "Point de départ gratuit, sans statistiques. Dépensez des points de Faille sur l'une ou l'autre aile : {0} {1} = 1 point de Faille. Vous en possédez {2}.",
   "@rift_not_enough": "Pas assez de points de Faille ({0} {1} = 1 point).",
   "@rift_monuments_collected": "Total collecté : {0} = {1, plural, one {# point de Faille} many {# points de Faille} other {# points de Faille}}",
   "@world_boss_rewards_row": "Récompenses du Boss mondial {0}/{1} (flèches +{2}, projectiles +{3} par fabrication)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {TIRAGE DE RÉCOMPENSE} other {TIRAGES DE RÉCOMPENSE}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {tirage de récompense} other {tirages de récompense}}",
   "{0} (you)": "{0} (vous)",
-  "{0} / 20 points": "{0} / 20 points",
   "{0} / {1} Rift Shards": "{0} / {1} Éclats de Faille",
   "{0} BREAKS! Exposed to {1}": "{0} SE BRISE ! Exposé à la voie {1}",
   "{0} FALLS!": "{0} TOMBE !",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} niveaux de Vie",
   "@rtv_defend_levels": "{0} niveaux de Défense",
   "@rtv_dodge_levels": "{0} niveaux d'Esquive",
-  "@rtv_spirit_levels": "{0} niveaux d'Esprit"
+  "@rtv_spirit_levels": "{0} niveaux d'Esprit",
+  "Rift Gate": "Porte de Faille",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Porte de Faille. Achetez-la en premier : elle ouvre les deux ailes. Expérience gagnée dans toutes les compétences.",
+  "{0} / {1} points": "{0} / {1} points"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Taistelumonumentit |
 | `Skill Monuments` | Skill Monuments | Taitomonumentit |
 | `Rift Points` | Rift Points | Repeämäpisteet |
-| `Rift Wings` | Rift Wings | Repeämäsiivet |
 | `No Rift Points left` | No Rift Points left | Ei repeämäpisteitä jäljellä |
 | `World Boss` | World Boss | Maailmanpomo |
 | `Dropped by the World Boss` | Dropped by the World Boss | Maailmanpomon pudottama |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kyllästäjän repeämäviini |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Lumottu pääkallo |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Lumottu varustus |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ilmainen aloitus, ei ominaisuuksia. Käytä repeämäpisteitä kumpaan tahansa siipeen: {0} {1} = 1 repeämäpiste. Sinulla on {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Ei tarpeeksi repeämäpisteitä ({0} {1} = 1 piste). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} kerätty = {1, plural, one {# repeämäpiste} other {# repeämäpistettä}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Maailmanpomon palkinnot {0}/{1} (nuolet +{2}, ammukset +{3} per valmistus) |

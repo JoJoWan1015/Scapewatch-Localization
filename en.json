@@ -11505,7 +11505,6 @@
   "Combat Monuments": "Combat Monuments",
   "Skill Monuments": "Skill Monuments",
   "Rift Points": "Rift Points",
-  "Rift Wings": "Rift Wings",
   "No Rift Points left": "No Rift Points left",
   "World Boss": "World Boss",
   "Dropped by the World Boss": "Dropped by the World Boss",
@@ -11858,7 +11857,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {reward roll} other {reward rolls}}",
   "{0} (you)": "{0} (you)",
-  "{0} / 20 points": "{0} / 20 points",
   "{0} / {1} Rift Shards": "{0} / {1} Rift Shards",
   "{0} BREAKS! Exposed to {1}": "{0} BREAKS! Exposed to {1}",
   "{0} FALLS!": "{0} FALLS!",
@@ -11925,5 +11923,8 @@
   "Rift Bounty. Chance to keep the material when processing.": "Rift Bounty. Chance to keep the material when processing.",
   "Rift Bounty. Skilling experience gained everywhere.": "Rift Bounty. Skilling experience gained everywhere.",
   "Rift Bounty. Experience gained across every skill.": "Rift Bounty. Experience gained across every skill.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees."
+  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.",
+  "Rift Gate": "Rift Gate",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.",
+  "{0} / {1} points": "{0} / {1} points"
 }

@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Stridsmonument",
   "Skill Monuments": "Färdighetsmonument",
   "Rift Points": "Revpoäng",
-  "Rift Wings": "Revflyglar",
   "No Rift Points left": "Inga revpoäng kvar",
   "World Boss": "Världsboss",
   "Dropped by the World Boss": "Tappas av världsbossen",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Besjälarens revkoger",
   "[God] [T7] Enchanted Skull": "[God] [T7] Förtrollad dödskalle",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Förtrollad befästning",
-  "@rift_start_tip": "Gratis start, inga statistikvärden. Lägg revpoäng på valfri flygel: {0} {1} = 1 revpoäng. Du har {2}.",
   "@rift_not_enough": "Inte tillräckligt med revpoäng ({0} {1} = 1 poäng).",
   "@rift_monuments_collected": "{0} insamlade = {1, plural, one {# revpoäng} other {# revpoäng}}",
   "@world_boss_rewards_row": "Världsbossbelöningar {0}/{1} (pilar +{2}, projektiler +{3} per tillverkning)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {BELÖNINGSKAST} other {BELÖNINGSKAST}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {belöningskast} other {belöningskast}}",
   "{0} (you)": "{0} (du)",
-  "{0} / 20 points": "{0} / 20 poäng",
   "{0} / {1} Rift Shards": "{0} / {1} Revskärvor",
   "{0} BREAKS! Exposed to {1}": "{0} BRYTS! Blottad för {1}",
   "{0} FALLS!": "{0} FALLER!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Liv-nivåer",
   "@rtv_defend_levels": "{0} Försvara-nivåer",
   "@rtv_dodge_levels": "{0} Väj-nivåer",
-  "@rtv_spirit_levels": "{0} Ande-nivåer"
+  "@rtv_spirit_levels": "{0} Ande-nivåer",
+  "Rift Gate": "Revport",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Revport. Köp den först: den öppnar båda vingarna. Erfarenhet som fås inom alla färdigheter.",
+  "{0} / {1} points": "{0} / {1} poäng"
 }

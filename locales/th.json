@@ -12070,7 +12070,6 @@
   "Combat Monuments": "อนุสาวรีย์การต่อสู้",
   "Skill Monuments": "อนุสาวรีย์ทักษะ",
   "Rift Points": "แต้มรอยแยก",
-  "Rift Wings": "ปีกรอยแยก",
   "No Rift Points left": "ไม่มีแต้มรอยแยกเหลือ",
   "World Boss": "บอสโลก",
   "Dropped by the World Boss": "ดรอปจากบอสโลก",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] ซองธนูรอยแยกของผู้เสริมพลัง",
   "[God] [T7] Enchanted Skull": "[God] [T7] กะโหลกต้องมนตร์",
   "[God] [T7] Enchanted Fortification": "[God] [T7] ป้อมต้องมนตร์",
-  "@rift_start_tip": "จุดเริ่มต้นฟรี ไม่มีค่าสถานะ ใช้แต้มรอยแยกกับปีกใดก็ได้: {1} {0} ชิ้น = 1 แต้มรอยแยก คุณมี {2} ชิ้น",
   "@rift_not_enough": "แต้มรอยแยกไม่พอ ({1} {0} ชิ้น = 1 แต้ม)",
   "@rift_monuments_collected": "สะสมแล้ว {0} = {1, plural, other {# แต้มรอยแยก}}",
   "@world_boss_rewards_row": "รางวัลบอสโลก {0}/{1} (ลูกธนู +{2}, กระสุน +{3} ต่อครั้ง)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, other {สิทธิ์สุ่มรางวัล}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, other {สิทธิ์สุ่มรางวัล}}",
   "{0} (you)": "{0} (คุณ)",
-  "{0} / 20 points": "{0} / 20 แต้ม",
   "{0} / {1} Rift Shards": "{0} / {1} เศษชิ้นรอยแยก",
   "{0} BREAKS! Exposed to {1}": "{0} แตก! เปิดจุดอ่อนต่อสาย{1}",
   "{0} FALLS!": "{0} ล้มลง!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} เลเวลชีวิต",
   "@rtv_defend_levels": "{0} เลเวลป้องกัน",
   "@rtv_dodge_levels": "{0} เลเวลหลบหลีก",
-  "@rtv_spirit_levels": "{0} เลเวลภูต"
+  "@rtv_spirit_levels": "{0} เลเวลภูต",
+  "Rift Gate": "ประตูรอยแยก",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "ประตูรอยแยก ซื้อโหนดนี้ก่อนเพื่อเปิดปีกทั้งสองข้าง ค่าประสบการณ์ที่ได้รับในทุกทักษะ",
+  "{0} / {1} points": "{0} / {1} แต้ม"
 }

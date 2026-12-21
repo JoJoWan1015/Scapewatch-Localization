@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Monumentos de combate",
   "Skill Monuments": "Monumentos de habilidade",
   "Rift Points": "Pontos da Fenda",
-  "Rift Wings": "Asas da Fenda",
   "No Rift Points left": "Sem pontos da Fenda restantes",
   "World Boss": "Chefe mundial",
   "Dropped by the World Boss": "Largado pelo Chefe mundial",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Aljava da Fenda do imbuidor",
   "[God] [T7] Enchanted Skull": "[God] [T7] Crânio encantado",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Fortificação encantada",
-  "@rift_start_tip": "Início gratuito, sem atributos. Gasta pontos da Fenda em qualquer uma das asas: {0} {1} = 1 ponto da Fenda. Tens {2}.",
   "@rift_not_enough": "Pontos da Fenda insuficientes ({0} {1} = 1 ponto).",
   "@rift_monuments_collected": "Total obtido: {0} = {1, plural, one {# ponto da Fenda} many {# pontos da Fenda} other {# pontos da Fenda}}",
   "@world_boss_rewards_row": "Recompensas do Chefe mundial {0}/{1} (flechas +{2}, projéteis +{3} por criação)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {ROLAGEM DE RECOMPENSA} many {ROLAGENS DE RECOMPENSA} other {ROLAGENS DE RECOMPENSA}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {rolagem de recompensa} many {rolagens de recompensa} other {rolagens de recompensa}}",
   "{0} (you)": "{0} (tu)",
-  "{0} / 20 points": "{0} / 20 pontos",
   "{0} / {1} Rift Shards": "{0} / {1} Estilhaços da Fenda",
   "{0} BREAKS! Exposed to {1}": "{0} QUEBROU! Exposto: {1}",
   "{0} FALLS!": "{0} TOMBA!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} níveis de Vida",
   "@rtv_defend_levels": "{0} níveis de Defesa",
   "@rtv_dodge_levels": "{0} níveis de Esquiva",
-  "@rtv_spirit_levels": "{0} níveis de Espírito"
+  "@rtv_spirit_levels": "{0} níveis de Espírito",
+  "Rift Gate": "Portão da Fenda",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Portão da Fenda. Compra-o primeiro: abre as duas alas. Experiência obtida em todas as perícias.",
+  "{0} / {1} points": "{0} / {1} pontos"
 }

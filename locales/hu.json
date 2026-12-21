@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Harci emlékművek",
   "Skill Monuments": "Képességemlékművek",
   "Rift Points": "Hasadékpontok",
-  "Rift Wings": "Hasadékszárnyak",
   "No Rift Points left": "Nincs több hasadékpont",
   "World Boss": "Világboss",
   "Dropped by the World Boss": "A Világboss ejti",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Átitató hasadék tegeze",
   "[God] [T7] Enchanted Skull": "[Isten] [T7] Elvarázsolt koponya",
   "[God] [T7] Enchanted Fortification": "[Isten] [T7] Elvarázsolt erődítés",
-  "@rift_start_tip": "Ingyenes kezdőpont, statisztikák nélkül. Hasadékpontokat bármelyik szárnyra költhetsz: {0} {1} = 1 hasadékpont. Neked {2} van.",
   "@rift_not_enough": "Nincs elég hasadékpont ({0} {1} = 1 pont).",
   "@rift_monuments_collected": "{0} begyűjtve = {1, plural, one {# hasadékpont} other {# hasadékpont}}",
   "@world_boss_rewards_row": "Világboss-jutalmak {0}/{1} (készítésenként +{2} nyílvessző, +{3} lövedék)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {JUTALOMDOBÁS} other {JUTALOMDOBÁS}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {jutalomdobás} other {jutalomdobás}}",
   "{0} (you)": "{0} (te)",
-  "{0} / 20 points": "{0} / 20 pont",
   "{0} / {1} Rift Shards": "{0} / {1} Hasadék szilánk",
   "{0} BREAKS! Exposed to {1}": "{0} LETÖRT! Sebezhető: {1}",
   "{0} FALLS!": "{0} ELESIK!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} Élet-szint",
   "@rtv_defend_levels": "{0} Védelem-szint",
   "@rtv_dodge_levels": "{0} Kitérés-szint",
-  "@rtv_spirit_levels": "{0} Szellem-szint"
+  "@rtv_spirit_levels": "{0} Szellem-szint",
+  "Rift Gate": "Hasadék kapu",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Hasadék kapu. Vedd meg először: megnyitja mindkét szárnyat. Minden képességben szerzett tapasztalat.",
+  "{0} / {1} points": "{0} / {1} pont"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Entdecken |
 
-## Lines to review (1604)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Kampfmonumente |
 | `Skill Monuments` | Skill Monuments | Fertigkeitsmonumente |
 | `Rift Points` | Rift Points | Riss-Punkte |
-| `Rift Wings` | Rift Wings | Riss-Flügel |
 | `No Rift Points left` | No Rift Points left | Keine Riss-Punkte übrig |
 | `World Boss` | World Boss | Weltboss |
 | `Dropped by the World Boss` | Dropped by the World Boss | Beute vom Weltboss |
@@ -1663,7 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Riss-Köcher des Durchdringers |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] verzauberter Schädel |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] verzauberte Befestigung |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Freier Start, keine Werte. Gib Riss-Punkte in einem der beiden Flügel aus: {0} {1} = 1 Riss-Punkt. Du hast {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nicht genug Riss-Punkte ({0} {1} = 1 Punkt). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} gesammelt = {1, plural, one {# Riss-Punkt} other {# Riss-Punkte}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Weltboss-Belohnungen {0}/{1} (Pfeile +{2}, Geschosse +{3} pro Herstellung) |

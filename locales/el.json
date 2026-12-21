@@ -12070,7 +12070,6 @@
   "Combat Monuments": "Μνημεία μάχης",
   "Skill Monuments": "Μνημεία δεξιότητας",
   "Rift Points": "Πόντοι Ρήγματος",
-  "Rift Wings": "Πτέρυγες Ρήγματος",
   "No Rift Points left": "Δεν απομένουν πόντοι Ρήγματος",
   "World Boss": "Παγκόσμιο Αφεντικό",
   "Dropped by the World Boss": "Λεία από το Παγκόσμιο Αφεντικό",
@@ -12131,7 +12130,6 @@
   "[T3] Imbuer's Rift Quiver": "[T3] Φαρέτρα Ρήγματος του εμποτιστή",
   "[God] [T7] Enchanted Skull": "[God] [T7] Μαγεμένο κρανίο",
   "[God] [T7] Enchanted Fortification": "[God] [T7] Μαγεμένη οχύρωση",
-  "@rift_start_tip": "Δωρεάν αφετηρία, χωρίς στατιστικά. Ξόδεψε πόντους Ρήγματος σε όποια πτέρυγα θέλεις: {0} {1} = 1 πόντος Ρήγματος. Έχεις {2}.",
   "@rift_not_enough": "Δεν έχεις αρκετούς πόντους Ρήγματος ({0} {1} = 1 πόντος).",
   "@rift_monuments_collected": "{0} συλλεγμένα = {1, plural, one {# πόντος Ρήγματος} other {# πόντοι Ρήγματος}}",
   "@world_boss_rewards_row": "Ανταμοιβές Παγκόσμιου Αφεντικού {0}/{1} (βέλη: +{2}, βλήματα: +{3} ανά κατασκευή)",
@@ -12448,7 +12446,6 @@
   "{0, plural, one {REWARD ROLL} other {REWARD ROLLS}}": "{0, plural, one {ΡΙΨΗ ΑΝΤΑΜΟΙΒΗΣ} other {ΡΙΨΕΙΣ ΑΝΤΑΜΟΙΒΗΣ}}",
   "{0, plural, one {reward roll} other {reward rolls}}": "{0, plural, one {ρίψη ανταμοιβής} other {ρίψεις ανταμοιβής}}",
   "{0} (you)": "{0} (εσύ)",
-  "{0} / 20 points": "{0} / 20 πόντοι",
   "{0} / {1} Rift Shards": "{0} / {1} Θραύσματα Ρήγματος",
   "{0} BREAKS! Exposed to {1}": "{0} ΣΠΑΕΙ! Εκτεθειμένο στο «{1}»",
   "{0} FALLS!": "{0} ΠΕΦΤΕΙ!",
@@ -12522,5 +12519,8 @@
   "@rtv_life_levels": "{0} επίπεδα Ζωής",
   "@rtv_defend_levels": "{0} επίπεδα Άμυνας",
   "@rtv_dodge_levels": "{0} επίπεδα Αποφυγής",
-  "@rtv_spirit_levels": "{0} επίπεδα Πνεύματος"
+  "@rtv_spirit_levels": "{0} επίπεδα Πνεύματος",
+  "Rift Gate": "Πύλη Ρήγματος",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Πύλη Ρήγματος. Αγόρασέ την πρώτα: ανοίγει και τις δύο πτέρυγες. Εμπειρία που κερδίζεις σε κάθε δεξιότητα.",
+  "{0} / {1} points": "{0} / {1} πόντοι"
 }
