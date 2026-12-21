@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} lövedék átitatásonként",
   "@rift_items_duration": "{0} begyűjtött tárgynyi időtartam",
   "@b:auto_process_all": "+{0}% automatikus feldolgozási esély (minden készség)",
-  "@b:auto_bank_all": "+{0}% automatikus bankba küldési esély (minden készség)"
+  "@b:auto_bank_all": "+{0}% automatikus bankba küldési esély (minden készség)",
+  "Rift Ribbon": "Hasadék szalag",
+  "Rift Quill": "Hasadék toll",
+  "Rift Horseshoe": "Hasadék patkó",
+  "Rift Charm": "Hasadék talizmán",
+  "Daily tools stack on one task": "A napi eszközök egy feladaton halmozhatók",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Előbb a Mesterlevél, aztán a Jutalompecsét és a Szerencsés pecsét",
+  "Master's Writ tasks are always the top of their quantity range": "A Mesterlevél feladatai mindig a mennyiségi tartományuk felső határán vannak",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "A Világbossból esik. Találat esetén egy véletlenszerű, még nem birtokolt Hasadék talizmánt kapsz.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Hasadék szalag: előbb a Levél, aztán a Jutalompecsét és a Szerencsés pecsét.",
+  "That tool is already on this task.": "Ez az eszköz már ezen a feladaton van.",
+  "@rift_horseshoe_luck": "+{0} Szerencse XP minden gyaloglásból szerzett Tetterő XP után"
 }

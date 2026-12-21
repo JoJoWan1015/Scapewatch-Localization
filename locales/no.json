@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} kastevåpen per gjennomsyring",
   "@rift_items_duration": "varer {0} sankede gjenstander",
   "@b:auto_process_all": "+{0}% sjanse for autobearbeiding (alle ferdigheter)",
-  "@b:auto_bank_all": "+{0}% sjanse for autobanking (alle ferdigheter)"
+  "@b:auto_bank_all": "+{0}% sjanse for autobanking (alle ferdigheter)",
+  "Rift Ribbon": "Rift-bånd",
+  "Rift Quill": "Rift-fjærpenn",
+  "Rift Horseshoe": "Rift-hestesko",
+  "Rift Charm": "Rift-talisman",
+  "Daily tools stack on one task": "Daglige verktøy kan stables på én oppgave",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Mesterfullmakten først, så belønningsseglet og det heldige stempelet",
+  "Master's Writ tasks are always the top of their quantity range": "Oppgaver fra mesterfullmakten har alltid den øverste mengden i intervallet sitt",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Slippes av verdensbossen. Et treff gir en tilfeldig rift-talisman som du ikke eier ennå.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Rift-bånd: fullmakten først, så seglet og stempelet.",
+  "That tool is already on this task.": "Det verktøyet er allerede på denne oppgaven.",
+  "@rift_horseshoe_luck": "+{0} flaks-XP for hver livskraft-XP fra å gå"
 }

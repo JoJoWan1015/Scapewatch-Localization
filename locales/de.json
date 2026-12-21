@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} Geschoss pro Durchdringen",
   "@rift_items_duration": "Dauer: {0} gesammelte Gegenstände",
   "@b:auto_process_all": "+{0}% Chance auf Auto-Verarbeitung (alle Skills)",
-  "@b:auto_bank_all": "+{0}% Chance auf Auto-Einlagerung (alle Skills)"
+  "@b:auto_bank_all": "+{0}% Chance auf Auto-Einlagerung (alle Skills)",
+  "Rift Ribbon": "Riss-Band",
+  "Rift Quill": "Riss-Feder",
+  "Rift Horseshoe": "Riss-Hufeisen",
+  "Rift Charm": "Riss-Talisman",
+  "Daily tools stack on one task": "Tägliche Hilfsmittel lassen sich auf einer Aufgabe stapeln",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Zuerst der Meisterbrief, dann das Prämiensiegel und der Glücksstempel",
+  "Master's Writ tasks are always the top of their quantity range": "Aufgaben aus dem Meisterbrief haben immer die Höchstmenge ihres Bereichs",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Droppt beim Weltboss. Ein Treffer gewährt einen zufälligen Riss-Talisman, den du noch nicht besitzt.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Riss-Band: zuerst der Brief, dann Siegel und Stempel.",
+  "That tool is already on this task.": "Dieses Hilfsmittel liegt schon auf dieser Aufgabe.",
+  "@rift_horseshoe_luck": "+{0} Glück-XP für jeden Tatkraft-XP beim Laufen"
 }

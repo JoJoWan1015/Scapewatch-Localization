@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} к снарядам за наделение",
   "@rift_items_duration": "Длительность: {0} собранных предметов",
   "@b:auto_process_all": "+{0}% к шансу автообработки (все навыки)",
-  "@b:auto_bank_all": "+{0}% к шансу автоотправки в банк (все навыки)"
+  "@b:auto_bank_all": "+{0}% к шансу автоотправки в банк (все навыки)",
+  "Rift Ribbon": "Лента разлома",
+  "Rift Quill": "Перо разлома",
+  "Rift Horseshoe": "Подкова разлома",
+  "Rift Charm": "Талисман разлома",
+  "Daily tools stack on one task": "Ежедневные инструменты складываются на одной задаче",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Сначала Грамота мастера, затем Наградное клеймо и Удачная печать",
+  "Master's Writ tasks are always the top of their quantity range": "Задачи по Грамоте мастера всегда получают верхнюю границу своего количества",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Выпадает с Мирового босса. Успех даёт случайный талисман разлома, которого у вас нет.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Лента разлома: сначала Грамота, затем Клеймо и Печать.",
+  "That tool is already on this task.": "Этот инструмент уже на этой задаче.",
+  "@rift_horseshoe_luck": "+{0} XP Удачи за каждый XP Бодрости от ходьбы"
 }

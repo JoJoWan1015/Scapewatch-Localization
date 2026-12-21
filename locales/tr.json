@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "Aşılama başına +{0} mermi",
   "@rift_items_duration": "{0} toplanan eşya süresi",
   "@b:auto_process_all": "+{0}% otomatik işleme şansı (tüm beceriler)",
-  "@b:auto_bank_all": "+{0}% otomatik bankaya gönderme şansı (tüm beceriler)"
+  "@b:auto_bank_all": "+{0}% otomatik bankaya gönderme şansı (tüm beceriler)",
+  "Rift Ribbon": "Yarık Kurdelesi",
+  "Rift Quill": "Yarık Tüy Kalemi",
+  "Rift Horseshoe": "Yarık Nalı",
+  "Rift Charm": "Yarık Tılsımı",
+  "Daily tools stack on one task": "Günlük araçlar tek bir görevde üst üste kullanılabilir",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Önce Usta Fermanı, sonra Ödül Mührü ve Şanslı Mühür",
+  "Master's Writ tasks are always the top of their quantity range": "Usta Fermanı görevleri her zaman miktar aralığının en üstündedir",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Dünya Patronu'ndan düşer. İsabet, sahip olmadığınız rastgele bir Yarık Tılsımı verir.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Yarık Kurdelesi: önce Ferman, sonra Ödül Mührü ve Şanslı Mühür.",
+  "That tool is already on this task.": "Bu araç zaten bu görevde.",
+  "@rift_horseshoe_luck": "Yürüyüşten gelen her Dinçlik XP'si için +{0} Şans XP"
 }

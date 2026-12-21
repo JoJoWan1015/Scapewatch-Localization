@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} proyektil per penyerapan",
   "@rift_items_duration": "Durasi {0} item terkumpul",
   "@b:auto_process_all": "+{0}% peluang olah otomatis (semua skill)",
-  "@b:auto_bank_all": "+{0}% peluang simpan ke bank otomatis (semua skill)"
+  "@b:auto_bank_all": "+{0}% peluang simpan ke bank otomatis (semua skill)",
+  "Rift Ribbon": "Pita Celah",
+  "Rift Quill": "Pena Bulu Celah",
+  "Rift Horseshoe": "Tapal Kuda Celah",
+  "Rift Charm": "Jimat Celah",
+  "Daily tools stack on one task": "Alat harian bisa ditumpuk pada satu tugas",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Surat Perintah Guru dulu, lalu Segel Hadiah dan Stempel Beruntung",
+  "Master's Writ tasks are always the top of their quantity range": "Tugas dari Surat Perintah Guru selalu berada di jumlah tertinggi rentangnya",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Jatuh dari Bos Dunia. Satu keberhasilan memberikan Jimat Celah acak yang belum kamu miliki.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Pita Celah: Surat Perintah dulu, lalu Segel dan Stempel.",
+  "That tool is already on this task.": "Alat itu sudah ada di tugas ini.",
+  "@rift_horseshoe_luck": "+{0} XP Keberuntungan untuk setiap XP Kebugaran dari berjalan"
 }

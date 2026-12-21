@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} projectiel per doordrenking",
   "@rift_items_duration": "Duur: {0} verzamelde voorwerpen",
   "@b:auto_process_all": "+{0}% kans op auto-verwerking (alle vaardigheden)",
-  "@b:auto_bank_all": "+{0}% kans op auto-banken (alle vaardigheden)"
+  "@b:auto_bank_all": "+{0}% kans op auto-banken (alle vaardigheden)",
+  "Rift Ribbon": "Klooflint",
+  "Rift Quill": "Kloofveer",
+  "Rift Horseshoe": "Kloofhoefijzer",
+  "Rift Charm": "Klooftalisman",
+  "Daily tools stack on one task": "Dagelijkse hulpmiddelen stapelen op één taak",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Eerst het Meestersmandaat, dan het Beloningszegel en de Geluksstempel",
+  "Master's Writ tasks are always the top of their quantity range": "Taken uit het Meestersmandaat hebben altijd de hoogste hoeveelheid van hun bereik",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Gedropt door de Wereldbaas. Een treffer geeft een willekeurige Klooftalisman die je nog niet bezit.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Klooflint: eerst het Mandaat, dan het Zegel en de Stempel.",
+  "That tool is already on this task.": "Dat hulpmiddel zit al op deze taak.",
+  "@rift_horseshoe_luck": "+{0} Geluk-XP voor elke Levenslust-XP van lopen"
 }

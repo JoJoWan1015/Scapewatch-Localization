@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "付与ごとにミサイル+{0}",
   "@rift_items_duration": "採取アイテム{0}個分の持続時間",
   "@b:auto_process_all": "自動加工確率+{0}%（全スキル）",
-  "@b:auto_bank_all": "自動預け入れ確率+{0}%（全スキル）"
+  "@b:auto_bank_all": "自動預け入れ確率+{0}%（全スキル）",
+  "Rift Ribbon": "裂け目のリボン",
+  "Rift Quill": "裂け目の羽ペン",
+  "Rift Horseshoe": "裂け目の蹄鉄",
+  "Rift Charm": "裂け目のお守り",
+  "Daily tools stack on one task": "デイリーツールを1つのタスクに重ねて使えます",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "まず達人の書状、次に褒賞の印章と幸運スタンプ",
+  "Master's Writ tasks are always the top of their quantity range": "達人の書状のタスクは常に数量範囲の上限になります",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "ワールドボスからドロップ。当たると未所持の裂け目のお守りをランダムに1つ獲得。",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "裂け目のリボン：まず書状、次に印章とスタンプ。",
+  "That tool is already on this task.": "そのツールはすでにこのタスクに使われています。",
+  "@rift_horseshoe_luck": "歩いて得た活力 XP 1につき幸運 XP +{0}"
 }

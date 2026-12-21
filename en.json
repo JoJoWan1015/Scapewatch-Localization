@@ -11565,5 +11565,15 @@
   "[T2] Imbuer's Rift Quiver": "[T2] Imbuer's Rift Quiver",
   "[T3] Imbuer's Rift Quiver": "[T3] Imbuer's Rift Quiver",
   "[God] [T7] Enchanted Skull": "[God] [T7] Enchanted Skull",
-  "[God] [T7] Enchanted Fortification": "[God] [T7] Enchanted Fortification"
+  "[God] [T7] Enchanted Fortification": "[God] [T7] Enchanted Fortification",
+  "Rift Ribbon": "Rift Ribbon",
+  "Rift Quill": "Rift Quill",
+  "Rift Horseshoe": "Rift Horseshoe",
+  "Rift Charm": "Rift Charm",
+  "Daily tools stack on one task": "Daily tools stack on one task",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Master's Writ first, then the Bounty Seal and the Lucky Stamp",
+  "Master's Writ tasks are always the top of their quantity range": "Master's Writ tasks are always the top of their quantity range",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Drops from the World Boss. A hit grants a random unowned Rift Charm.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Rift Ribbon: the Writ first, then the Seal and the Stamp.",
+  "That tool is already on this task.": "That tool is already on this task."
 }

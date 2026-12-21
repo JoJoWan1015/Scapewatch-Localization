@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} βλήμα ανά εμποτισμό",
   "@rift_items_duration": "διάρκεια {0} συλλεγμένων αντικειμένων",
   "@b:auto_process_all": "+{0}% πιθανότητα αυτόματης επεξεργασίας (όλες οι δεξιότητες)",
-  "@b:auto_bank_all": "+{0}% πιθανότητα αυτόματης κατάθεσης (όλες οι δεξιότητες)"
+  "@b:auto_bank_all": "+{0}% πιθανότητα αυτόματης κατάθεσης (όλες οι δεξιότητες)",
+  "Rift Ribbon": "Κορδέλα Ρήγματος",
+  "Rift Quill": "Πένα Ρήγματος",
+  "Rift Horseshoe": "Πέταλο Ρήγματος",
+  "Rift Charm": "Φυλαχτό Ρήγματος",
+  "Daily tools stack on one task": "Τα ημερήσια εργαλεία στοιβάζονται σε μία εργασία",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Πρώτα το Διάταγμα του Δασκάλου, μετά η Βούλα ανταμοιβής και η Τυχερή σφραγίδα",
+  "Master's Writ tasks are always the top of their quantity range": "Οι εργασίες του Διατάγματος του Δασκάλου έχουν πάντα την ανώτατη ποσότητα του εύρους τους",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Πέφτει από το Παγκόσμιο Αφεντικό. Μια επιτυχία δίνει ένα τυχαίο Φυλαχτό Ρήγματος που δεν κατέχεις.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Κορδέλα Ρήγματος: πρώτα το Διάταγμα, μετά η Βούλα και η Σφραγίδα.",
+  "That tool is already on this task.": "Αυτό το εργαλείο είναι ήδη σε αυτή την εργασία.",
+  "@rift_horseshoe_luck": "+{0} XP Τύχης για κάθε XP Σφρίγους από το περπάτημα"
 }

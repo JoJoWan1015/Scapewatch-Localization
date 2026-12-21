@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} peluru setiap serapan",
   "@rift_items_duration": "Tempoh {0} item dikutip",
   "@b:auto_process_all": "+{0}% peluang proses automatik (semua kemahiran)",
-  "@b:auto_bank_all": "+{0}% peluang simpan ke bank automatik (semua kemahiran)"
+  "@b:auto_bank_all": "+{0}% peluang simpan ke bank automatik (semua kemahiran)",
+  "Rift Ribbon": "Reben Rekahan",
+  "Rift Quill": "Pena Bulu Rekahan",
+  "Rift Horseshoe": "Ladam Rekahan",
+  "Rift Charm": "Azimat Rekahan",
+  "Daily tools stack on one task": "Alat harian boleh disusun pada satu tugasan",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Watikah Guru dahulu, kemudian Meterai Ganjaran dan Cop Bertuah",
+  "Master's Writ tasks are always the top of their quantity range": "Tugasan Watikah Guru sentiasa pada kuantiti tertinggi julatnya",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Jatuh daripada Bos Dunia. Satu kejayaan memberikan Azimat Rekahan rawak yang belum kamu miliki.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Reben Rekahan: Watikah dahulu, kemudian Meterai dan Cop.",
+  "That tool is already on this task.": "Alat itu sudah ada pada tugasan ini.",
+  "@rift_horseshoe_luck": "+{0} XP Tuah bagi setiap XP Cergas daripada berjalan"
 }

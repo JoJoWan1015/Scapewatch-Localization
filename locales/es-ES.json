@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} proyectil por imbuición",
   "@rift_items_duration": "{0} objetos recolectados de duración",
   "@b:auto_process_all": "+{0}% de prob. de procesado automático (todas las habilidades)",
-  "@b:auto_bank_all": "+{0}% de prob. de envío automático al banco (todas las habilidades)"
+  "@b:auto_bank_all": "+{0}% de prob. de envío automático al banco (todas las habilidades)",
+  "Rift Ribbon": "Cinta de Grieta",
+  "Rift Quill": "Pluma de Grieta",
+  "Rift Horseshoe": "Herradura de Grieta",
+  "Rift Charm": "Amuleto de Grieta",
+  "Daily tools stack on one task": "Las herramientas diarias se acumulan en una tarea",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Primero el Decreto del maestro, luego el Lacre de recompensa y el Sello de la suerte",
+  "Master's Writ tasks are always the top of their quantity range": "Las tareas del Decreto del maestro siempre tienen la cantidad máxima de su rango",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Cae del Jefe mundial. Un acierto otorga un Amuleto de Grieta aleatorio que no poseas.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Cinta de Grieta: primero el Decreto, luego el Lacre y el Sello.",
+  "That tool is already on this task.": "Esa herramienta ya está en esta tarea.",
+  "@rift_horseshoe_luck": "+{0} XP de Suerte por cada XP de Vigor al caminar"
 }

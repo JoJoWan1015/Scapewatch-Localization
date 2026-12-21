@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} projektil per besjälning",
   "@rift_items_duration": "varar {0} insamlade föremål",
   "@b:auto_process_all": "+{0}% chans till autobearbetning (alla färdigheter)",
-  "@b:auto_bank_all": "+{0}% chans till autobankning (alla färdigheter)"
+  "@b:auto_bank_all": "+{0}% chans till autobankning (alla färdigheter)",
+  "Rift Ribbon": "Revband",
+  "Rift Quill": "Revfjäderpenna",
+  "Rift Horseshoe": "Revhästsko",
+  "Rift Charm": "Revtalisman",
+  "Daily tools stack on one task": "Dagliga verktyg kan staplas på en uppgift",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Mästarens fullmakt först, sedan belöningssigillet och den lyckosamma stämpeln",
+  "Master's Writ tasks are always the top of their quantity range": "Uppgifter från mästarens fullmakt har alltid den högsta mängden i sitt intervall",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Droppar från världsbossen. En träff ger en slumpad revtalisman som du inte äger än.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Revband: fullmakten först, sedan sigillet och stämpeln.",
+  "That tool is already on this task.": "Det verktyget finns redan på den här uppgiften.",
+  "@rift_horseshoe_luck": "+{0} lycko-XP för varje livskraft-XP från att gå"
 }

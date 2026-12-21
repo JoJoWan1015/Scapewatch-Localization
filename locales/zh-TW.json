@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "每次灌注 +{0} 彈丸",
   "@rift_items_duration": "持續採集 {0} 件物品",
   "@b:auto_process_all": "+{0}% 自動加工機率（所有技能）",
-  "@b:auto_bank_all": "+{0}% 自動存入銀行機率（所有技能）"
+  "@b:auto_bank_all": "+{0}% 自動存入銀行機率（所有技能）",
+  "Rift Ribbon": "裂隙緞帶",
+  "Rift Quill": "裂隙羽毛筆",
+  "Rift Horseshoe": "裂隙馬蹄鐵",
+  "Rift Charm": "裂隙護符",
+  "Daily tools stack on one task": "每日工具可疊加在同一個委託上",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "先用大師手令，再用獎賞封印和幸運印章",
+  "Master's Writ tasks are always the top of their quantity range": "大師手令委託的數量總是取其範圍的上限",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "從世界首領掉落。命中時隨機獲得一個未擁有的裂隙護符。",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "裂隙緞帶：先用手令，再用封印和印章。",
+  "That tool is already on this task.": "該工具已在此委託上。",
+  "@rift_horseshoe_luck": "步行每獲得1點活力經驗，額外獲得+{0}幸運經驗"
 }

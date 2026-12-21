@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "주입당 미사일 +{0}",
   "@rift_items_duration": "채집 아이템 {0}개 지속",
   "@b:auto_process_all": "자동 가공 확률 +{0}% (모든 스킬)",
-  "@b:auto_bank_all": "자동 은행 보관 확률 +{0}% (모든 스킬)"
+  "@b:auto_bank_all": "자동 은행 보관 확률 +{0}% (모든 스킬)",
+  "Rift Ribbon": "균열의 리본",
+  "Rift Quill": "균열의 깃펜",
+  "Rift Horseshoe": "균열의 편자",
+  "Rift Charm": "균열의 부적",
+  "Daily tools stack on one task": "일일 도구를 작업 하나에 겹쳐 쓸 수 있습니다",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "장인의 위임장 먼저, 그다음 포상 인장과 행운 인장",
+  "Master's Writ tasks are always the top of their quantity range": "장인의 위임장 작업은 항상 수량 범위의 최댓값입니다",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "월드 보스에게서 드롭됩니다. 적중 시 미보유 균열의 부적 하나를 무작위로 획득합니다.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "균열의 리본: 위임장 먼저, 그다음 포상 인장과 행운 인장.",
+  "That tool is already on this task.": "그 도구는 이미 이 작업에 쓰였습니다.",
+  "@rift_horseshoe_luck": "걸어서 얻는 활력 경험치마다 행운 경험치 +{0}"
 }

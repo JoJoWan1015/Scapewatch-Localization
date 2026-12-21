@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} la proiectile per imbuare",
   "@rift_items_duration": "Durată: {0} obiecte adunate",
   "@b:auto_process_all": "+{0}% șansă de procesare automată (toate abilitățile)",
-  "@b:auto_bank_all": "+{0}% șansă de depunere automată la bancă (toate abilitățile)"
+  "@b:auto_bank_all": "+{0}% șansă de depunere automată la bancă (toate abilitățile)",
+  "Rift Ribbon": "Panglică de falie",
+  "Rift Quill": "Pană de falie",
+  "Rift Horseshoe": "Potcoavă de falie",
+  "Rift Charm": "Talisman de falie",
+  "Daily tools stack on one task": "Uneltele zilnice se cumulează pe o singură sarcină",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Întâi Hrisovul maestrului, apoi Pecetea răsplății și Sigiliul norocos",
+  "Master's Writ tasks are always the top of their quantity range": "Sarcinile din Hrisovul maestrului au mereu cantitatea maximă a intervalului lor",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Cade de la Bosul mondial. O lovitură reușită oferă un Talisman de falie aleatoriu pe care nu îl deții.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Panglică de falie: întâi Hrisovul, apoi Pecetea și Sigiliul.",
+  "That tool is already on this task.": "Unealta aceasta este deja pe această sarcină.",
+  "@rift_horseshoe_luck": "+{0} XP Noroc pentru fiecare XP Vigoare din mers"
 }

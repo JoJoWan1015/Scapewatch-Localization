@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} misil kada pagbibigay-bisa",
   "@rift_items_duration": "Tagal na {0} naipong item",
   "@b:auto_process_all": "+{0}% tsansa ng awtomatikong pagproseso (lahat ng skill)",
-  "@b:auto_bank_all": "+{0}% tsansa ng awtomatikong pag-bangko (lahat ng skill)"
+  "@b:auto_bank_all": "+{0}% tsansa ng awtomatikong pag-bangko (lahat ng skill)",
+  "Rift Ribbon": "Laso ng Bitak",
+  "Rift Quill": "Pluma ng Bitak",
+  "Rift Horseshoe": "Bakal-kabayo ng Bitak",
+  "Rift Charm": "Anting-anting ng Bitak",
+  "Daily tools stack on one task": "Nagpapatong ang mga pang-araw-araw na kagamitan sa iisang gawain",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Una ang Kasulatan ng Maestro, saka ang Sagisag ng Pabuya at ang Maswerteng Selyo",
+  "Master's Writ tasks are always the top of their quantity range": "Laging nasa pinakamataas na dami ng saklaw nito ang mga gawain mula sa Kasulatan ng Maestro",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Nahuhulog mula sa Pandaigdigang Boss. Ang isang tama ay nagbibigay ng random na Anting-anting ng Bitak na wala ka pa.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Laso ng Bitak: una ang Kasulatan, saka ang Sagisag at ang Selyo.",
+  "That tool is already on this task.": "Nasa gawaing ito na ang kagamitang iyan.",
+  "@rift_horseshoe_luck": "+{0} XP ng Swerte bawat XP ng Sigla mula sa paglalakad"
 }

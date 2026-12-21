@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} k projektilům za prosycení",
   "@rift_items_duration": "Trvání: {0} nasbíraných předmětů",
   "@b:auto_process_all": "+{0}% šance na automatické zpracování (všechny dovednosti)",
-  "@b:auto_bank_all": "+{0}% šance na automatické uložení do banky (všechny dovednosti)"
+  "@b:auto_bank_all": "+{0}% šance na automatické uložení do banky (všechny dovednosti)",
+  "Rift Ribbon": "Stuha trhliny",
+  "Rift Quill": "Brk trhliny",
+  "Rift Horseshoe": "Podkova trhliny",
+  "Rift Charm": "Talisman trhliny",
+  "Daily tools stack on one task": "Denní pomůcky se na jednom úkolu sčítají",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Nejdřív Listina mistrů, pak Odměnová kokarda a Šťastná pečeť",
+  "Master's Writ tasks are always the top of their quantity range": "Úkoly z Listiny mistrů mají vždy horní hranici svého množství",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Padá ze Světového bosse. Zásah udělí náhodný talisman trhliny, který nevlastníš.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Stuha trhliny: nejdřív Listina, pak Kokarda a Pečeť.",
+  "That tool is already on this task.": "Tato pomůcka už na tomto úkolu je.",
+  "@rift_horseshoe_luck": "+{0} XP Štěstí za každé XP Vitality z chůze"
 }

@@ -706,5 +706,6 @@
   "@rift_quiver_missile": "+{0} missile per Imbue",
   "@rift_items_duration": "{0} gathered items duration",
   "@b:auto_process_all": "+{0}% auto-process chance (all skills)",
-  "@b:auto_bank_all": "+{0}% auto-bank chance (all skills)"
+  "@b:auto_bank_all": "+{0}% auto-bank chance (all skills)",
+  "@rift_horseshoe_luck": "+{0} Luck XP for every Vigor XP from walking"
 }

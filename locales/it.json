@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} proiettile per infusione",
   "@rift_items_duration": "{0} oggetti raccolti di durata",
   "@b:auto_process_all": "+{0}% di probabilità di lavorazione automatica (tutte le abilità)",
-  "@b:auto_bank_all": "+{0}% di probabilità di deposito automatico in banca (tutte le abilità)"
+  "@b:auto_bank_all": "+{0}% di probabilità di deposito automatico in banca (tutte le abilità)",
+  "Rift Ribbon": "Nastro della Frattura",
+  "Rift Quill": "Penna della Frattura",
+  "Rift Horseshoe": "Ferro di Cavallo della Frattura",
+  "Rift Charm": "Amuleto della Frattura",
+  "Daily tools stack on one task": "Gli strumenti giornalieri si sommano su un solo compito",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Prima il Mandato del Maestro, poi il Sigillo del Premio e il Timbro Fortunato",
+  "Master's Writ tasks are always the top of their quantity range": "I compiti del Mandato del Maestro hanno sempre la quantità massima del loro intervallo",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Cade dal Boss Mondiale. Un successo concede un Amuleto della Frattura casuale che non possiedi.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Nastro della Frattura: prima il Mandato, poi il Sigillo e il Timbro.",
+  "That tool is already on this task.": "Quello strumento è già su questo compito.",
+  "@rift_horseshoe_luck": "+{0} XP Fortuna per ogni XP Vigore camminando"
 }

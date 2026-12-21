@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} กระสุนต่อการเสริมพลัง",
   "@rift_items_duration": "ระยะเวลา {0} ไอเทมที่เก็บเกี่ยว",
   "@b:auto_process_all": "+{0}% โอกาสแปรรูปอัตโนมัติ (ทุกสกิล)",
-  "@b:auto_bank_all": "+{0}% โอกาสฝากธนาคารอัตโนมัติ (ทุกสกิล)"
+  "@b:auto_bank_all": "+{0}% โอกาสฝากธนาคารอัตโนมัติ (ทุกสกิล)",
+  "Rift Ribbon": "ริบบิ้นรอยแยก",
+  "Rift Quill": "ปากกาขนนกรอยแยก",
+  "Rift Horseshoe": "เกือกม้ารอยแยก",
+  "Rift Charm": "เครื่องรางรอยแยก",
+  "Daily tools stack on one task": "ใช้เครื่องมือประจำวันซ้อนกันในงานเดียวได้",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "ลิขิตปรมาจารย์ก่อน แล้วจึงตราผนึกรางวัลและตราประทับนำโชค",
+  "Master's Writ tasks are always the top of their quantity range": "งานจากลิขิตปรมาจารย์จะได้จำนวนสูงสุดของช่วงเสมอ",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "ดรอปจากบอสโลก เมื่อสำเร็จจะได้รับเครื่องรางรอยแยกแบบสุ่มที่คุณยังไม่มี",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "ริบบิ้นรอยแยก: ลิขิตก่อน แล้วจึงตราผนึกและตราประทับ",
+  "That tool is already on this task.": "เครื่องมือนั้นอยู่บนงานนี้แล้ว",
+  "@rift_horseshoe_luck": "+{0} XP นำโชค ต่อทุก XP พละกำลังจากการเดิน"
 }

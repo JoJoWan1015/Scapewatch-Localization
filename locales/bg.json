@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} към снарядите на наделяване",
   "@rift_items_duration": "Продължителност: {0} събрани предмета",
   "@b:auto_process_all": "+{0}% шанс за автоматична обработка (всички умения)",
-  "@b:auto_bank_all": "+{0}% шанс за автоматично прибиране в банката (всички умения)"
+  "@b:auto_bank_all": "+{0}% шанс за автоматично прибиране в банката (всички умения)",
+  "Rift Ribbon": "Лента на разлома",
+  "Rift Quill": "Перо на разлома",
+  "Rift Horseshoe": "Подкова на разлома",
+  "Rift Charm": "Талисман на разлома",
+  "Daily tools stack on one task": "Ежедневните инструменти се натрупват върху една задача",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Първо Майсторската грамота, после Наградният медальон и Късметлийският печат",
+  "Master's Writ tasks are always the top of their quantity range": "Задачите с Майсторска грамота винаги са на горната граница на количеството си",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Пада от Световния бос. Попадение дава случаен талисман на разлома, който не притежаваш.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Лента на разлома: първо Грамотата, после Медальонът и Печатът.",
+  "That tool is already on this task.": "Този инструмент вече е върху тази задача.",
+  "@rift_horseshoe_luck": "+{0} XP за Късмет за всеки XP за Жизненост от ходене"
 }

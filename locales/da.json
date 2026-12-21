@@ -12142,5 +12142,16 @@
   "@rift_quiver_missile": "+{0} projektil pr. indgydning",
   "@rift_items_duration": "Varighed: {0} indsamlede genstande",
   "@b:auto_process_all": "+{0}% chance for auto-forarbejdning (alle færdigheder)",
-  "@b:auto_bank_all": "+{0}% chance for auto-bank (alle færdigheder)"
+  "@b:auto_bank_all": "+{0}% chance for auto-bank (alle færdigheder)",
+  "Rift Ribbon": "Riftbånd",
+  "Rift Quill": "Riftfjerpen",
+  "Rift Horseshoe": "Rifthestesko",
+  "Rift Charm": "Rifttalisman",
+  "Daily tools stack on one task": "Daglige redskaber kan stables på én opgave",
+  "Master's Writ first, then the Bounty Seal and the Lucky Stamp": "Mesterbrevet først, derefter præmieseglet og det heldige stempel",
+  "Master's Writ tasks are always the top of their quantity range": "Opgaver fra mesterbrevet har altid den øverste mængde i deres interval",
+  "Drops from the World Boss. A hit grants a random unowned Rift Charm.": "Falder fra verdensbossen. Et træf giver en tilfældig rifttalisman, som du ikke ejer endnu.",
+  "Rift Ribbon: the Writ first, then the Seal and the Stamp.": "Riftbånd: brevet først, derefter seglet og stemplet.",
+  "That tool is already on this task.": "Det redskab er allerede på denne opgave.",
+  "@rift_horseshoe_luck": "+{0} Held-XP for hver Vitalitet-XP fra at gå"
 }
