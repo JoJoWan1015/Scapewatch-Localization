@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Ontdekken |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Gevechtsmonumenten |
 | `Skill Monuments` | Skill Monuments | Vaardigheidsmonumenten |
 | `Rift Points` | Rift Points | Kloofpunten |
-| `Rift Wings` | Rift Wings | Kloofvleugels |
 | `No Rift Points left` | No Rift Points left | Geen kloofpunten over |
 | `World Boss` | World Boss | Wereldbaas |
 | `Dropped by the World Boss` | Dropped by the World Boss | Buit van de Wereldbaas |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kloofkoker van de Doordrenker |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Betoverde schedel |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Betoverde versterking |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% kloofbeloningen |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Gratis start, geen statistieken. Besteed kloofpunten aan een van beide vleugels: {0} {1} = 1 kloofpunt. Je hebt er {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Niet genoeg kloofpunten ({0} {1} = 1 punt). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} verzameld = {1, plural, one {# kloofpunt} other {# kloofpunten}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Wereldbaasbeloningen {0}/{1} (pijlen +{2}, projectielen +{3} per vervaardiging) |

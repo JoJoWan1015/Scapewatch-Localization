@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cantare |
 | Discover | Scoprire |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumenti Combattimento |
 | `Skill Monuments` | Skill Monuments | Monumenti Abilità |
 | `Rift Points` | Rift Points | Punti Frattura |
-| `Rift Wings` | Rift Wings | Ali della Frattura |
 | `No Rift Points left` | No Rift Points left | Nessun punto Frattura rimasto |
 | `World Boss` | World Boss | Boss Mondiale |
 | `Dropped by the World Boss` | Dropped by the World Boss | Rilasciato dal Boss Mondiale |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Faretra della Frattura dell'Infonditore |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Teschio Incantato |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificazione Incantata |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% ricompense Frattura |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Inizio gratuito, nessuna statistica. Spendi i punti Frattura su una delle due ali: {0} {1} = 1 punto Frattura. Ne hai {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Punti Frattura insufficienti ({0} {1} = 1 punto). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Totale ottenuto: {0} = {1, plural, one {# punto Frattura} many {# punti Frattura} other {# punti Frattura}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Ricompense del Boss Mondiale {0}/{1} (frecce +{2}, proiettili +{3} per creazione) |

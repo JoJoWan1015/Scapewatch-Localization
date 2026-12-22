@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | 전투 기념비 |
 | `Skill Monuments` | Skill Monuments | 스킬 기념비 |
 | `Rift Points` | Rift Points | 균열 포인트 |
-| `Rift Wings` | Rift Wings | 균열 날개 |
 | `No Rift Points left` | No Rift Points left | 남은 균열 포인트 없음 |
 | `World Boss` | World Boss | 월드 보스 |
 | `Dropped by the World Boss` | Dropped by the World Boss | 월드 보스에게서 드롭 |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 주입자의 균열 화살통 |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] 마법 부여 두개골 |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] 마법 부여 요새 |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% 균열 보상 |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 무료 시작점, 능력치 없음. 균열 포인트는 양쪽 날개 어디에나 사용 가능: {1} {0}개 = 균열 포인트 1점. 현재 {2}개 보유. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 균열 포인트 부족 ({1} {0}개 = 1포인트). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0}개 수집 = {1, plural, other {균열 포인트 #점}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | 월드 보스 보상 {0}/{1} (제작당 화살 +{2}, 미사일 +{3}) |

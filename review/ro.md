@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cântă |
 | Discover | Descoperire |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumente de luptă |
 | `Skill Monuments` | Skill Monuments | Monumente de abilități |
 | `Rift Points` | Rift Points | Puncte de falie |
-| `Rift Wings` | Rift Wings | Ramuri de falie |
 | `No Rift Points left` | No Rift Points left | Nu mai ai puncte de falie |
 | `World Boss` | World Boss | Bosul mondial |
 | `Dropped by the World Boss` | Dropped by the World Boss | Lăsat de Bosul mondial |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Tolbă de falie a imbuitorului |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Craniu fermecat |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Fortificație fermecată |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% recompense de falie |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Start gratuit, fără statistici. Cheltuiește punctele de falie pe oricare dintre cele două ramuri: {0} {1} = 1 punct de falie. Ai {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Puncte de falie insuficiente ({0} {1} = 1 punct). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Colectate: {0} = {1, plural, one {# punct de falie} few {# puncte de falie} other {# de puncte de falie}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Recompense de la Bosul mondial {0}/{1} (săgeți +{2}, proiectile +{3} per fabricare) |

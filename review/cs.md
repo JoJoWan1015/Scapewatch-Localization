@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Bojové monumenty |
 | `Skill Monuments` | Skill Monuments | Dovednostní monumenty |
 | `Rift Points` | Rift Points | Body trhliny |
-| `Rift Wings` | Rift Wings | Větve trhliny |
 | `No Rift Points left` | No Rift Points left | Žádné zbývající body trhliny |
 | `World Boss` | World Boss | Světový boss |
 | `Dropped by the World Boss` | Dropped by the World Boss | Vypadává ze Světového bosse |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Prosycovačův toulec trhliny |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Začarovaná lebka |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Začarované opevnění |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% odměny trhliny |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Start zdarma, bez statistik. Utrácej body trhliny za kteroukoli z obou větví: {0} {1} = 1 bod trhliny. Máš {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Nedostatek bodů trhliny ({0} {1} = 1 bod). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | Sebráno: {0} = {1, plural, one {# bod trhliny} few {# body trhliny} many {# bodu trhliny} other {# bodů trhliny}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Odměny ze Světového bosse {0}/{1} (šípy +{2}, projektily +{3} za výrobu) |

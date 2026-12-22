@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Ozan |
 | Discover | Keşfet |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Dövüş Anıtları |
 | `Skill Monuments` | Skill Monuments | Yetenek Anıtları |
 | `Rift Points` | Rift Points | Yarık Puanı |
-| `Rift Wings` | Rift Wings | Yarık Kanatları |
 | `No Rift Points left` | No Rift Points left | Yarık puanı kalmadı |
 | `World Boss` | World Boss | Dünya Patronu |
 | `Dropped by the World Boss` | Dropped by the World Boss | Dünya Patronu'ndan düşer |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Aşılayıcının Yarık okluğu |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Büyülü kafatası |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Büyülü tahkimat |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% Yarık ödülleri |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Ücretsiz başlangıç, istatistik yok. Yarık Puanlarını iki kanattan birine harca: {0} {1} = 1 Yarık Puanı. Sende {2} var. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Yeterli Yarık Puanı yok ({0} {1} = 1 puan). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} toplandı = {1, plural, one {# Yarık Puanı} other {# Yarık Puanı}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Dünya Patronu ödülleri {0}/{1} (üretim başına +{2} ok, +{3} mermi) |

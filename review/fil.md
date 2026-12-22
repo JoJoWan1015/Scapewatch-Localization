@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Tuklasin |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | Monumento ng kombat |
 | `Skill Monuments` | Skill Monuments | Monumento ng kasanayan |
 | `Rift Points` | Rift Points | Puntos ng Bitak |
-| `Rift Wings` | Rift Wings | Mga pakpak ng Bitak |
 | `No Rift Points left` | No Rift Points left | Wala nang natitirang puntos ng Bitak |
 | `World Boss` | World Boss | Pandaigdigang Boss |
 | `Dropped by the World Boss` | Dropped by the World Boss | Inihuhulog ng Pandaigdigang Boss |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] Kaluban ng Bitak ng tagabigay-bisa |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [God] [T7] Engkantadong bungo |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [God] [T7] Engkantadong muog |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}% gantimpala ng Bitak |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | Libreng simula, walang stats. Gastusin ang puntos ng Bitak sa alinmang pakpak: {0} {1} = 1 puntos ng Bitak. Mayroon kang {2}. |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | Kulang ang puntos ng Bitak ({0} {1} = 1 puntos). |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | {0} nakolekta = {1, plural, one {# puntos ng Bitak} other {# puntos ng Bitak}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | Mga Gantimpala ng Pandaigdigang Boss {0}/{1} (+{2} palaso, +{3} misil kada paggawa) |

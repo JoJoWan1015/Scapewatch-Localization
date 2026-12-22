@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟游 |
 | Discover | 探索 |
 
-## Lines to review (1605)
+## Lines to review (1602)
 
 | Key | English | Current |
 |---|---|---|
@@ -1602,7 +1602,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Combat Monuments` | Combat Monuments | 战斗纪念碑 |
 | `Skill Monuments` | Skill Monuments | 技能纪念碑 |
 | `Rift Points` | Rift Points | 裂隙点数 |
-| `Rift Wings` | Rift Wings | 裂隙分支 |
 | `No Rift Points left` | No Rift Points left | 没有剩余裂隙点数 |
 | `World Boss` | World Boss | 世界首领 |
 | `Dropped by the World Boss` | Dropped by the World Boss | 由世界首领掉落 |
@@ -1663,8 +1662,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `[T3] Imbuer's Rift Quiver` | [T3] Imbuer's Rift Quiver | [T3] 灌注师裂隙箭袋 |
 | `[God] [T7] Enchanted Skull` | [God] [T7] Enchanted Skull | [神级] [T7] 附魔头骨 |
 | `[God] [T7] Enchanted Fortification` | [God] [T7] Enchanted Fortification | [神级] [T7] 附魔壁垒 |
-| `@rtv_rift_rewards` | {0}% rift rewards | {0}%裂隙奖励 |
-| `@rift_start_tip` | Free start, no stats. Spend Rift Points on either wing: {0} {1} = 1 Rift Point. You have {2}. | 免费起点，无属性。裂隙点数可用于任一分支：{0}个{1} = 1点裂隙点数。你拥有{2}个。 |
 | `@rift_not_enough` | Not enough Rift Points ({0} {1} = 1 point). | 裂隙点数不足（{0}个{1} = 1点）。 |
 | `@rift_monuments_collected` | {0} collected = {1, plural, one {# Rift point} other {# Rift points}} | 已收集{0}个 = {1, plural, other {#点裂隙点数}} |
 | `@world_boss_rewards_row` | World Boss Rewards {0}/{1} (+{2} arrows, +{3} missiles per craft) | 世界首领奖励 {0}/{1}（每次制作箭矢+{2}，魔弹+{3}） |
