@@ -12494,7 +12494,7 @@
   "Rift Ward": "裂隙之護",
   "Rift Edge. Chance for a hit to critically strike.": "裂隙之鋒。命中時有機率造成暴擊。",
   "Rift Edge. Bonus damage dealt on a critical strike.": "裂隙之鋒。暴擊造成的額外傷害。",
-  "Rift Edge. Raises the floor of your damage rolls.": "裂隙之鋒。提高你傷害擲值的下限。",
+  "Rift Edge. Raises the floor of your damage rolls.": "裂隙之鋒。提高你傷害浮動的下限。",
   "Rift Edge. Raises your maximum hit.": "裂隙之鋒。提高你的最大命中傷害。",
   "Rift Edge. How quickly you attack.": "裂隙之鋒。你的攻擊速度。",
   "Rift Edge. Raises the effective level of every combat skill.": "裂隙之鋒。提升所有戰鬥技能的有效等級。",
@@ -12513,7 +12513,7 @@
   "Rift Bounty. Chance to keep the material when processing.": "裂隙之賜。加工時有機率保留材料。",
   "Rift Bounty. Skilling experience gained everywhere.": "裂隙之賜。各處獲得的技能經驗。",
   "Rift Bounty. Experience gained across every skill.": "裂隙之賜。所有技能獲得的經驗。",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每{0}座紀念碑計1點。可用於探淵（戰鬥）與築壘（技能）天賦樹的裂隙之翼。",
+  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每 {0} 座紀念碑計 1 點。可用於探淵（戰鬥）與築壘（技能）天賦樹的裂隙分支。",
   "@rtv_level_all": "{0} 等級（所有戰鬥技能）",
   "@rtv_heal_amount": "{0}% 治療量",
   "@rtv_damage_taken": "{0}% 承受傷害",
@@ -12522,6 +12522,6 @@
   "@rtv_dodge_levels": "{0} 閃避等級",
   "@rtv_spirit_levels": "{0} 精神等級",
   "Rift Gate": "裂隙之門",
-  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "裂隙之門。請最先購買：開啟兩翼。所有技能獲得的經驗。",
+  "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "裂隙之門。請最先購買：開啟兩條分支。所有技能獲得的經驗。",
   "{0} / {1} points": "{0} / {1} 點"
 }
