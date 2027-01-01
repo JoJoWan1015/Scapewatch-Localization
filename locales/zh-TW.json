@@ -12134,8 +12134,8 @@
   "@rift_not_enough": "裂隙點數不足（{0} 個{1} = 1 點）。",
   "@rift_monuments_collected": "已收集 {0} 個 = {1, plural, other {# 點裂隙點數}}",
   "@world_boss_rewards_row": "世界首領獎勵 {0}/{1}（每次製作箭矢 +{2}、魔彈 +{3}）",
-  "@rift_quiver_help": "裂隙箭袋會在每次製箭（製箭師）或灌注魔彈（灌注師）時額外產出彈藥。每 {0} 個裂隙紀念碑可為探淵（戰鬥）或築壘（技能）天賦樹的裂隙分支提供 1 點。",
-  "@rift_monument_point": "每 {0} 個可為{1}天賦樹的裂隙分支提供 1 點",
+  "@rift_quiver_help": "裂隙箭袋會在每次製箭（製箭師）或灌注魔彈（灌注師）時額外產出彈藥。每 {0} 個裂隙紀念碑可為探淵（戰鬥）或築壘（技能）天賦樹的裂隙之翼提供 1 點。",
+  "@rift_monument_point": "每 {0} 個可為{1}天賦樹的裂隙之翼提供 1 點",
   "@rift_quiver_arrow": "每次製作 +{0} 箭矢",
   "@rift_quiver_missile": "每次灌注 +{0} 魔彈",
   "@rift_items_duration": "持續採集 {0} 件物品",
@@ -12522,7 +12522,7 @@
   "{0} / {1} points": "{0} / {1} 點",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {再需#座紀念碑即可填滿下一格}}",
   "Both wings complete": "雙翼皆已完成",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每格為一個節點，需{0}座紀念碑填滿；裂隙之門最先填滿。點數可用於探淵（戰鬥）與築壘（技能）天賦樹的裂隙之翼。",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每格為一個節點，需 {0} 座紀念碑填滿；裂隙之門最先填滿。點數可用於探淵（戰鬥）與築壘（技能）天賦樹的裂隙之翼。",
   "Brazilian Portuguese translation": "巴西葡萄牙語翻譯",
   "hotaru": "hotaru"
 }
